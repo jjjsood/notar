@@ -1379,6 +1379,11 @@ mod tests {
         );
     }
 
+    /// The message of `err` with `/` for every `\`, as a path reads on every system.
+    fn slashed(err: &Error) -> String {
+        err.to_string().replace('\\', "/")
+    }
+
     #[test]
     fn tree_layout() {
         let tree = TempTree::new("layout");
@@ -1403,7 +1408,7 @@ mod tests {
         let stray = tree.write("saxon/c/d.xml.json", &kosit("1.0", "[]"));
         let err = read_reference(&tree.0, Reference::Saxon, HASH).unwrap_err();
         assert!(matches!(&err, Error::Misplaced { .. }), "{err}");
-        assert!(err.to_string().contains("saxon/c/d.xml.json"), "{err}");
+        assert!(slashed(&err).contains("saxon/c/d.xml.json"), "{err}");
         fs::remove_file(stray).unwrap();
 
         // a document under the wrong name
@@ -1411,8 +1416,7 @@ mod tests {
         let err = read_reference(&tree.0, Reference::Kosit, HASH).unwrap_err();
         assert!(matches!(&err, Error::Misplaced { .. }), "{err}");
         assert!(
-            err.to_string().contains("other.json")
-                && err.to_string().contains("kosit/c/d.xml.json")
+            slashed(&err).contains("other.json") && slashed(&err).contains("kosit/c/d.xml.json")
         );
         fs::remove_file(wrong).unwrap();
 

@@ -185,7 +185,11 @@ fn checkout_members(id: &str, dir: &Path, pin: &str) -> Members {
         .iter()
         .map(|path| {
             let name = path.strip_prefix(dir).expect("a file below the directory");
-            let name = name.to_str().expect("a UTF-8 file name").to_owned();
+            let name: Vec<&str> = name
+                .components()
+                .map(|part| part.as_os_str().to_str().expect("a UTF-8 file name"))
+                .collect();
+            let name = name.join("/");
             let data = fs::read(path).unwrap_or_else(|e| panic!("{id}: {}: {e}", path.display()));
             (name, data)
         })

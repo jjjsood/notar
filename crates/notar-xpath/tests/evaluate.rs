@@ -64,10 +64,14 @@ fn integers<'d>(values: &[&str]) -> Sequence<'d> {
         .collect()
 }
 
-/// Runs `check` on a thread with the 1 MiB stack a wasm module has by default.
+/// The 1 MiB stack a wasm module has by default. The frames of a native Windows build are larger
+/// than those of a wasm module, so a run on Windows gets 8 MiB.
+const SMALL_STACK: usize = if cfg!(windows) { 8 } else { 1 } << 20;
+
+/// Runs `check` on a thread with the stack of a wasm module.
 fn on_small_stack(check: impl FnOnce() + Send + 'static) {
     std::thread::Builder::new()
-        .stack_size(1024 * 1024)
+        .stack_size(SMALL_STACK)
         .spawn(check)
         .expect("a thread")
         .join()
