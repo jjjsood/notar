@@ -1,0 +1,1722 @@
+as-0101	source validation
+as-0102	source validation
+as-0103	source validation
+as-0104	source validation
+as-0105	source validation
+as-0106	year_component_values support negative year
+as-0106a	source validation
+as-0106b	source validation
+as-0107	source validation
+as-0108	source validation
+as-0109	source validation
+as-0110	year_component_values support negative year
+as-0110a	source validation
+as-0110b	source validation
+as-0111	year_component_values support year above 9999
+as-0111a	source validation
+as-0111b	source validation
+as-0112	year_component_values support year above 9999
+as-0112a	source validation
+as-0112b	source validation
+as-0113	source validation
+as-0114	source validation
+as-0115	source validation
+as-0116	source validation
+as-0117	source validation
+as-0118	source validation
+as-0119	source validation
+as-0120	source validation
+as-0121	source validation
+as-0122	source validation
+as-0123	source validation
+as-0124	source validation
+as-0125	source validation
+as-0126	source validation
+as-0127	source validation
+as-0128	source validation
+as-0129	source validation
+as-0130	source validation
+as-0131	source validation
+as-0132	source validation
+as-0133	source validation
+as-0134	source validation
+as-0135	source validation
+as-0136	source validation
+as-0137	source validation
+as-0138	source validation
+as-0139	source validation
+as-0140	source validation
+as-0141	source validation
+as-0142	feature built_in_derived_types
+as-0143	feature built_in_derived_types
+as-0144	feature built_in_derived_types
+as-0144a	feature built_in_derived_types
+as-0145	feature built_in_derived_types
+as-0146	feature built_in_derived_types
+as-0147	feature built_in_derived_types
+as-0148	feature built_in_derived_types
+as-0149	feature built_in_derived_types
+as-0150	feature built_in_derived_types
+as-0151	feature schema_aware
+as-0152	no context source
+as-0201	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0301	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0302	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0303	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0304	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0401	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0402	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0501	year_component_values support negative year
+as-0501a	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0501b	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0601	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0701	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0702	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0703	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0801	year_component_values support negative year
+as-0801a	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0801b	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0802	year_component_values support negative year
+as-0802a	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0802b	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-0901	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1001	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1101	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1201	feature namespace_axis
+as-1202	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1203	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1206	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1209	not compiled: xsl:processing-instruction is not allowed here
+as-1210	not compiled: xsl:template takes no attribute as here
+as-1211	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1212	not compiled: xsl:element is not allowed here
+as-1214	not compiled: xsl:copy-of is not allowed here
+as-1217	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1218	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1219	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1220	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1221	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1222	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1301	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1302	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1303	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1304	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1401	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1402	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1403	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1404	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1405	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1501	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1601	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1602	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+as-1701	feature schema_aware
+as-1702	feature schema_aware
+as-1703	feature schema_aware
+as-1704	feature schema_aware
+as-1705	feature schema_aware
+as-1706	feature schema_aware
+as-1707	feature schema_aware
+as-1708	feature schema_aware
+as-1709	feature schema_aware
+as-1710	feature schema_aware
+as-1711	feature schema_aware
+as-1712	feature schema_aware
+as-1713	feature schema_aware
+as-1801	feature schema_aware
+as-1802	feature schema_aware
+as-1803	feature schema_aware
+as-1804	feature schema_aware
+as-1805	feature schema_aware
+as-1806	feature schema_aware
+as-1807	feature schema_aware
+as-1808	feature schema_aware
+as-1809	feature schema_aware
+as-1810	feature schema_aware
+as-1811	feature schema_aware
+as-1812	feature schema_aware
+as-1813	feature schema_aware
+as-1814	feature schema_aware
+as-1901	feature schema_aware
+as-1902	feature schema_aware
+as-1903	feature schema_aware
+as-1904	feature schema_aware
+as-1905	feature schema_aware
+as-1906	feature schema_aware
+as-1907	feature schema_aware
+as-1908	feature schema_aware
+as-2001	feature schema_aware
+as-2002	feature schema_aware
+as-2101	feature schema_aware
+as-2201	feature schema_aware
+as-2301	feature schema_aware
+as-2401	feature schema_aware
+as-2501	feature schema_aware
+as-2601	feature schema_aware
+as-2602	feature schema_aware
+as-2701	feature schema_aware
+as-2801	feature schema_aware
+as-2802	feature schema_aware
+as-2803	feature schema_aware
+as-2804	feature schema_aware
+as-2901	feature schema_aware
+as-2902	feature schema_aware
+as-2903	feature schema_aware
+as-2904	feature schema_aware
+as-2905	feature schema_aware
+as-2906	feature schema_aware
+as-3001	feature schema_aware
+as-3002	feature schema_aware
+as-3003	feature schema_aware
+as-3101	feature schema_aware
+as-3102a	feature schema_aware
+as-3102b	feature schema_aware
+as-3102c	feature schema_aware
+as-3102d	feature schema_aware
+as-3102e	feature schema_aware
+as-3102f	feature schema_aware
+as-3102g	feature schema_aware
+as-3102h	feature schema_aware
+as-3102i	feature schema_aware
+as-3102j	feature schema_aware
+as-3102k	feature schema_aware
+as-3102l	feature schema_aware
+as-3201	feature schema_aware
+as-3202	feature schema_aware
+as-3301	feature schema_aware
+as-3401	feature schema_aware
+as-3501	feature schema_aware
+as-3502	feature schema_aware
+as-3503	feature schema_aware
+as-3504	feature schema_aware
+as-3505	feature schema_aware
+as-3601	feature schema_aware
+as-3602	feature schema_aware
+as-3603	feature schema_aware
+as-3604	feature schema_aware
+as-3605	feature schema_aware
+as-3701	feature schema_aware
+avt-0301	not compiled: xsl:element is not allowed here
+avt-0303	not compiled: xsl:element is not allowed here
+avt-0401	not compiled: xsl:for-each-group is not allowed here
+avt-0501	not compiled: xsl:analyze-string is not allowed here
+avt-0601	not compiled: xsl:output takes no attribute encoding here
+avt-0701	not compiled: xsl:output takes no attribute encoding here
+avt-0801	default_language_for_numbering en
+avt-0901	not compiled: xsl:sort is not allowed here
+avt-1001	not compiled: xsl:sort is not allowed here
+avt-1203	feature backwards_compatibility
+avt-2101	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+avt-2102	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+avt-2103	not compiled: xsl:element is not allowed here
+avt-2201	not compiled: xsl:element is not allowed here
+avt-3201	no context source
+match-001	not compiled: xsl:strip-space is not allowed here
+match-002	not compiled: xsl:strip-space is not allowed here
+match-013	feature dtd
+match-014	feature dtd
+match-019	not compiled: xsl:output takes no attribute encoding here
+match-029	not compiled: xsl:output takes no attribute encoding here
+match-030	not compiled: xsl:output takes no attribute encoding here
+match-031	not compiled: xsl:output takes no attribute encoding here
+match-032	not compiled: xsl:output takes no attribute encoding here
+match-033	not compiled: xsl:output takes no attribute encoding here
+match-034	not compiled: xsl:output takes no attribute encoding here
+match-035	not compiled: xsl:copy is not allowed here
+match-036	not compiled: xsl:strip-space is not allowed here
+match-039	spec XSLT20
+match-042	not compiled: xsl:copy is not allowed here
+match-043	not compiled: xsl:copy is not allowed here
+match-045	not compiled: xsl:element is not allowed here
+match-048	not compiled: xsl:template/@match: unsupported pattern `child::document-node()`
+match-049	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-050	not compiled: xsl:copy-of is not allowed here
+match-051	not compiled: xsl:copy-of is not allowed here
+match-052	not compiled: xsl:strip-space is not allowed here
+match-053	feature dtd
+match-054	feature schema_aware
+match-055	feature schema_aware
+match-056	feature schema_aware
+match-059	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-060	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-061	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-062	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-063	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-064	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-065	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-066	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-067	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-068	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-069	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-070	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-071	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-072	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-073	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-074	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-075	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-076	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-077	not compiled: xsl:template/@match: unsupported pattern `copy-of($x)//a`
+match-078	not compiled: xsl:strip-space is not allowed here
+match-079	not compiled: xsl:key is not allowed here
+match-080	not compiled: xsl:key is not allowed here
+match-081	spec XSLT20
+match-081a	not compiled: xsl:key is not allowed here
+match-082	spec XSLT20
+match-082a	not compiled: xsl:template/@match: unsupported pattern `(doc|cod)`
+match-082b	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-082c	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-083	spec XSLT20
+match-084	spec XSLT20
+match-085	spec XSLT20
+match-086	spec XSLT20
+match-087	spec XSLT20
+match-088	not compiled: xsl:template/@match: unsupported pattern `document-node()/child::element()`
+match-089	not compiled: xsl:template/@match: unsupported pattern `document-node()/child::*/child::*/attribute()`
+match-090	not compiled: xsl:template/@match: unsupported pattern `/child::*/element()`
+match-091	not compiled: xsl:template/@match: unsupported pattern `document-node()/child::*:doc/*:inner1`
+match-092	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-093	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-094	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-095	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-096	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-098	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-100	not compiled: xsl:template/@match: unsupported pattern `document-node()`
+match-101	not compiled: xsl:element is not allowed here
+match-102	not compiled: xsl:element is not allowed here
+match-103	not compiled: xsl:element is not allowed here
+match-104	feature dtd
+match-105	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-106	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-107	not compiled: xsl:element is not allowed here
+match-108	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-109	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-110	not compiled: xsl:element is not allowed here
+match-111	not compiled: xsl:element is not allowed here
+match-112	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-113	not compiled: xsl:copy-of is not allowed here
+match-114	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-115	not compiled: xsl:copy-of is not allowed here
+match-116	not compiled: xsl:copy-of is not allowed here
+match-117	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-118	not compiled: xsl:copy-of is not allowed here
+match-119	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-120	not compiled: xsl:template/@match: unsupported pattern `document-node()/*:doc/element()[some $v in .//element() satisfies (string($v) ne '')]`
+match-121	not compiled: xsl:template/@match: unsupported pattern `document-node()/*:doc/element()[if (count(/*) le 1) then last() else 1 ]`
+match-122	not compiled: xsl:template/@match: unsupported pattern `document-node()/*:doc/element()[.//inner2 is /doc//inner2[1]]`
+match-123	not compiled: xsl:template/@match: unsupported pattern `document-node()/*:doc/element()[ .//* = (1 to 40)]`
+match-124	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-125	not compiled: xsl:template/@match: unsupported pattern `document-node()/*:doc/element()[./* intersect /doc/child::*/child::* ]`
+match-126	not compiled: xsl:template/@match: unsupported pattern `document-node()/*:doc/element()[current()/*]`
+match-127	initial-template
+match-128	initial-template
+match-129	initial-template
+match-130	initial-template
+match-131	initial-template
+match-132	no context source
+match-133	initial-template
+match-134	initial-template
+match-135	initial-template
+match-136	feature schema_aware
+match-137	feature schema_aware
+match-138	feature schema_aware
+match-139	feature schema_aware
+match-140	feature schema_aware
+match-141	feature schema_aware
+match-142	feature schema_aware
+match-143	feature schema_aware
+match-144	feature schema_aware
+match-145	feature schema_aware
+match-146	feature schema_aware
+match-147	feature schema_aware
+match-148	feature schema_aware
+match-149	feature schema_aware
+match-150	feature schema_aware
+match-151	feature schema_aware
+match-152	feature schema_aware
+match-153	feature schema_aware
+match-154	feature schema_aware
+match-155	feature schema_aware
+match-156	feature schema_aware
+match-157	feature schema_aware
+match-158	feature schema_aware
+match-159	feature schema_aware
+match-160	feature schema_aware
+match-161	feature schema_aware
+match-162	feature schema_aware
+match-163	feature schema_aware
+match-164	feature schema_aware
+match-165	feature schema_aware
+match-166	feature schema_aware
+match-167	feature schema_aware
+match-168	feature schema_aware
+match-169	feature schema_aware
+match-170	feature schema_aware
+match-171	feature schema_aware
+match-172	feature schema_aware
+match-173	feature schema_aware
+match-174	feature schema_aware
+match-175	feature schema_aware
+match-176	feature schema_aware
+match-177	feature schema_aware
+match-178	feature schema_aware
+match-179	feature schema_aware
+match-180	feature schema_aware
+match-181	feature schema_aware
+match-182	feature schema_aware
+match-183	feature schema_aware
+match-184	feature schema_aware
+match-185	feature schema_aware
+match-186	feature schema_aware
+match-187	feature schema_aware
+match-188	feature schema_aware
+match-189	feature schema_aware
+match-190	feature schema_aware
+match-191	feature schema_aware
+match-192	feature schema_aware
+match-193	feature schema_aware
+match-194	feature schema_aware
+match-195	feature schema_aware
+match-196	feature schema_aware
+match-197	feature schema_aware
+match-198	feature schema_aware
+match-199	feature schema_aware
+match-200	feature schema_aware
+match-201	feature schema_aware
+match-202	feature schema_aware
+match-203	feature schema_aware
+match-204	feature schema_aware
+match-205	feature schema_aware
+match-206	feature schema_aware
+match-207	feature schema_aware
+match-208	feature schema_aware
+match-209	feature schema_aware
+match-210	feature schema_aware
+match-211	feature schema_aware
+match-212	feature schema_aware
+match-213	feature schema_aware
+match-214	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-215	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+match-216	initial-template
+match-217	initial-template
+match-218	feature schema_aware
+match-219	feature schema_aware
+match-220	feature schema_aware
+match-221	feature schema_aware
+match-222	feature schema_aware
+match-223	feature schema_aware
+match-224	feature schema_aware
+match-225	feature schema_aware
+match-226	feature schema_aware
+match-227	feature schema_aware
+match-228	feature schema_aware
+match-229	feature schema_aware
+match-230	feature schema_aware
+match-231	feature schema_aware
+match-232	feature schema_aware
+match-233	initial-template
+match-234	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-235	not compiled: xsl:template/@match: unsupported pattern `chapter/descendant::foo[1]`
+match-236	not compiled: xsl:template/@match: unsupported pattern `descendant::text()[normalize-space()][1]`
+match-237	not compiled: xsl:template/@match: unsupported pattern `chapter/descendant::foo[last()]`
+match-238	not compiled: xsl:template/@match: unsupported pattern `chapter/descendant::foo[2]`
+match-239	initial-template
+match-240a	initial-template
+match-240b	initial-template
+match-240c	initial-template
+match-241	no context source
+match-243	feature schema_aware
+match-244	feature schema_aware
+match-245	not compiled: xsl:strip-space is not allowed here
+match-246a	not compiled: xsl:strip-space is not allowed here
+match-246b	not compiled: xsl:strip-space is not allowed here
+match-247	not compiled: xsl:copy is not allowed here
+match-248	initial-template
+match-249	initial-template
+match-250	initial-template
+match-251	initial-template
+match-252	initial-template
+match-253	initial-template
+match-254	initial-template
+match-255	initial-template
+match-256	no context source
+match-257	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-258	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-259	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+match-260	no context source
+match-262	feature schema_aware
+match-263	feature schema_aware
+match-264	no context source
+match-265	no context source
+match-266	no context source
+match-267	no context source
+match-268	no context source
+match-269	no context source
+match-270	no context source
+match-271	no context source
+match-272	no context source
+match-273	no context source
+match-274	no context source
+match-275	no context source
+match-276	no context source
+match-277	no context source
+match-278	no context source
+match-279	no context source
+match-280	no context source
+match-281	no context source
+match-282	no context source
+match-283	no context source
+match-284	no context source
+match-285	feature schema_aware
+match-286	feature schema_aware
+match-287	feature schema_aware
+mode-0001	initial-template
+mode-0002	feature streaming
+mode-0003	initial-template
+mode-0004	feature streaming
+mode-0005	initial-template
+mode-0006	feature streaming
+mode-0007	initial-template
+mode-0008	feature streaming
+mode-0009	initial-template
+mode-0010	feature streaming
+mode-0011	initial-template
+mode-0012	feature streaming
+mode-0013	initial-template
+mode-0014	feature streaming
+mode-0015	initial-template
+mode-0016	initial-template
+mode-0801a	spec XSLT10 XSLT20
+mode-0801b	spec XSLT10 XSLT20
+mode-0802	not compiled: xsl:mode is not allowed here
+mode-0803	not compiled: xsl:mode is not allowed here
+mode-0804	not compiled: xsl:mode is not allowed here
+mode-0805	not compiled: xsl:mode is not allowed here
+mode-0806	not compiled: xsl:mode is not allowed here
+mode-0901	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1101	initial-mode
+mode-1102	initial-mode
+mode-1103	initial-mode
+mode-1104	initial-mode
+mode-1105	initial-mode
+mode-1106a	static param
+mode-1106b	static param
+mode-1106c	static param
+mode-1106d	static param
+mode-1106e	static param
+mode-1107a	static param
+mode-1107b	static param
+mode-1107c	static param
+mode-1108	static param
+mode-1301	not compiled: xsl:strip-space is not allowed here
+mode-1401	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1402	not compiled: chapter takes no attribute xsl:use-attribute-sets here
+mode-1404	initial-mode
+mode-1405	initial-mode
+mode-1406	feature streaming
+mode-1407	initial-mode
+mode-1408	feature streaming
+mode-1409	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1410	feature streaming
+mode-1411	initial-mode
+mode-1412	feature streaming
+mode-1413	initial-mode
+mode-1414	feature streaming
+mode-1415	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1416	feature streaming
+mode-1417	initial-mode
+mode-1418	feature streaming
+mode-1419	initial-mode
+mode-1420	feature streaming
+mode-1421	initial-mode
+mode-1422	feature streaming
+mode-1423	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1424	feature streaming
+mode-1425	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1426	feature streaming
+mode-1427	initial-mode
+mode-1428	feature streaming
+mode-1429	initial-mode
+mode-1430	feature streaming
+mode-1431	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1432	feature streaming
+mode-1433	initial-mode
+mode-1434	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1435	initial-mode
+mode-1436	feature streaming
+mode-1437	feature streaming
+mode-1437a	static param
+mode-1438	feature streaming
+mode-1439	initial-mode
+mode-1440	initial-mode
+mode-1441	initial-mode
+mode-1442	initial-mode
+mode-1443	initial-mode
+mode-1444	initial-mode
+mode-1445	initial-mode
+mode-1446	initial-mode
+mode-1447	initial-mode
+mode-1501	initial-mode
+mode-1502	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1503	initial-template
+mode-1504	initial-template
+mode-1505	initial-template
+mode-1506	feature streaming
+mode-1507	initial-template
+mode-1508	initial-template
+mode-1509	initial-template
+mode-1510	initial-template
+mode-1511	initial-template
+mode-1512	initial-template
+mode-1513	initial-template
+mode-1514	initial-template
+mode-1515	initial-template
+mode-1516	initial-template
+mode-1517	initial-template
+mode-1601	not compiled: out takes no attribute xsl:default-mode here
+mode-1602	not compiled: out takes no attribute xsl:default-mode here
+mode-1603	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1604	initial-mode
+mode-1605	not compiled: xsl:template takes no attribute default-mode here
+mode-1606	initial-mode
+mode-1607	not compiled: xsl:for-each takes no attribute default-mode here
+mode-1608	not compiled: xsl:for-each takes no attribute default-mode here
+mode-1609	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1610	not compiled: xsl:if takes no attribute default-mode here
+mode-1611	not compiled: xsl:if takes no attribute default-mode here
+mode-1612	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+mode-1613	not compiled: out takes no attribute xsl:default-mode here
+mode-1614	not compiled: xsl:stylesheet takes no attribute default-mode here
+mode-1615	not compiled: xsl:stylesheet takes no attribute default-mode here
+mode-1616	more than one stylesheet
+mode-1617	more than one stylesheet
+mode-1618	not compiled: xsl:stylesheet takes no attribute default-mode here
+mode-1619	not compiled: xsl:stylesheet takes no attribute default-mode here
+mode-1701	package
+mode-1701a	package
+mode-1702	package
+mode-1702a	package
+mode-1703	package
+mode-1704	package
+mode-1705	package
+mode-1705a	package
+mode-1705b	package
+mode-1706	package
+mode-1707	package
+mode-1708	package
+mode-1709	package
+mode-1710	package
+mode-1711	package
+mode-1712	package
+mode-1713	package
+mode-1714err	package
+mode-1801	initial-mode
+mode-1802	initial-mode
+mode-1803	initial-mode
+mode-1901	initial-template
+mode-1902	initial-mode
+mode-1903	feature streaming
+mode-1904	initial-mode
+mode-1905	initial-mode
+select-0301	not compiled: xsl:copy-of is not allowed here
+select-0302	not compiled: xsl:copy-of is not allowed here
+select-0701	feature serialization
+select-1301	not compiled: xsl:copy is not allowed here
+select-1302	not compiled: xsl:copy is not allowed here
+select-1501	not compiled: xsl:template/@match: unsupported pattern `document-node()`
+select-1502	not compiled: xsl:sort is not allowed here
+select-1601	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-1602	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-1701	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-1702	not compiled: xsl:copy-of is not allowed here
+select-1703	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-1704	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-1705	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-1801	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-1803	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-1804	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2001	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2003	needs function Q{http://www.w3.org/2005/xpath-functions}sort#1
+select-2007	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2008	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2014	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2018	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2021	not compiled: xsl:sort is not allowed here
+select-2026	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2027	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2028	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2034	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2035	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2039	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2101	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2102	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2103	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2104	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2203	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2301	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2303	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+select-2304	not compiled: xsl:output takes no attribute encoding here
+select-2305	not compiled: xsl:output takes no attribute encoding here
+select-2401	not compiled: xsl:output takes no attribute encoding here
+select-2402	not compiled: xsl:output takes no attribute encoding here
+select-3301	feature backwards_compatibility
+select-3401	feature backwards_compatibility
+select-4501	not compiled: xsl:key is not allowed here
+select-4601	not compiled: xsl:key is not allowed here
+select-5001	not compiled: xsl:key is not allowed here
+select-5401	not compiled: xsl:key is not allowed here
+select-5801	not compiled: xsl:sort is not allowed here
+select-5901	not compiled: xsl:copy-of is not allowed here
+select-6101	feature serialization
+select-6501	not compiled: xsl:output takes no attribute encoding here
+select-6601	not compiled: xsl:output takes no attribute encoding here
+select-6801	not compiled: xsl:output takes no attribute encoding here
+select-6901	not compiled: xsl:output takes no attribute encoding here
+select-7001	not compiled: xsl:output takes no attribute encoding here
+select-7101	not compiled: xsl:output takes no attribute encoding here
+select-7201	not compiled: xsl:output takes no attribute encoding here
+select-7301	feature backwards_compatibility
+select-7401	not compiled: xsl:output takes no attribute encoding here
+select-7501	not compiled: xsl:output takes no attribute encoding here
+select-7502a	spec XSLT20
+select-7502b	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0001	initial-template
+function-0002	feature higher_order_functions
+function-0003	feature higher_order_functions
+function-0004	feature higher_order_functions
+function-0101	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0103	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0104	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0105	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0106	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0107	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0108	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0109	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0110	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0111	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0112	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0113	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0114	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0115	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0116	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0117	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0118	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0119a	spec XSLT20
+function-0119b	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0120a	spec XSLT20
+function-0120b	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0122	not compiled: xsl:function/@name cannot be `Q{}count-elements`
+function-0201	not compiled: xsl:copy is not allowed here
+function-0203	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0205	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0301	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0302	spec XSLT20
+function-0302b	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0303	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0401	not compiled: xsl:copy-of is not allowed here
+function-0501	not compiled: xsl:strip-space is not allowed here
+function-0601	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0602	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-0701	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+function-0901	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1001	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1002	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1003	not compiled: xsl:copy-of is not allowed here
+function-1005	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1007	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1009	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1011	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1012	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1014	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1015	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1018	not compiled: xsl:sequence takes no attribute as here
+function-1022	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1023	spec XSLT20
+function-1024	not compiled: xsl:output takes no attribute encoding here
+function-1025	static param
+function-1026	static param
+function-1027	static param
+function-1028	static param
+function-1029	static param
+function-1030	static param
+function-1031	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1032	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1033	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1034	feature higher_order_functions
+function-1035	feature higher_order_functions
+function-1201	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1301	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1401	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1501	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1601	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1701	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-1901	feature higher_order_functions
+function-1902	spec XSLT20
+function-2001	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+function-2002	spec XSLT20
+function-2101	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+function-2102	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+function-2103	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+function-2104	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+function-2105	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+function-2106	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+function-2107	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+function-2108	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+function-2109	no context source
+function-5001	feature streaming
+function-5002	feature streaming
+function-5003	feature streaming
+function-5004	feature streaming
+function-5005	feature streaming
+function-5006	feature streaming
+function-5007	feature streaming
+function-5011	feature streaming
+function-5012	feature streaming
+function-5013	feature streaming
+function-5014	feature streaming
+function-5015	feature streaming
+function-5015a	feature streaming
+function-5016	feature streaming
+function-5017	feature streaming
+function-5018	feature streaming
+output-0101	feature serialization
+output-0101a	feature serialization
+output-0101b	feature serialization
+output-0102a	feature serialization
+output-0102b	feature serialization
+output-0102c	feature serialization
+output-0102d	feature serialization
+output-0102e	feature serialization
+output-0102f	feature serialization
+output-0103a	feature serialization
+output-0103b	feature serialization
+output-0103c	feature serialization
+output-0103d	feature serialization
+output-0103e	feature serialization
+output-0103f	feature serialization
+output-0104	feature serialization
+output-0105	feature serialization
+output-0106	feature serialization
+output-0106a	feature serialization
+output-0106b	feature serialization
+output-0107	feature serialization
+output-0108	feature serialization
+output-0109	feature serialization
+output-0110	feature serialization
+output-0110a	feature serialization
+output-0110b	feature serialization
+output-0111	feature serialization
+output-0112	feature serialization
+output-0113	feature serialization
+output-0114	feature serialization
+output-0115	feature serialization
+output-0115b	feature serialization
+output-0115c	feature serialization
+output-0115d	feature serialization
+output-0115e	feature serialization
+output-0116	feature serialization
+output-0116a	feature serialization
+output-0116b	feature serialization
+output-0117	feature serialization
+output-0118	feature serialization
+output-0119	feature serialization
+output-0120	feature serialization
+output-0121	feature serialization
+output-0122	feature serialization
+output-0123	feature serialization
+output-0124	feature serialization
+output-0124a	feature serialization
+output-0124b	feature serialization
+output-0125	feature serialization
+output-0125a	feature serialization
+output-0125b	feature serialization
+output-0126	feature serialization
+output-0127	feature serialization
+output-0128	feature serialization
+output-0129	feature serialization
+output-0130	feature serialization
+output-0131	feature serialization
+output-0132	feature serialization
+output-0133	feature serialization
+output-0134	feature serialization
+output-0135	feature serialization
+output-0136	feature serialization
+output-0136a	feature serialization
+output-0136b	feature serialization
+output-0137	feature serialization
+output-0137a	feature serialization
+output-0137b	feature serialization
+output-0138	feature serialization
+output-0139	feature serialization
+output-0140	feature serialization
+output-0141	feature serialization
+output-0141a	feature serialization
+output-0141b	feature serialization
+output-0142	feature serialization
+output-0143	feature serialization
+output-0144	feature serialization
+output-0145	feature serialization
+output-0146	feature serialization
+output-0147	feature serialization
+output-0148	feature serialization
+output-0148a	feature serialization
+output-0148b	feature serialization
+output-0149	feature serialization
+output-0149a	feature serialization
+output-0149b	feature serialization
+output-0150	feature serialization
+output-0150a	feature serialization
+output-0150b	feature serialization
+output-0151	feature serialization
+output-0152	feature serialization
+output-0153	feature serialization
+output-0154	feature serialization
+output-0155a	feature serialization
+output-0155b	feature serialization
+output-0156	feature serialization
+output-0157	feature serialization
+output-0158	feature serialization
+output-0159	feature serialization
+output-0160	feature serialization
+output-0161	feature serialization
+output-0162	feature serialization
+output-0163	feature serialization
+output-0164	feature serialization
+output-0165	feature serialization
+output-0166	feature serialization
+output-0167	feature serialization
+output-0168	feature serialization
+output-0169	feature serialization
+output-0170	feature serialization
+output-0171	feature serialization
+output-0172	feature serialization
+output-0173	feature serialization
+output-0174	feature serialization
+output-0175	feature serialization
+output-0178	feature serialization
+output-0180	feature serialization
+output-0182	feature serialization
+output-0183	feature serialization
+output-0184	feature serialization
+output-0185	feature serialization
+output-0186	feature serialization
+output-0187	feature serialization
+output-0188	feature serialization
+output-0189	feature serialization
+output-0190	feature serialization
+output-0191	feature serialization
+output-0192	feature serialization
+output-0193	feature serialization
+output-0194	feature serialization
+output-0195	feature serialization
+output-0195a	feature serialization
+output-0195b	feature serialization
+output-0196	feature serialization
+output-0197	feature serialization
+output-0197a	feature serialization
+output-0198	feature serialization
+output-0198a	feature serialization
+output-0199	feature serialization
+output-0199a	feature serialization
+output-0201	feature serialization
+output-0202	feature serialization
+output-0203	feature serialization
+output-0204	feature serialization
+output-0205	feature serialization
+output-0206	feature serialization
+output-0207	feature serialization
+output-0208	feature serialization
+output-0209	feature serialization
+output-0210	feature serialization
+output-0211	feature serialization
+output-0212	feature serialization
+output-0213	feature serialization
+output-0214	feature serialization
+output-0215	feature serialization
+output-0216	feature serialization
+output-0217	feature serialization
+output-0218	feature serialization
+output-0219	feature serialization
+output-0220	feature serialization
+output-0221	feature serialization
+output-0222	feature serialization
+output-0223	feature serialization
+output-0224	feature serialization
+output-0225	feature serialization
+output-0226	feature serialization
+output-0227	feature serialization
+output-0228	feature serialization
+output-0229	feature serialization
+output-0230	feature serialization
+output-0231	feature serialization
+output-0232	feature serialization
+output-0233	feature serialization
+output-0234	feature serialization
+output-0280	feature serialization
+output-0280a	feature serialization
+output-0281	feature serialization
+output-0281a	feature serialization
+output-0282	feature serialization
+output-0282a	feature serialization
+output-0283	feature serialization
+output-0283a	feature serialization
+output-0284	feature serialization
+output-0285	feature serialization
+output-0301	feature serialization
+output-0302	feature serialization
+output-0303	feature serialization
+output-0304	feature serialization
+output-0305	feature serialization
+output-0306	feature serialization
+output-0307	feature serialization
+output-0308	feature serialization
+output-0309	feature serialization
+output-0310	feature serialization
+output-0311	feature serialization
+output-0312	feature serialization
+output-0313	feature serialization
+output-0501	feature serialization
+output-0601	feature serialization
+output-0602a	feature serialization
+output-0602b	feature serialization
+output-0602c	feature serialization
+output-0603a	feature serialization
+output-0603b	feature serialization
+output-0603c	feature serialization
+output-0604	feature serialization
+output-0701	feature serialization
+output-0702	feature serialization
+output-0703	feature serialization
+output-0704	feature serialization
+output-0705	feature serialization
+output-0706	feature serialization
+output-0706a	feature serialization
+output-0707	feature serialization
+output-0708	feature serialization
+output-0709	feature serialization
+output-0710	feature serialization
+output-0711	feature serialization
+output-0712	feature serialization
+output-0713	feature serialization
+output-0714	feature serialization
+output-0715	feature serialization
+output-0716	feature serialization
+output-0717	feature serialization
+output-0718	feature serialization
+output-0719	feature serialization
+output-0720	feature serialization
+output-0721	feature serialization
+output-0722	feature serialization
+output-0723	feature serialization
+output-0724	feature serialization
+output-0725	feature serialization
+output-0726	feature serialization
+param-0101	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+param-0103	not compiled: xsl:param takes no attribute required here
+param-0104	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+param-0108	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+param-0110	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+param-0111	not compiled: xsl:param takes no attribute required here
+param-0112	not compiled: xsl:param takes no attribute required here
+param-0113	not compiled: xsl:param takes no attribute required here
+param-0114	not compiled: xsl:variable takes no attribute department here
+param-0115	not compiled: xsl:variable takes no attribute xsl:department here
+param-0116	initial-template
+param-0117	not compiled: xsl:param takes no attribute required here
+param-0118	not compiled: xsl:param takes no attribute required here
+param-0119	not compiled: xsl:param takes no attribute required here
+param-0120	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+param-0301	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+param-0402	not compiled: xsl:import is not allowed here
+param-0403	not compiled: xsl:import is not allowed here
+param-0501	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+param-0602	not compiled: xsl:import is not allowed here
+param-0701	no context source
+param-0702	initial-template
+param-0703	no context source
+variable-0105	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0106	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0107	feature schema_aware
+variable-0108	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0110	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0112	not compiled: xsl:param takes no attribute required here
+variable-0113	not compiled: xsl:message is not allowed here
+variable-0114	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0115	not compiled: xsl:message is not allowed here
+variable-0116	not compiled: xsl:message is not allowed here
+variable-0117	not compiled: xsl:message is not allowed here
+variable-0118	not compiled: xsl:message is not allowed here
+variable-0120	more than one stylesheet
+variable-0121	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0122	initial-template
+variable-0123	initial-template
+variable-0201	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0202	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0203	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0204	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0205	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0206	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-0301	not compiled: xsl:with-param takes no attribute tunnel here
+variable-0302	not compiled: xsl:with-param takes no attribute tunnel here
+variable-0303	not compiled: xsl:with-param takes no attribute tunnel here
+variable-0401	feature backwards_compatibility
+variable-0501	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+variable-0701	not compiled: xsl:copy-of is not allowed here
+variable-0901	not compiled: xsl:copy-of is not allowed here
+variable-1002	not compiled: xsl:copy-of is not allowed here
+variable-1003	more than one stylesheet
+variable-1005	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-1008	not compiled: xsl:copy-of is not allowed here
+variable-1010	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-1012	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+variable-1301	not compiled: xsl:copy-of is not allowed here
+variable-1901	more than one stylesheet
+variable-1902	more than one stylesheet
+variable-1903	more than one stylesheet
+variable-1904	more than one stylesheet
+variable-1905	more than one stylesheet
+variable-2101	not compiled: xsl:copy-of is not allowed here
+variable-2201	feature backwards_compatibility
+variable-2501	not compiled: xsl:element is not allowed here
+variable-2801	not compiled: xsl:copy is not allowed here
+variable-2901	not compiled: xsl:copy is not allowed here
+variable-3001	not compiled: xsl:copy-of is not allowed here
+variable-3101	more than one stylesheet
+variable-3201	not compiled: xsl:output takes no attribute encoding here
+variable-3301	not compiled: xsl:output takes no attribute encoding here
+variable-3801	not compiled: xsl:output takes no attribute encoding here
+variable-3802	not compiled: xsl:output takes no attribute encoding here
+variable-3901	not compiled: xsl:output takes no attribute encoding here
+variable-4001	not compiled: xsl:output takes no attribute encoding here
+variable-4101	not compiled: xsl:output takes no attribute encoding here
+variable-4201	not compiled: xsl:output takes no attribute encoding here
+variable-4301	not compiled: xsl:output takes no attribute encoding here
+variable-4401	not compiled: xsl:output takes no attribute encoding here
+variable-4402	not compiled: xsl:output takes no attribute encoding here
+variable-4403	not compiled: xsl:output takes no attribute encoding here
+variable-4501	not compiled: xsl:output takes no attribute encoding here
+variable-4601	not compiled: xsl:output takes no attribute encoding here
+variable-4602	not compiled: xsl:output takes no attribute encoding here
+variable-4701	more than one stylesheet
+variable-4702	more than one stylesheet
+variable-4801	not compiled: xsl:output takes no attribute encoding here
+variable-4802	not compiled: xsl:stylesheet takes no attribute expand-text here
+current-001	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+document-0105	initial-template
+document-0106	initial-template
+document-0107	initial-template
+document-0108	initial-template
+document-0109	initial-template
+document-0110	initial-template
+document-0111	initial-template
+document-0112	initial-template
+document-0113	initial-template
+document-0114	initial-template
+document-0115	initial-template
+document-0116	initial-template
+document-0117	initial-template
+document-0118	initial-template
+document-0119	initial-template
+document-0120	initial-template
+document-0201	initial-template
+document-0202	initial-template
+document-0203	initial-template
+document-0204	initial-template
+document-0301	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+document-0302	not compiled: xsl:copy-of is not allowed here
+document-0303	not compiled: xsl:copy-of is not allowed here
+document-0304	needs function Q{http://www.w3.org/2005/xpath-functions}doc#1
+document-0305	not compiled: xsl:copy-of is not allowed here
+document-0306	not compiled: xsl:copy-of is not allowed here
+document-0307	not compiled: xsl:copy-of is not allowed here
+document-0308	not compiled: xsl:strip-space is not allowed here
+document-0309	not compiled: xsl:copy-of is not allowed here
+document-0401	not compiled: xsl:perform-sort is not allowed here
+document-0501	initial-template
+document-0502	initial-template
+document-0503	initial-template
+document-0504	initial-template
+document-0601	not compiled: xsl:copy-of is not allowed here
+document-0701	needs function Q{http://www.w3.org/2005/xpath-functions}doc#1
+document-0801	initial-mode
+document-0802	initial-mode
+document-0803	initial-mode
+document-0901	needs function Q{http://www.w3.org/2005/xpath-functions}doc#1
+document-1001	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+document-1002	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+document-1003	more than one stylesheet
+document-1004	more than one stylesheet
+document-1101	not compiled: xsl:sort is not allowed here
+document-1102	not compiled: xsl:sort is not allowed here
+document-1201	needs function Q{http://www.w3.org/2005/xpath-functions}doc-available#1
+document-1202	not compiled: xsl:copy-of is not allowed here
+document-1301	needs function Q{http://www.w3.org/2005/xpath-functions}doc-available#1
+document-1401	not compiled: xsl:copy-of is not allowed here
+document-1502	not compiled: xsl:strip-space is not allowed here
+document-1503	feature dtd
+document-1901	more than one stylesheet
+document-2002	environment resource
+document-2003	environment resource
+document-2009	initial-template
+document-2011	environment resource
+document-2101	not compiled: xsl:copy-of is not allowed here
+document-2201	not compiled: xsl:element is not allowed here
+document-2301	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+document-2401	initial-template
+document-2402	initial-template
+system-property-001	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-002	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-003	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-004	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-005	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-006	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-007	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-008	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-009	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-010	not compiled: xsl:transform takes no attribute xpath-default-namespace here
+system-property-011	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-012	feature higher_order_functions
+system-property-013	feature higher_order_functions
+system-property-014a	feature higher_order_functions
+system-property-014b	feature higher_order_functions
+system-property-015	feature higher_order_functions
+system-property-016	feature higher_order_functions
+system-property-017	feature higher_order_functions
+system-property-018	feature higher_order_functions
+system-property-019	feature backwards_compatibility
+system-property-019a	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-020	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-021	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-022	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+system-property-023	feature higher_order_functions
+system-property-024	feature higher_order_functions
+system-property-025	no context source
+apply-templates-001	initial-template
+apply-templates-002	initial-template
+conflict-resolution-0102a	spec XSLT10 XSLT20
+conflict-resolution-0102b	spec XSLT10 XSLT20
+conflict-resolution-0104a	spec XSLT10 XSLT20
+conflict-resolution-0104b	spec XSLT10 XSLT20
+conflict-resolution-0108a	spec XSLT10 XSLT20
+conflict-resolution-0108b	spec XSLT10 XSLT20
+conflict-resolution-0110a	spec XSLT10 XSLT20
+conflict-resolution-0110b	spec XSLT10 XSLT20
+conflict-resolution-0401a	spec XSLT20
+conflict-resolution-0401b	spec XSLT20
+conflict-resolution-0401c	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+conflict-resolution-0501	not compiled: xsl:copy is not allowed here
+conflict-resolution-0502	not compiled: xsl:copy is not allowed here
+conflict-resolution-0503	not compiled: xsl:copy is not allowed here
+conflict-resolution-0601	not compiled: xsl:copy is not allowed here
+conflict-resolution-0701	not compiled: xsl:template takes no attribute xpath-default-namespace here
+conflict-resolution-0702	not compiled: out takes no attribute xsl:xpath-default-namespace here
+conflict-resolution-0703	not compiled: xsl:stylesheet takes no attribute xpath-default-namespace here
+conflict-resolution-0801	not compiled: xsl:stylesheet takes no attribute xpath-default-namespace here
+conflict-resolution-0802	not compiled: xsl:stylesheet takes no attribute xpath-default-namespace here
+conflict-resolution-1001	not compiled: xsl:copy-of is not allowed here
+conflict-resolution-1102	not compiled: xsl:apply-imports is not allowed here
+conflict-resolution-1202a	spec XSLT10 XSLT20
+conflict-resolution-1202b	spec XSLT10 XSLT20
+conflict-resolution-1202c	not compiled: xsl:fallback is not allowed here
+conflict-resolution-1204	more than one stylesheet
+conflict-resolution-1301	not compiled: xsl:output takes no attribute encoding here
+conflict-resolution-1401	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+conflict-resolution-1402	feature schema_aware
+conflict-resolution-1501	not compiled: xsl:copy is not allowed here
+conflict-resolution-1601	not compiled: xsl:output takes no attribute encoding here
+conflict-resolution-1602	not compiled: xsl:output takes no attribute encoding here
+conflict-resolution-1603	not compiled: xsl:output takes no attribute encoding here
+conflict-resolution-1701	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+conflict-resolution-1801	not compiled: xsl:output takes no attribute encoding here
+attribute-0001	initial-template
+attribute-0002	initial-template
+attribute-0003	initial-template
+attribute-0004	initial-template
+attribute-0005	initial-template
+attribute-0301	feature serialization
+attribute-0401	not compiled: xsl:message is not allowed here
+attribute-0501	feature dtd
+attribute-0601	not compiled: xsl:attribute takes no attribute namespace here
+attribute-0701	feature serialization
+attribute-0802	not compiled: xsl:element is not allowed here
+attribute-0803	not compiled: xsl:element is not allowed here
+attribute-0804	not compiled: xsl:element is not allowed here
+attribute-0805	not compiled: xsl:element is not allowed here
+attribute-0806	feature namespace_axis
+attribute-0807	not compiled: xsl:element is not allowed here
+attribute-0901	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+attribute-1101	feature serialization
+attribute-1301	not compiled: xsl:attribute takes no attribute namespace here
+attribute-1302	not compiled: xsl:attribute takes no attribute namespace here
+attribute-1401	not compiled: xsl:element is not allowed here
+attribute-1501	feature schema_aware
+attribute-1502	feature schema_aware
+attribute-1503	feature schema_aware
+attribute-1504	feature schema_aware
+attribute-1505	feature schema_aware
+attribute-1506	feature schema_aware
+attribute-1507	feature schema_aware
+call-template-0001	initial-template
+call-template-0101	initial-template
+call-template-0102	initial-template
+call-template-0103	initial-template
+call-template-0104	initial-template
+call-template-0105	initial-template
+call-template-0106	not compiled: xsl:output takes no attribute encoding here
+call-template-0107	initial-template
+call-template-0108	initial-template
+call-template-0109	initial-template
+call-template-0110	no context source
+call-template-0111	initial-template
+call-template-0201	initial-template
+call-template-0401	spec XSLT20
+call-template-0401a	initial-template
+call-template-0501	not compiled: xsl:param takes no attribute required here
+call-template-0702	not compiled: xsl:template takes no attribute exclude-result-prefixes here
+call-template-0703	not compiled: xsl:template takes no attribute exclude-result-prefixes here
+call-template-1001	not compiled: xsl:element is not allowed here
+call-template-1002	not compiled: xsl:element is not allowed here
+call-template-1003	no context source
+call-template-1401	not compiled: xsl:number takes no attribute format here
+call-template-1701	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+call-template-1801	more than one stylesheet
+call-template-1802	more than one stylesheet
+call-template-1803	more than one stylesheet
+call-template-2101	not compiled: xsl:param takes no attribute required here
+call-template-2102	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+choose-0102	not compiled: xsl:strip-space is not allowed here
+choose-0103	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+choose-0104	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+choose-0105	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+choose-0106	initial-template
+choose-0107	initial-template
+choose-0202	no context source
+choose-0606	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-0607	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-0608	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-0609	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-1204	not compiled: xsl:choose takes no attribute default-collation here
+choose-1501	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-1502	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-1601	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-1703	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-1704	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-1705	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-1706	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+choose-1803	not compiled: xsl:when is not allowed here
+choose-1804	not compiled: xsl:otherwise is not allowed here
+choose-1901	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+choose-1902	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+choose-1903	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+choose-1904	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+choose-1905	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+lre-003	not compiled: out takes no attribute xsl:exclude-result-prefixes here
+lre-004	not compiled: sits takes no attribute xsl:exclude-result-prefixes here
+lre-005	not compiled: out takes no attribute xsl:exclude-result-prefixes here
+lre-006	not compiled: xsl:import is not allowed here
+lre-008	not compiled: xsl:element is not allowed here
+lre-009	not compiled: xsl:output takes no attribute encoding here
+lre-010	not compiled: xsl:stylesheet takes no attribute extension-element-prefixes here
+lre-011	output
+lre-013	not compiled: sits takes no attribute xsl:exclude-result-prefixes here
+lre-014	not compiled: minding takes no attribute xsl:exclude-result-prefixes here
+lre-015	not compiled: xsl:stylesheet takes no attribute extension-element-prefixes here
+lre-016	not compiled: out takes no attribute xsl:extension-element-prefixes here
+lre-017	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+lre-018	not compiled: bdd:out takes no attribute xsl:exclude-result-prefixes here
+lre-019	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+lre-020	not compiled: out takes no attribute xsl:if here
+lre-021	not compiled: xsl:transform takes no attribute extension-element-prefixes here
+lre-022	not compiled: xsl:element is not allowed here
+lre-023	not compiled: xsl:element is not allowed here
+lre-024	not compiled: xsl:element is not allowed here
+lre-025	no context source
+lre-026	feature higher_order_functions
+lre-027	initial-template
+lre-028	initial-template
+lre-104	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+lre-105	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+lre-106	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+lre-107	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+lre-108	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+lre-109	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+next-match-004	more than one stylesheet
+next-match-005	more than one stylesheet
+next-match-006	more than one stylesheet
+next-match-007	more than one stylesheet
+next-match-008	more than one stylesheet
+next-match-010	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+next-match-011	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+next-match-012	not compiled: xsl:import is not allowed here
+next-match-014	not compiled: xsl:strip-space is not allowed here
+next-match-015	not compiled: xsl:strip-space is not allowed here
+next-match-016	more than one stylesheet
+next-match-017	more than one stylesheet
+next-match-019	more than one stylesheet
+next-match-020	not compiled: xsl:output takes no attribute encoding here
+next-match-021	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+next-match-022	not compiled: xsl:apply-imports is not allowed here
+next-match-023	not compiled: xsl:output takes no attribute encoding here
+next-match-024	not compiled: xsl:output takes no attribute encoding here
+next-match-025	not compiled: xsl:output takes no attribute encoding here
+next-match-026	not compiled: xsl:output takes no attribute encoding here
+next-match-027	no context source
+next-match-028	no context source
+next-match-029	not compiled: xsl:strip-space is not allowed here
+next-match-030	not compiled: xsl:strip-space is not allowed here
+next-match-031	not compiled: xsl:strip-space is not allowed here
+next-match-032	no context source
+next-match-033	not compiled: xsl:mode is not allowed here
+next-match-034	not compiled: xsl:mode is not allowed here
+next-match-035	not compiled: xsl:transform takes no attribute expand-text here
+next-match-036	package
+next-match-037	package
+next-match-039	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+next-match-040	package
+number-0101	not compiled: xsl:strip-space is not allowed here
+number-0102	not compiled: xsl:number takes no attribute value here
+number-0103	not compiled: xsl:number takes no attribute value here
+number-0104	not compiled: xsl:number takes no attribute select here
+number-0105	not compiled: xsl:number takes no attribute select here
+number-0106	not compiled: xsl:number takes no attribute select here
+number-0107	initial-template
+number-0108	initial-template
+number-0109	initial-template
+number-0110	no context source
+number-0111	no context source
+number-0202	initial-template
+number-0301	not compiled: xsl:number takes no attribute format here
+number-0401	not compiled: xsl:strip-space is not allowed here
+number-0402	not compiled: xsl:number takes no attribute from here
+number-0403	not compiled: xsl:number takes no attribute from here
+number-0404	not compiled: xsl:number takes no attribute value here
+number-0405	not compiled: xsl:number takes no attribute from here
+number-0406	not compiled: xsl:number takes no attribute from here
+number-0407	not compiled: xsl:number takes no attribute from here
+number-0501	not compiled: xsl:number takes no attribute from here
+number-0601	not compiled: xsl:number takes no attribute value here
+number-0602	not compiled: xsl:number takes no attribute value here
+number-0603	not compiled: xsl:number takes no attribute value here
+number-0604	not compiled: xsl:number takes no attribute value here
+number-0701	not compiled: xsl:copy is not allowed here
+number-0801	not compiled: xsl:number takes no attribute value here
+number-0802	languages_for_numbering de
+number-0803	not compiled: xsl:number takes no attribute value here
+number-0804	not compiled: xsl:number takes no attribute value here
+number-0805	not compiled: xsl:number takes no attribute value here
+number-0806	not compiled: xsl:number takes no attribute format here
+number-0807	maximum_number_of_decimal_digits 101
+number-0808	not compiled: xsl:number takes no attribute value here
+number-0809	not compiled: xsl:number takes no attribute value here
+number-0810	not compiled: doc is not allowed here
+number-0811	not compiled: doc is not allowed here
+number-0812	languages_for_numbering de
+number-0813	languages_for_numbering de
+number-0814	feature backwards_compatibility
+number-0815	feature backwards_compatibility
+number-0816	not compiled: xsl:number takes no attribute value here
+number-0817	not compiled: xsl:number takes no attribute value here
+number-0818	not compiled: xsl:number takes no attribute select here
+number-0819	combinations_for_numbering CIRCLED DIGIT ONE
+number-0820	combinations_for_numbering PARENTHESIZED DIGIT ONE
+number-0821	combinations_for_numbering DIGIT ONE FULL STOP
+number-0822	not compiled: xsl:output takes no attribute encoding here
+number-0823	not compiled: xsl:output/@method cannot be `text`
+number-0824	not compiled: xsl:output/@method cannot be `text`
+number-0825	not compiled: xsl:output/@method cannot be `text`
+number-0826	not compiled: xsl:output/@method cannot be `text`
+number-0827	not compiled: xsl:output takes no attribute encoding here
+number-0828	languages_for_numbering de
+number-0829	languages_for_numbering it
+number-0901	combinations_for_numbering GREEK SMALL LETTER ALPHA (TRADITIONAL)
+number-0902	combinations_for_numbering GREEK SMALL LETTER ALPHA (ALPHABETIC)
+number-1001	not compiled: xsl:number takes no attribute select here
+number-1002	not compiled: xsl:number takes no attribute select here
+number-1003	not compiled: xsl:number takes no attribute select here
+number-1004	not compiled: xsl:iterate is not allowed here
+number-1005	not compiled: xsl:number takes no attribute select here
+number-1101	not compiled: xsl:number/@level cannot be `any`
+number-1201	not compiled: xsl:number takes no attribute format here
+number-1301	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+number-1401	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+number-1501	not compiled: xsl:number/@level cannot be `any`
+number-1502	not compiled: xsl:number takes no attribute from here
+number-1601	not compiled: xsl:number takes no attribute format here
+number-1701	not compiled: xsl:copy is not allowed here
+number-1702	not compiled: xsl:copy is not allowed here
+number-1801	not compiled: xsl:copy is not allowed here
+number-1901	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+number-1902	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+number-1903	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+number-1904	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+number-2002	not compiled: xsl:number takes no attribute format here
+number-2003	not compiled: xsl:number takes no attribute format here
+number-2201	not compiled: xsl:number takes no attribute from here
+number-2301	not compiled: xsl:number takes no attribute format here
+number-2401	not compiled: xsl:number takes no attribute format here
+number-2402	not compiled: xsl:number takes no attribute format here
+number-2501	not compiled: xsl:number takes no attribute from here
+number-2502	not compiled: xsl:number takes no attribute from here
+number-2503	not compiled: xsl:number takes no attribute from here
+number-2504	not compiled: xsl:output takes no attribute encoding here
+number-2505	not compiled: xsl:output takes no attribute encoding here
+number-2506	not compiled: xsl:output takes no attribute encoding here
+number-2601	not compiled: xsl:number takes no attribute from here
+number-2602	not compiled: xsl:number takes no attribute from here
+number-2701	not compiled: xsl:number takes no attribute format here
+number-2801	not compiled: xsl:number takes no attribute from here
+number-2802	not compiled: xsl:number takes no attribute from here
+number-2803	not compiled: xsl:number takes no attribute from here
+number-2804	not compiled: xsl:number takes no attribute format here
+number-2805	not compiled: xsl:number takes no attribute format here
+number-2806	not compiled: xsl:number takes no attribute format here
+number-2807	not compiled: xsl:number takes no attribute format here
+number-2808	not compiled: xsl:number takes no attribute format here
+number-2809	not compiled: xsl:number takes no attribute format here
+number-2810	not compiled: xsl:number takes no attribute format here
+number-2811	not compiled: xsl:number takes no attribute from here
+number-2812	not compiled: xsl:number takes no attribute from here
+number-2813	not compiled: xsl:number takes no attribute from here
+number-2814	not compiled: xsl:number takes no attribute format here
+number-2901	not compiled: xsl:number takes no attribute from here
+number-2902	not compiled: xsl:number takes no attribute from here
+number-3001	not compiled: xsl:number takes no attribute format here
+number-3002	not compiled: xsl:sort is not allowed here
+number-3003	not compiled: xsl:sort is not allowed here
+number-3101	not compiled: xsl:sort is not allowed here
+number-3201	not compiled: xsl:number takes no attribute format here
+number-3202	not compiled: xsl:number takes no attribute format here
+number-3203	not compiled: xsl:number takes no attribute format here
+number-3204	not compiled: xsl:number takes no attribute format here
+number-3205	not compiled: xsl:number takes no attribute format here
+number-3206	not compiled: xsl:number takes no attribute format here
+number-3207	not compiled: xsl:number takes no attribute format here
+number-3208	not compiled: xsl:number takes no attribute format here
+number-3209	not compiled: xsl:number takes no attribute format here
+number-3210	not compiled: xsl:number takes no attribute format here
+number-3211	not compiled: xsl:number takes no attribute format here
+number-3212	not compiled: xsl:number takes no attribute format here
+number-3213	not compiled: xsl:number takes no attribute format here
+number-3214	not compiled: xsl:number takes no attribute format here
+number-3215	not compiled: xsl:number takes no attribute format here
+number-3216	not compiled: xsl:number takes no attribute format here
+number-3217	not compiled: xsl:number takes no attribute format here
+number-3218	not compiled: xsl:number takes no attribute format here
+number-3219	not compiled: xsl:number takes no attribute format here
+number-3220	not compiled: xsl:number takes no attribute format here
+number-3221	not compiled: xsl:number takes no attribute format here
+number-3222	not compiled: xsl:number takes no attribute format here
+number-3223	not compiled: xsl:number takes no attribute format here
+number-3224	not compiled: xsl:number takes no attribute format here
+number-3225	not compiled: xsl:number takes no attribute from here
+number-3226	not compiled: xsl:number takes no attribute from here
+number-3227	not compiled: xsl:number takes no attribute from here
+number-3228	not compiled: xsl:number takes no attribute from here
+number-3229	not compiled: xsl:number takes no attribute from here
+number-3230	not compiled: xsl:number takes no attribute format here
+number-3231	not compiled: xsl:number takes no attribute format here
+number-3301	not compiled: xsl:number takes no attribute format here
+number-3401	not compiled: xsl:number takes no attribute format here
+number-3402	not compiled: xsl:number takes no attribute from here
+number-3403	not compiled: xsl:number takes no attribute from here
+number-3404	not compiled: xsl:number takes no attribute from here
+number-3405	not compiled: xsl:key is not allowed here
+number-3501	not compiled: xsl:number takes no attribute from here
+number-3601	not compiled: xsl:number takes no attribute from here
+number-3701	not compiled: xsl:number takes no attribute from here
+number-3702	not compiled: xsl:number takes no attribute from here
+number-3801	not compiled: xsl:number takes no attribute from here
+number-3802	not compiled: xsl:number takes no attribute from here
+number-3901	not compiled: xsl:number takes no attribute from here
+number-4001	not compiled: xsl:number takes no attribute from here
+number-4101	not compiled: xsl:number takes no attribute format here
+number-4201	not compiled: xsl:element is not allowed here
+number-4202	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+number-4301	not compiled: xsl:element is not allowed here
+number-4401	not compiled: xsl:element is not allowed here
+number-4402	not compiled: xsl:element is not allowed here
+number-4501	feature dtd
+number-4601	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+number-4701	not compiled: xsl:strip-space is not allowed here
+number-5001	combinations_for_numbering CIRCLED DIGIT ONE
+number-5002	combinations_for_numbering CIRCLED DIGIT ONE
+number-5003	combinations_for_numbering CIRCLED DIGIT ONE
+number-5004	combinations_for_numbering CIRCLED DIGIT ONE
+number-5005	combinations_for_numbering CIRCLED DIGIT ONE
+number-5006	combinations_for_numbering CIRCLED DIGIT ONE
+number-5007	combinations_for_numbering CIRCLED DIGIT ONE
+number-5008	combinations_for_numbering CIRCLED DIGIT ONE
+number-5009	combinations_for_numbering CIRCLED DIGIT ONE
+number-5010	combinations_for_numbering CIRCLED DIGIT ONE
+number-5011	combinations_for_numbering CIRCLED DIGIT ONE
+number-5012	combinations_for_numbering CIRCLED DIGIT ONE
+number-5013	combinations_for_numbering CIRCLED DIGIT ONE
+number-5014	combinations_for_numbering CIRCLED DIGIT ONE
+number-5015	combinations_for_numbering CIRCLED DIGIT ONE
+number-5016	combinations_for_numbering CIRCLED DIGIT ONE
+number-5017	combinations_for_numbering PARENTHESIZED DIGIT ONE
+number-5018	combinations_for_numbering PARENTHESIZED DIGIT ONE
+number-5019	combinations_for_numbering PARENTHESIZED DIGIT ONE
+number-5020	combinations_for_numbering PARENTHESIZED DIGIT ONE
+number-5021	combinations_for_numbering PARENTHESIZED DIGIT ONE
+number-5022	combinations_for_numbering PARENTHESIZED DIGIT ONE
+number-5023	combinations_for_numbering DIGIT ONE FULL STOP
+number-5024	combinations_for_numbering DIGIT ONE FULL STOP
+number-5025	combinations_for_numbering DIGIT ONE FULL STOP
+number-5026	combinations_for_numbering DIGIT ONE FULL STOP
+number-5027	combinations_for_numbering DIGIT ONE FULL STOP
+number-5028	combinations_for_numbering DIGIT ONE FULL STOP
+number-5029	combinations_for_numbering DIGIT ONE FULL STOP
+number-5030	combinations_for_numbering DIGIT ONE FULL STOP
+number-5031	combinations_for_numbering DIGIT ONE FULL STOP
+number-5032	combinations_for_numbering DIGIT ONE FULL STOP
+number-5033	combinations_for_numbering DIGIT ONE FULL STOP
+number-5034	combinations_for_numbering DIGIT ONE FULL STOP
+number-5035	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5036	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5037	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5038	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5039	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5040	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5041	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5042	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5043	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5044	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5045	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5046	combinations_for_numbering DINGBAT NEGATIVE CIRCLED DIGIT ONE
+number-5047	combinations_for_numbering DOUBLE CIRCLED DIGIT ONE
+number-5048	combinations_for_numbering DOUBLE CIRCLED DIGIT ONE
+number-5049	combinations_for_numbering DOUBLE CIRCLED DIGIT ONE
+number-5050	combinations_for_numbering DOUBLE CIRCLED DIGIT ONE
+number-5051	combinations_for_numbering DINGBAT CIRCLED SANS-SERIF DIGIT ONE
+number-5052	combinations_for_numbering DINGBAT CIRCLED SANS-SERIF DIGIT ONE
+number-5053	combinations_for_numbering DINGBAT CIRCLED SANS-SERIF DIGIT ONE
+number-5054	combinations_for_numbering DINGBAT CIRCLED SANS-SERIF DIGIT ONE
+number-5055	combinations_for_numbering DINGBAT CIRCLED SANS-SERIF DIGIT ONE
+number-5056	combinations_for_numbering DINGBAT CIRCLED SANS-SERIF DIGIT ONE
+number-5057	combinations_for_numbering DINGBAT CIRCLED SANS-SERIF DIGIT ONE
+number-5058	combinations_for_numbering DINGBAT CIRCLED SANS-SERIF DIGIT ONE
+number-5059	combinations_for_numbering DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE
+number-5060	combinations_for_numbering DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE
+number-5061	combinations_for_numbering DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE
+number-5062	combinations_for_numbering DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE
+number-5063	combinations_for_numbering DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE
+number-5064	combinations_for_numbering DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE
+number-5065	combinations_for_numbering DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE
+number-5066	combinations_for_numbering DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE
+number-5067	combinations_for_numbering PARENTHESIZED IDEOGRAPH ONE
+number-5068	combinations_for_numbering PARENTHESIZED IDEOGRAPH ONE
+number-5069	combinations_for_numbering PARENTHESIZED IDEOGRAPH ONE
+number-5070	combinations_for_numbering PARENTHESIZED IDEOGRAPH ONE
+number-5071	combinations_for_numbering CIRCLED IDEOGRAPH ONE
+number-5072	combinations_for_numbering CIRCLED IDEOGRAPH ONE
+number-5073	combinations_for_numbering CIRCLED IDEOGRAPH ONE
+number-5074	combinations_for_numbering CIRCLED IDEOGRAPH ONE
+number-5075	combinations_for_numbering AEGEAN NUMBER ONE
+number-5076	combinations_for_numbering AEGEAN NUMBER ONE
+number-5077	combinations_for_numbering AEGEAN NUMBER ONE
+number-5078	combinations_for_numbering AEGEAN NUMBER ONE
+number-5079	combinations_for_numbering COPTIC EPACT DIGIT ONE
+number-5080	combinations_for_numbering COPTIC EPACT DIGIT ONE
+number-5081	combinations_for_numbering COPTIC EPACT DIGIT ONE
+number-5082	combinations_for_numbering COPTIC EPACT DIGIT ONE
+number-5083	combinations_for_numbering RUMI DIGIT ONE
+number-5084	combinations_for_numbering RUMI DIGIT ONE
+number-5085	combinations_for_numbering RUMI DIGIT ONE
+number-5086	combinations_for_numbering RUMI DIGIT ONE
+number-5087	combinations_for_numbering BRAHMI NUMBER ONE
+number-5088	combinations_for_numbering BRAHMI NUMBER ONE
+number-5089	combinations_for_numbering BRAHMI NUMBER ONE
+number-5090	combinations_for_numbering BRAHMI NUMBER ONE
+number-5091	combinations_for_numbering SINHALA ARCHAIC DIGIT ONE
+number-5092	combinations_for_numbering SINHALA ARCHAIC DIGIT ONE
+number-5093	combinations_for_numbering SINHALA ARCHAIC DIGIT ONE
+number-5094	combinations_for_numbering SINHALA ARCHAIC DIGIT ONE
+number-5095	combinations_for_numbering COUNTING ROD UNIT DIGIT ONE
+number-5096	combinations_for_numbering COUNTING ROD UNIT DIGIT ONE
+number-5097	combinations_for_numbering MENDE KIKAKUI DIGIT ONE
+number-5098	combinations_for_numbering MENDE KIKAKUI DIGIT ONE
+number-5099	combinations_for_numbering DIGIT ONE COMMA
+number-5100	combinations_for_numbering DIGIT ONE COMMA
+number-5101	combinations_for_numbering DIGIT ONE COMMA
+number-5102	combinations_for_numbering DIGIT ONE COMMA
+sequence-0101	needs function Q{http://www.w3.org/2005/xpath-functions}data#1
+sequence-0102	not compiled: xsl:processing-instruction is not allowed here
+sequence-0103	needs function Q{http://www.w3.org/2005/xpath-functions}generate-id#1
+sequence-0104	not compiled: xsl:copy-of is not allowed here
+sequence-0105	not compiled: xsl:copy-of is not allowed here
+sequence-0109	not compiled: xsl:copy-of is not allowed here
+sequence-0113	feature namespace_axis
+sequence-0116	not compiled: xsl:template takes no attribute as here
+sequence-0117	not compiled: xsl:copy-of is not allowed here
+sequence-0119	feature backwards_compatibility
+sequence-0120	needs function Q{http://www.w3.org/2005/xpath-functions}unordered#1
+sequence-0121	not compiled: xsl:fallback is not allowed here
+sequence-0122	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+sequence-0123	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+sequence-0124	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+sequence-0125	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+sequence-0127	not compiled: xsl:copy is not allowed here
+sequence-0133	not compiled: xsl:template takes no attribute as here
+sequence-0134	not compiled: xsl:template takes no attribute as here
+sequence-0135	not compiled: xsl:copy-of is not allowed here
+sequence-0136	not compiled: xsl:copy-of is not allowed here
+sequence-0137	spec XSLT20
+sequence-0138	not compiled: xsl:stylesheet takes no attribute exclude-result-prefixes here
+sequence-0139	not compiled: xsl:sort is not allowed here
+sequence-0201	not compiled: xsl:output takes no attribute encoding here
+sequence-0202	not compiled: xsl:output takes no attribute encoding here
+sequence-0301	not compiled: xsl:output takes no attribute encoding here
+sequence-0302	not compiled: xsl:output takes no attribute encoding here
+sequence-0303	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-0304	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-0305	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-0306	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-0307	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-0402	not compiled: xsl:copy-of is not allowed here
+sequence-0403	not compiled: xsl:output takes no attribute encoding here
+sequence-0501	not compiled: xsl:copy-of is not allowed here
+sequence-0601	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-0705	not compiled: xsl:output takes no attribute encoding here
+sequence-0706	not compiled: xsl:output takes no attribute encoding here
+sequence-0901	not compiled: xsl:output takes no attribute encoding here
+sequence-1001	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-1004	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-1101	needs function Q{http://www.w3.org/2005/xpath-functions}format-number#2
+sequence-1201	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-1203	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-1204	not compiled: xsl:output takes no attribute encoding here
+sequence-1401	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-1402	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-1501	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-1601	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-1701	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-1801	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-1901	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-2001	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-2002	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+sequence-2101	not compiled: xsl:output takes no attribute encoding here
+sequence-2301	not compiled: xsl:output takes no attribute encoding here
+sequence-2401a	spec XSLT20
+sequence-2402a	spec XSLT20
+sequence-2402b	needs function Q{http://www.w3.org/2005/xpath-functions}data#1
+sequence-2403a	spec XSLT20
+sequence-2403b	not compiled: xsl:element is not allowed here
+built-in-templates-0201	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+built-in-templates-0202	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+built-in-templates-0301	not compiled: xsl:transform takes no attribute exclude-result-prefixes here
+built-in-templates-0302	feature schema_aware
+initial-mode-001	initial-mode
+initial-mode-002	initial-mode
+initial-mode-003	initial-mode
+initial-mode-004	initial-mode
+initial-mode-005	initial-mode
+initial-template-001	initial-template
+initial-template-002	initial-template
+initial-template-002a	spec XSLT20
+initial-template-003	initial-template
+initial-template-003a	spec XSLT20
+initial-template-004	initial-template
+initial-template-080	initial-template
+initial-template-081	initial-template
+initial-template-901	initial-template
+initial-template-902	initial-template
+initial-template-902a	spec XSLT20

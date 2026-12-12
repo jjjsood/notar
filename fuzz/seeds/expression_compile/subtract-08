@@ -1,0 +1,1 @@
+tokenize("abcdef", "[a-z-[aeiou]]")

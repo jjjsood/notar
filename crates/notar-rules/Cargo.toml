@@ -1,0 +1,47 @@
+[package]
+name = "notar-rules"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+# The embedded rule packs, one feature per specification.
+en16931 = []
+xrechnung = []
+facturx = []
+# One loaded schema set for each scenario of a pack.
+xsd = ["dep:notar-xsd"]
+# Loading a pack from the bytes of one pack file.
+loader = ["dep:p256", "dep:base64ct"]
+# The English and German message catalogues, which `Messages::built` reads.
+i18n-en = []
+i18n-de = []
+
+[dependencies]
+notar-xml = { path = "../notar-xml" }
+notar-schematron = { path = "../notar-schematron" }
+notar-xpath = { path = "../notar-xpath" }
+notar-xsd = { path = "../notar-xsd", optional = true }
+notar-xslt = { path = "../notar-xslt" }
+sha2 = "0.11"
+# Signature checks of pack files. The default features of `p256` bring in an RNG.
+p256 = { version = "0.14", default-features = false, features = ["ecdsa", "pem"], optional = true }
+base64ct = { version = "1.8", optional = true }
+
+[dev-dependencies]
+# The tests exercise the optional features.
+notar-rules = { path = ".", features = ["loader", "xsd", "en16931", "xrechnung", "facturx", "i18n-en", "i18n-de"] }
+notar-conformance = { path = "../notar-conformance" }
+serde_json = "1"
+# The default features name `zlib-rs`, which puts it into the lockfile.
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
+# Signing in the tests.
+p256 = { version = "0.14", default-features = false, features = ["ecdsa", "pem", "alloc"] }
+base64ct = { version = "1.8", features = ["alloc"] }
+tar = { version = "0.4.46", default-features = false }
+zip = { version = "9.9", default-features = false, features = ["deflate-flate2"] }
+
+[lints]
+workspace = true

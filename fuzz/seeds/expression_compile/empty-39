@@ -1,0 +1,1 @@
+count(tokenize("a b c"))

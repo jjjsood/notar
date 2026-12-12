@@ -1,0 +1,1 @@
+matches("abc1", "^\i\c*$")

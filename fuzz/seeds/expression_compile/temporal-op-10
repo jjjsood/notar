@@ -1,0 +1,1 @@
+('2026-01-31T23:59:59.5Z' cast as xs:dateTime) - ('-PT36H' cast as xs:dayTimeDuration)

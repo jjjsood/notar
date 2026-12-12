@@ -1,0 +1,1 @@
+('PT1S' cast as xs:dayTimeDuration) div ('PT3S' cast as xs:dayTimeDuration)

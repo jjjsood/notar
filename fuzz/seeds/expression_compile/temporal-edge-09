@@ -1,0 +1,1 @@
+('-2147483647-01-01' cast as xs:date) - ('P1Y' cast as xs:yearMonthDuration)

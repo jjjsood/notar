@@ -1,0 +1,53 @@
+[package]
+name = "notar-fuzz"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+# A workspace of its own: libFuzzer stays out of the shipped dependency graph.
+[workspace]
+members = ["."]
+
+[dependencies]
+libfuzzer-sys = "0.4.13"
+notar-xml = { path = "../crates/notar-xml" }
+notar-xpath = { path = "../crates/notar-xpath" }
+notar-xsd = { path = "../crates/notar-xsd" }
+
+[[bin]]
+name = "parse_round_trip"
+path = "fuzz_targets/parse_round_trip.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "expression_compile"
+path = "fuzz_targets/expression_compile.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "regex_match"
+path = "fuzz_targets/regex_match.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "expression_evaluate"
+path = "fuzz_targets/expression_evaluate.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "schema_validate"
+path = "fuzz_targets/schema_validate.rs"
+test = false
+doc = false
+bench = false

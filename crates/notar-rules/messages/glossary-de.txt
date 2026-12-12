@@ -1,0 +1,234 @@
+A VAT breakdown	Eine Umsatzsteueraufschlüsselung
+An Invoice	Eine Rechnung
+BG-1	Hinweise zur Rechnung
+BG-10	Zahlungsempfänger
+BG-11	Steuerlicher Vertreter des Verkäufers
+BG-12	Postanschrift des steuerlichen Vertreters des Verkäufers
+BG-14	Rechnungszeitraum
+BG-15	Lieferanschrift
+BG-16	Zahlungsanweisungen
+BG-17	Überweisung
+BG-18	Zahlungskarteninformation
+BG-19	Lastschrift
+BG-20	Nachlass auf Dokumentenebene
+BG-21	Zuschlag auf Dokumentenebene
+BG-23	Umsatzsteueraufschlüsselung
+BG-24	Rechnungsbegründende Unterlagen
+BG-25	Rechnungsposition
+BG-26	Zeitraum der Rechnungsposition
+BG-27	Nachlass der Rechnungsposition
+BG-28	Zuschlag der Rechnungsposition
+BG-3	Verweis auf vorangegangene Rechnung
+BG-32	Artikeleigenschaft
+BG-4	Verkäufer
+BG-5	Postanschrift des Verkäufers
+BG-6	Kontaktdaten des Verkäufers
+BG-8	Postanschrift des Käufers
+BG-X-42	Gebühr für Logistikdienstleistungen
+BT-1	Rechnungsnummer
+BT-10	Referenz des Käufers
+BT-100	Grundbetrag des Zuschlags auf Dokumentenebene
+BT-102	Code der Umsatzsteuerkategorie des Zuschlags auf Dokumentenebene
+BT-103	Umsatzsteuersatz des Zuschlags auf Dokumentenebene
+BT-104	Grund des Zuschlags auf Dokumentenebene
+BT-105	Code des Zuschlagsgrundes auf Dokumentenebene
+BT-106	Summe der Nettobeträge der Rechnungspositionen
+BT-107	Summe der Nachlässe auf Dokumentenebene
+BT-108	Summe der Zuschläge auf Dokumentenebene
+BT-109	Gesamtbetrag der Rechnung ohne Umsatzsteuer
+BT-110	Gesamtbetrag der Umsatzsteuer der Rechnung
+BT-110-0	Währungscode des Gesamtbetrags der Umsatzsteuer der Rechnung
+BT-111	Gesamtbetrag der Umsatzsteuer in der Umsatzsteuerwährung
+BT-111-1	Währungscode des Gesamtbetrags der Umsatzsteuer in der Umsatzsteuerwährung
+BT-112	Gesamtbetrag der Rechnung mit Umsatzsteuer
+BT-113	Bereits gezahlter Betrag
+BT-114	Rundungsbetrag
+BT-115	Fälliger Zahlungsbetrag
+BT-116	Steuerbemessungsgrundlage der Umsatzsteuerkategorie
+BT-117	Steuerbetrag der Umsatzsteuerkategorie
+BT-118	Code der Umsatzsteuerkategorie
+BT-119	Umsatzsteuersatz der Umsatzsteuerkategorie
+BT-12	Vertragskennung
+BT-120	Grund der Umsatzsteuerbefreiung
+BT-121	Code des Grundes der Umsatzsteuerbefreiung
+BT-122	Kennung der rechnungsbegründenden Unterlage
+BT-123	Beschreibung der rechnungsbegründenden Unterlage
+BT-124	Speicherort des externen Dokuments
+BT-125	Beigefügtes Dokument
+BT-126	Kennung der Rechnungsposition
+BT-127	Hinweis zur Rechnungsposition
+BT-128	Kennung des Objekts der Rechnungsposition
+BT-128-1	Schemakennung der Kennung des Objekts der Rechnungsposition
+BT-129	In Rechnung gestellte Menge
+BT-130	Code der Maßeinheit der in Rechnung gestellten Menge
+BT-131	Nettobetrag der Rechnungsposition
+BT-134	Beginn des Zeitraums der Rechnungsposition
+BT-135	Ende des Zeitraums der Rechnungsposition
+BT-136	Betrag des Nachlasses der Rechnungsposition
+BT-137	Grundbetrag des Nachlasses der Rechnungsposition
+BT-139	Grund des Nachlasses der Rechnungsposition
+BT-140	Code des Nachlassgrundes der Rechnungsposition
+BT-141	Betrag des Zuschlags der Rechnungsposition
+BT-142	Grundbetrag des Zuschlags der Rechnungsposition
+BT-144	Grund des Zuschlags der Rechnungsposition
+BT-145	Code des Zuschlagsgrundes der Rechnungsposition
+BT-146	Nettopreis des Artikels
+BT-147	Nachlass auf den Preis des Artikels
+BT-148	Bruttopreis des Artikels
+BT-149	Basismenge des Artikelpreises
+BT-151	Code der Umsatzsteuerkategorie des in Rechnung gestellten Artikels
+BT-152	Umsatzsteuersatz des in Rechnung gestellten Artikels
+BT-153	Name des Artikels
+BT-157	Standardkennung des Artikels
+BT-158	Kennung der Artikelklassifizierung
+BT-160	Name der Artikeleigenschaft
+BT-161	Wert der Artikeleigenschaft
+BT-17	Kennung der Ausschreibung oder des Loses
+BT-173	Grund der Umsatzsteuerbefreiung des Nachlasses auf Dokumentenebene
+BT-174	Code des Grundes der Umsatzsteuerbefreiung des Nachlasses auf Dokumentenebene
+BT-175	Grund der Umsatzsteuerbefreiung des Zuschlags auf Dokumentenebene
+BT-176	Code des Grundes der Umsatzsteuerbefreiung des Zuschlags auf Dokumentenebene
+BT-177	Code der sonstigen Steuer auf Dokumentenebene
+BT-179	Betrag des für Dritte eingezogenen Zuschlags
+BT-18	Kennung des Rechnungsobjekts
+BT-193	Code der sonstigen Steuer der Rechnungsposition
+BT-194	Grund der Umsatzsteuerbefreiung der Rechnungsposition
+BT-195	Code des Grundes der Umsatzsteuerbefreiung der Rechnungsposition
+BT-2	Rechnungsdatum
+BT-20	Zahlungsbedingungen
+BT-21	Betreffcode des Hinweises zur Rechnung
+BT-22	Hinweis zur Rechnung
+BT-23	Geschäftsprozesstyp
+BT-24	Spezifikationskennung
+BT-25	Nummer der vorangegangenen Rechnung
+BT-26	Datum der vorangegangenen Rechnung
+BT-27	Name des Verkäufers
+BT-29	Kennung des Verkäufers
+BT-29-1	Schemakennung der Kennung des Verkäufers
+BT-3	Code des Rechnungstyps
+BT-30	Kennung der rechtlichen Registrierung des Verkäufers
+BT-31	Umsatzsteuer-Identifikationsnummer des Verkäufers
+BT-32	Steuernummer des Verkäufers
+BT-34	Elektronische Adresse des Verkäufers
+BT-34-1	Schemakennung der elektronischen Adresse des Verkäufers
+BT-35	Adresszeile 1 des Verkäufers
+BT-37	Ort des Verkäufers
+BT-38	Postleitzahl des Verkäufers
+BT-40	Ländercode des Verkäufers
+BT-41	Kontaktstelle des Verkäufers
+BT-42	Telefonnummer der Kontaktstelle des Verkäufers
+BT-43	E-Mail-Adresse der Kontaktstelle des Verkäufers
+BT-44	Name des Käufers
+BT-46	Kennung des Käufers
+BT-46-1	Schemakennung der Kennung des Käufers
+BT-47	Kennung der rechtlichen Registrierung des Käufers
+BT-48	Umsatzsteuer-Identifikationsnummer des Käufers
+BT-49	Elektronische Adresse des Käufers
+BT-49-1	Schemakennung der elektronischen Adresse des Käufers
+BT-5	Code der Rechnungswährung
+BT-50	Adresszeile 1 des Käufers
+BT-52	Ort des Käufers
+BT-53	Postleitzahl des Käufers
+BT-55	Ländercode des Käufers
+BT-56	Kontaktstelle des Käufers
+BT-59	Name des Zahlungsempfängers
+BT-6	Code der Umsatzsteuerwährung
+BT-60	Kennung des Zahlungsempfängers
+BT-60-1	Schemakennung der Kennung des Zahlungsempfängers
+BT-62	Name des steuerlichen Vertreters des Verkäufers
+BT-63	Umsatzsteuer-Identifikationsnummer des steuerlichen Vertreters des Verkäufers
+BT-69	Ländercode des steuerlichen Vertreters des Verkäufers
+BT-7	Datum der Steuerfälligkeit
+BT-71	Kennung des Lieferorts
+BT-71-1	Schemakennung der Kennung des Lieferorts
+BT-72	Tatsächliches Lieferdatum
+BT-73	Beginn des Rechnungszeitraums
+BT-74	Ende des Rechnungszeitraums
+BT-77	Ort der Lieferanschrift
+BT-78	Postleitzahl der Lieferanschrift
+BT-8	Code des Datums der Steuerfälligkeit
+BT-80	Ländercode der Lieferanschrift
+BT-81	Code der Zahlungsart
+BT-82	Zahlungsart als Text
+BT-83	Verwendungszweck
+BT-84	Kennung des Zahlungskontos
+BT-86	Kennung des Zahlungsdienstleisters
+BT-87	Nummer der Zahlungskarte
+BT-9	Fälligkeitsdatum
+BT-90	Gläubiger-Identifikationsnummer
+BT-91	Kennung des belasteten Kontos
+BT-92	Betrag des Nachlasses auf Dokumentenebene
+BT-93	Grundbetrag des Nachlasses auf Dokumentenebene
+BT-95	Code der Umsatzsteuerkategorie des Nachlasses auf Dokumentenebene
+BT-96	Umsatzsteuersatz des Nachlasses auf Dokumentenebene
+BT-97	Grund des Nachlasses auf Dokumentenebene
+BT-98	Code des Nachlassgrundes auf Dokumentenebene
+BT-99	Betrag des Zuschlags auf Dokumentenebene
+BT-DEX-002	Betrag der Zahlung durch Dritte
+BT-X-10	Betreffcode des Hinweises zur Rechnungsposition
+BT-X-11	Code der Artikeleigenschaft
+BT-X-12	Wert der Artikeleigenschaft mit Maßeinheit
+BT-X-12-0	Code der Maßeinheit des Werts der Artikeleigenschaft
+BT-X-144	Endverbraucher des Produkts
+BT-X-161	Lieferempfänger auf Dokumentenebene
+BT-X-180	Endempfänger auf Dokumentenebene
+BT-X-199	Versender
+BT-X-223	Rechnungssteller
+BT-X-242	Rechnungsempfänger
+BT-X-257	Zahlungsempfänger auf Dokumentenebene
+BT-X-272	Betrag der Gebühr für Logistikdienstleistungen
+BT-X-273	Code der Umsatzsteuerkategorie der Gebühr für Logistikdienstleistungen
+BT-X-274	Umsatzsteuersatz der Gebühr für Logistikdienstleistungen
+BT-X-304	Kennung der übergeordneten Rechnungsposition
+BT-X-340	Handelsvertreter
+BT-X-367	Steuerlicher Vertreter des Käufers
+BT-X-411	Vertreter des Käufers
+BT-X-481	Zahler
+BT-X-5	Inhaltscode des Hinweises zur Rechnung
+BT-X-509	Zahlungsempfänger der Zahlungsbedingung
+BT-X-591	Grund der Umsatzsteuerbefreiung der Gebühr für Logistikdienstleistungen
+BT-X-592	Code des Grundes der Umsatzsteuerbefreiung der Gebühr für Logistikdienstleistungen
+BT-X-66	Lieferempfänger der Rechnungsposition
+BT-X-8	Untertyp der Rechnungsposition
+BT-X-84	Endempfänger der Rechnungsposition
+BT-X-9	Inhaltscode des Hinweises zur Rechnungsposition
+BT-X-96	Grund der Umsatzsteuerbefreiung der Rechnungsposition
+BT-X-97	Code des Grundes der Umsatzsteuerbefreiung der Rechnungsposition
+BT-x-272	Betrag der Gebühr für Logistikdienstleistungen
+Buyer	Käufer
+Credit note	Gutschrift
+Document level	auf Dokumentenebene
+Exempt from VAT	Von der Umsatzsteuer befreit
+Export outside the EU	Ausfuhr außerhalb der EU
+Intra-community supply	Innergemeinschaftliche Lieferung
+Invoice line	Rechnungsposition
+Not subject to VAT	Nicht der Umsatzsteuer unterliegend
+Payee	Zahlungsempfänger
+Reverse charge	Steuerschuldnerschaft des Leistungsempfängers
+Seller	Verkäufer
+Standard rated	Standardsatz
+VAT	Umsatzsteuer
+VAT breakdown	Umsatzsteueraufschlüsselung
+VAT category	Umsatzsteuerkategorie
+VAT exemption	Umsatzsteuerbefreiung
+VAT identifier	Umsatzsteuer-Identifikationsnummer
+Zero rated	Nullsatz
+allowance	Nachlass
+at least one	mindestens ein
+charge	Zuschlag
+country code	Ländercode
+currency code	Währungscode
+exactly one	genau ein
+maximum number of decimals	maximale Anzahl der Nachkommastellen
+maximum one	höchstens ein
+shall be	muss sein
+shall be greater than zero	muss größer als null sein
+shall be present	muss vorhanden sein
+shall contain	muss enthalten
+shall equal	muss gleich … sein
+shall have	muss haben
+shall not	darf nicht
+should not be present	soll nicht vorhanden sein
+should not include	soll nicht enthalten
+sum of	Summe der
+unit of measure	Maßeinheit

@@ -1,0 +1,19 @@
+Schema-invalid documents
+
+cii-order.xml and ubl-invoice-order.xml are modified copies of documents from
+the XRechnung test suite of KoSIT, release 2026-08-31:
+  https://github.com/itplr-kosit/xrechnung-testsuite/releases/download/v2026-08-31/xrechnung-3.0.2-testsuite-2026-08-31.zip
+  SHA-256 1e81ef7563e0fa04c0e0b0631318a7e0843a3c0beb57d83ef95ac0c4a095e3d7
+  Licence: Apache-2.0 (LICENSES/Apache-2.0.txt)
+
+  cii-order.xml          instances/standard/01.01a-INVOICE_uncefact.xml
+  ubl-invoice-order.xml  instances/standard/01.01a-INVOICE_ubl.xml
+
+In each, two adjacent elements are swapped and the line endings are LF.
+
+Licence text, as published:
+  LICENSES/Apache-2.0.txt
+    https://raw.githubusercontent.com/itplr-kosit/xrechnung-testsuite/v2026-08-31/LICENSE
+    SHA-256 c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+
+Every other document here is written for this repository.

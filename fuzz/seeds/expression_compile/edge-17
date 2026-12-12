@@ -1,0 +1,1 @@
+xs:decimal(1) div xs:decimal(3000000000)

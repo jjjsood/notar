@@ -1,0 +1,13 @@
+# Baseline of `cargo bench -p notar --bench validate`; times in microseconds.
+# cpu: AMD Ryzen 9 7950X 16-Core Processor
+# cores: 16, threads: 32
+# memory: 60 GiB
+# os: Ubuntu 26.04.1 LTS, Linux 7.0.0-44-generic
+# toolchain: 1.94 (rustc 1.94.1)
+# commit: 847d261523a6fa83eb78d6d48dd907cf32cd58f9
+measurement	input	iterations	median_us	p25_us	p75_us
+parse	cen-testfiles-1.3.17/ubl/examples/FT G2G_TD01 con Allegato, Bonifico e Split Payment.xml	50	15228	15160	15296
+warm-cii	instances/standard/01.18a-INVOICE_uncefact.xml	200	5608	5450	5836
+cold-cii	instances/standard/01.18a-INVOICE_uncefact.xml	20	116015	115440	116505
+warm-ubl	instances/standard/01.12a-INVOICE_ubl.xml	200	9053	8863	9340
+cold-ubl	instances/standard/01.12a-INVOICE_ubl.xml	20	122407	119803	132731

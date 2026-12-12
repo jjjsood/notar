@@ -1,0 +1,1 @@
+matches("&#xF0000;", "\p{IsPrivateUse}")

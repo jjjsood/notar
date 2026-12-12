@@ -1,0 +1,1 @@
+('-0.1' cast as xs:double) * ('P1DT2H3M4.5S' cast as xs:dayTimeDuration)

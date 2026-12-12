@@ -1,0 +1,1 @@
+xs:decimal(xs:double("1e30"))

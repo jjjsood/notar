@@ -1,0 +1,10 @@
+ElemDecl/targetns00101m/targetNS00101m1_p	the instance needs a schema its xsi:schemaLocation names, and the hint is not followed; JDK validator: invalid, cvc-elt.1.a
+MS-Attribute2006-07-15/attP031/attP031.i	the instance has an attribute the type prohibits; JDK validator: invalid, cvc-complex-type.3.2.2
+MS-DataTypes2006-07-15/anyURI_a006_1341/anyURI_a006_1341	a document the schema set names cannot be resolved, which is refused; JDK validator: schema loads, warning schema_reference.4
+MS-DataTypes2006-07-15/anyURI_a008_1343/anyURI_a008_1343	a document the schema set names cannot be resolved, which is refused; JDK validator: schema loads, warning schema_reference.4
+MS-Particles2006-07-15/particlesB013/particlesB013.v	the instance needs a schema its xsi:schemaLocation names, and the hint is not followed; JDK validator: invalid, cvc-complex-type.2.4.c
+MS-Particles2006-07-15/particlesZ001/particlesZ001	the restriction has a member the base lacks; JDK validator: schema refused, rcase-Recurse.2
+MS-Schema2006-07-15/schA1/schA1.v	the instance needs a schema its xsi:schemaLocation names, and the hint is not followed; JDK validator: invalid, cvc-complex-type.2.4.c
+MS-Schema2006-07-15/schZ012_b/schZ012_b	a document the schema set names cannot be resolved, which is refused; JDK validator: schema loads
+MS-Schema2006-07-15/schZ012_c/schZ012_c	a document the schema set names cannot be resolved, which is refused; JDK validator: schema loads
+Missing/missing001/missing001.xsd	the schema names a type nothing declares; JDK validator: schema refused, src-resolve

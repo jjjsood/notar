@@ -1,0 +1,1 @@
+tokenize("a1b22c", "\d+")

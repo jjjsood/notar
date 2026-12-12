@@ -1,0 +1,22 @@
+[package]
+name = "notar-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "notar"
+path = "src/main.rs"
+# The facade library holds the name `notar` in the documentation.
+doc = false
+
+[dependencies]
+notar = { path = "../notar" }
+# The default features name `zlib-rs`, which puts it into the lockfile.
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
+zip = { version = "9.9", default-features = false, features = ["deflate-flate2"] }
+
+[lints]
+workspace = true

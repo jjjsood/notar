@@ -1,0 +1,1 @@
+('P1Y2M' cast as xs:yearMonthDuration) + ('2026-01-31T23:59:59.5Z' cast as xs:dateTime)

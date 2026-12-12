@@ -1,0 +1,1 @@
+matches("abba", "(a)(b)\2\1")

@@ -1,0 +1,54 @@
+[package]
+name = "notar"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+default = ["xsd", "rules-loader", "rules-en16931", "rules-xrechnung", "rules-facturx", "rules-peppol", "i18n-en", "i18n-de", "report-html", "parallel"]
+# Validate the documents of `Validator::validate_all` on several threads, except on WASM.
+parallel = []
+# Message texts in English and in German; a language left out keeps the texts of the rule packs.
+i18n-en = ["notar-rules/i18n-en"]
+i18n-de = ["notar-rules/i18n-de"]
+# The report as an HTML page.
+report-html = ["notar-report/html"]
+# Schema validation before the business rules.
+xsd = ["notar-rules/xsd"]
+# Load rule packs at run time, from the bytes of a pack file.
+rules-loader = ["notar-rules/loader"]
+# Embed the EN 16931, XRechnung and Factur-X rule packs.
+rules-en16931 = ["notar-rules/en16931"]
+rules-xrechnung = ["notar-rules/xrechnung"]
+rules-facturx = ["notar-rules/facturx"]
+# Peppol rule packs are loaded at run time; nothing is embedded.
+rules-peppol = []
+
+[dependencies]
+notar-report = { path = "../notar-report" }
+notar-rules = { path = "../notar-rules" }
+notar-schematron = { path = "../notar-schematron" }
+notar-xml = { path = "../notar-xml" }
+notar-xpath = { path = "../notar-xpath" }
+notar-xslt = { path = "../notar-xslt" }
+
+[dev-dependencies]
+notar-conformance = { path = "../notar-conformance" }
+serde_json = "1"
+sha2 = "0.11"
+# The default features name `zlib-rs`, which puts it into the lockfile.
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
+tar = { version = "0.4.46", default-features = false }
+zip = { version = "9.9", default-features = false, features = ["deflate-flate2"] }
+
+[[bench]]
+name = "validate"
+harness = false
+required-features = ["rules-en16931", "rules-xrechnung"]
+# `cargo test` runs every measurement once.
+test = true
+
+[lints]
+workspace = true

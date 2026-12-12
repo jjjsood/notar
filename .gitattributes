@@ -1,0 +1,2 @@
+# Rule pack files are embedded and compared byte for byte.
+crates/notar-rules/packs/** -text

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- before the root -->
+<?before root?>
+<root id="1">text<child/><![CDATA[<cdata> & ]]><!-- inside --><?inside data?></root>
+<?after?>
+<!-- after the root -->

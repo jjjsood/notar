@@ -1,0 +1,1 @@
+matches("abc", "a#comment&#10;bc", "x")

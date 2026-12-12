@@ -1,0 +1,1 @@
+replace("abcabc", "a.*?c", "X")

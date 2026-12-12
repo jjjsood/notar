@@ -1,0 +1,9 @@
+{
+  "format_version": "1.0",
+  "reference": "saxon",
+  "document": "corpus-a/inv/bad.xml",
+  "manifest_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "stylesheet": "sch/validation.xsl",
+  "findings": [],
+  "refusal": "SXXP0003"
+}

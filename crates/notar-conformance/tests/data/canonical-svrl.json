@@ -1,0 +1,77 @@
+[
+  {
+    "name": "schxslt",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\" xmlns:dct=\"http://purl.org/dc/terms/\" documents=\"docs/a.xml\"><svrl:metadata><dct:creator>SAXON/HE 12.9</dct:creator><dct:created>2026-01-01T00:00:00Z</dct:created></svrl:metadata><svrl:active-pattern document=\"docs/a.xml\"/><svrl:failed-assert id=\"BR-01\" flag=\"fatal\" location=\"/b\"><svrl:text>x</svrl:text></svrl:failed-assert><svrl:successful-report id=\"BR-02\" flag=\"warning\" location=\"/a\"/></svrl:schematron-output>",
+    "canonical": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\" documents=\"docs/a.xml\"><svrl:active-pattern document=\"docs/a.xml\"></svrl:active-pattern><svrl:failed-assert flag=\"fatal\" id=\"BR-01\" location=\"/b\"><svrl:text>x</svrl:text></svrl:failed-assert><svrl:successful-report flag=\"warning\" id=\"BR-02\" location=\"/a\"></svrl:successful-report></svrl:schematron-output>"
+  },
+  {
+    "name": "iso",
+    "raw": "<?xml version=\"1.0\"?><!-- generated -->\n<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" title=\"\" schemaVersion=\"\"><svrl:active-pattern document=\"\" id=\"p\" name=\"p\"/><svrl:failed-assert test=\"t\" location=\"/c\"><svrl:text>y</svrl:text></svrl:failed-assert></svrl:schematron-output>",
+    "canonical": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\" schemaVersion=\"\" title=\"\"><svrl:active-pattern document=\"\" id=\"p\" name=\"p\"></svrl:active-pattern><svrl:failed-assert location=\"/c\" test=\"t\"><svrl:text>y</svrl:text></svrl:failed-assert></svrl:schematron-output>"
+  },
+  {
+    "name": "comments",
+    "raw": "<!-- before --><svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><!-- in --><svrl:text>a<!-- split -->b</svrl:text></svrl:schematron-output><!-- after -->",
+    "canonical": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:text>ab</svrl:text></svrl:schematron-output>"
+  },
+  {
+    "name": "processing instruction",
+    "raw": "<?before a<b?><svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><?in x?><svrl:text>a<?mid?>b</svrl:text></svrl:schematron-output><?after?>",
+    "canonical": "<?before a&lt;b?>\n<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><?in x?><svrl:text>a<?mid?>b</svrl:text></svrl:schematron-output>\n<?after?>"
+  },
+  {
+    "name": "unused declarations",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xmlns:cbc=\"urn:cbc\" xmlns:ubl=\"urn:ubl\"><svrl:fired-rule context=\"/ubl:Invoice/cbc:ID\"/></svrl:schematron-output>",
+    "canonical": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:fired-rule context=\"/ubl:Invoice/cbc:ID\"></svrl:fired-rule></svrl:schematron-output>"
+  },
+  {
+    "name": "metadata with its own declarations",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:metadata xmlns:dct=\"http://purl.org/dc/terms/\" xmlns:skos=\"http://www.w3.org/2004/02/skos/core#\"><dct:creator><dct:Agent><skos:prefLabel>SAXON</skos:prefLabel></dct:Agent></dct:creator><dct:created>2026-01-01T00:00:00Z</dct:created></svrl:metadata><svrl:active-pattern id=\"p\"/></svrl:schematron-output>",
+    "canonical": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:active-pattern id=\"p\"></svrl:active-pattern></svrl:schematron-output>"
+  },
+  {
+    "name": "namespaced and plain attributes",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\" xmlns:x=\"urn:a\" xmlns:a=\"urn:z\"><svrl:failed-assert xml:lang=\"de\" x:b=\"2\" role=\"r\" location=\"/a\" a:z=\"1\" id=\"i\" flag=\"f\"/></svrl:schematron-output>",
+    "canonical": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:failed-assert xmlns:a=\"urn:z\" xmlns:x=\"urn:a\" flag=\"f\" id=\"i\" location=\"/a\" role=\"r\" xml:lang=\"de\" x:b=\"2\" a:z=\"1\"></svrl:failed-assert></svrl:schematron-output>"
+  },
+  {
+    "name": "escapes",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:failed-assert test=\"&amp; &lt; &gt; &quot; &#9; &#10; &#13;\"><svrl:text>&amp; &lt; &gt; \" \t \n &#13;</svrl:text></svrl:failed-assert></svrl:schematron-output>",
+    "canonical": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:failed-assert test=\"&amp; &lt; > &quot; &#x9; &#xA; &#xD;\"><svrl:text>&amp; &lt; &gt; \" \t \n &#xD;</svrl:text></svrl:failed-assert></svrl:schematron-output>"
+  },
+  {
+    "name": "default namespace",
+    "raw": "<schematron-output xmlns=\"http://purl.oclc.org/dsdl/svrl\"><metadata><x/></metadata><active-pattern id=\"p\"/><text xmlns=\"\">t</text></schematron-output>",
+    "canonical": "<schematron-output xmlns=\"http://purl.oclc.org/dsdl/svrl\"><active-pattern id=\"p\"></active-pattern><text xmlns=\"\">t</text></schematron-output>"
+  },
+  {
+    "name": "two prefixes for one namespace",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\" xmlns:sch=\"http://purl.oclc.org/dsdl/svrl\"><sch:active-pattern id=\"p\"/><sch:metadata/><sch:text>t</sch:text></svrl:schematron-output>",
+    "canonical": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:active-pattern id=\"p\"></svrl:active-pattern><svrl:text>t</svrl:text></svrl:schematron-output>"
+  },
+  {
+    "name": "indented",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\">\n   <svrl:metadata/>\n   <svrl:active-pattern id=\"p\"/>\n   <svrl:fired-rule context=\"/a\"/>\n   \n   <svrl:failed-assert id=\"BR-01\" flag=\"fatal\" location=\"/a\">\n      <svrl:text> [BR-01] An invoice shall have an identifier.\n      </svrl:text>\n   </svrl:failed-assert>\n</svrl:schematron-output>",
+    "canonical": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\">\n   \n   <svrl:active-pattern id=\"p\"></svrl:active-pattern>\n   <svrl:fired-rule context=\"/a\"></svrl:fired-rule>\n   \n   <svrl:failed-assert flag=\"fatal\" id=\"BR-01\" location=\"/a\">\n      <svrl:text> [BR-01] An invoice shall have an identifier.\n      </svrl:text>\n   </svrl:failed-assert>\n</svrl:schematron-output>"
+  },
+  {
+    "name": "unindented",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:active-pattern id=\"p\"/><svrl:fired-rule context=\"/a\"/><svrl:failed-assert id=\"BR-01\" flag=\"fatal\" location=\"/a\"><svrl:text> [BR-01] An invoice shall have an identifier.\n      </svrl:text></svrl:failed-assert></svrl:schematron-output>",
+    "canonical": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:active-pattern id=\"p\"></svrl:active-pattern><svrl:fired-rule context=\"/a\"></svrl:fired-rule><svrl:failed-assert flag=\"fatal\" id=\"BR-01\" location=\"/a\"><svrl:text> [BR-01] An invoice shall have an identifier.\n      </svrl:text></svrl:failed-assert></svrl:schematron-output>"
+  },
+  {
+    "name": "file URI in a text",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:text>file:/w/xsl/x</svrl:text></svrl:schematron-output>",
+    "refused": "file:"
+  },
+  {
+    "name": "absolute document path",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:active-pattern document=\"/tmp/a.xml\"/></svrl:schematron-output>",
+    "refused": "document=\"/"
+  },
+  {
+    "name": "absolute documents path",
+    "raw": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\" documents=\"/tmp/a.xml\"></svrl:schematron-output>",
+    "refused": "documents=\"/"
+  }
+]

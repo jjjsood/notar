@@ -1,0 +1,12 @@
+{
+  "format_version": "1.0",
+  "reference": "kosit",
+  "document": "corpus-a/inv/one.xml",
+  "manifest_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "verdict": "accept",
+  "scenario": "EN16931 XRechnung (UBL Invoice)",
+  "findings": [
+    {"rule": "BR-DE-21", "severity": "warning", "location": "/*:Invoice[1]/*:CustomizationID[1]"}
+  ],
+  "report": "<rep:report xmlns:rep=\"http://www.xoev.de/de/validator/varl/1\"><rep:timestamp>1970-01-01T00:00:00Z</rep:timestamp></rep:report>"
+}

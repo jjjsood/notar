@@ -1,0 +1,41 @@
+{
+  "xrechnung-config-2026-08-31": [
+    "scenarios.xml",
+    "resources/*/*/xsl/*.xsl",
+    "resources/cii/16b/xsd/**/*.xsd",
+    "resources/ubl/2.1/xsd/**/*.xsd"
+  ],
+  "en16931-cii-1.3.16": [
+    "schematron/**/*.sch",
+    "xslt/*.xslt"
+  ],
+  "en16931-ubl-1.3.16": [
+    "schematron/**/*.sch",
+    "xslt/*.xslt"
+  ],
+  "en16931-cii-1.3.17": [
+    "schematron/**/*.sch",
+    "xslt/*.xslt"
+  ],
+  "en16931-ubl-1.3.17": [
+    "schematron/**/*.sch",
+    "xslt/*.xslt"
+  ],
+  "facturx-zugferd-2.5.2": [
+    "Schema/**/*.sch",
+    "Schema/**/*.xslt",
+    "Schema/**/*.xsd"
+  ],
+  "peppol-bis3-3.0.22": [
+    "rules/sch/*.sch"
+  ],
+  "peppol-bis3-3.1.0": [
+    "rules/sch/*.sch"
+  ],
+  "ubl-2.1": [
+    "xsd/**/*.xsd"
+  ],
+  "cii-d16b": [
+    "D16B SCRDM (Subset) CII/D16B SCRDM (Subset) CII uncoupled.zip/**/*.xsd"
+  ]
+}

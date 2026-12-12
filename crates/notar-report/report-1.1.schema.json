@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Notar validation report, schema version 1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "verdict", "stage", "scenario", "findings"],
+  "$defs": {
+    "line": {
+      "description": "One line of the JSON Lines output for several documents.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["document", "report"],
+      "properties": {
+        "document": { "description": "The name of the input the report belongs to.", "type": "string" },
+        "report": { "$ref": "#", "description": "The report of that input." }
+      }
+    }
+  },
+  "properties": {
+    "schema_version": { "const": "1.1" },
+    "verdict": { "enum": ["valid", "invalid", "valid_with_warnings"] },
+    "stage": {
+      "description": "The stage at which the run stopped: well_formedness when the input was not read as a document, scenario when no scenario matched, schema when a schema error ended the run before the rules, rules when the Schematron steps ran.",
+      "enum": ["well_formedness", "scenario", "schema", "rules"]
+    },
+    "scenario": {
+      "description": "The name of the matched scenario, null when none matched.",
+      "type": ["string", "null"]
+    },
+    "pack": {
+      "description": "The rule pack that judged the document, null when no scenario matched.",
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["name", "version"],
+      "properties": {
+        "name": { "description": "The name of the rule pack.", "type": "string" },
+        "version": { "description": "The version of the rule pack.", "type": "string" }
+      }
+    },
+    "findings": {
+      "description": "In the order they were produced. A document with a schema error holds its schema findings only: no business rule runs and the verdict is invalid. A list of schema findings that was cut ends with the rule XSD-TRUNCATED.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["rule", "severity", "location", "text", "message"],
+        "properties": {
+          "rule": {
+            "description": "The rule identifier, null for an assertion without one.",
+            "type": ["string", "null"]
+          },
+          "severity": {
+            "description": "The effective level: the one a scenario's customLevel gave the rule, else the level of the rule itself.",
+            "enum": ["fatal", "error", "warning", "information"]
+          },
+          "rule_severity": {
+            "description": "The level the rule itself gave, written only where a customLevel changed it; absent means the level is unchanged.",
+            "enum": ["fatal", "error", "warning", "information"]
+          },
+          "location": {
+            "description": "The XPath of the place in the document. For a Schematron finding it addresses the context node of the rule that fired.",
+            "type": "string"
+          },
+          "text": {
+            "description": "The original text of the rule, in its own wording (English for the engine's own findings), whatever the language of message. SVRL and the KoSIT report keep it.",
+            "type": "string"
+          },
+          "message": {
+            "description": "The text in the language the run asked for; the text of the rule itself where no translation exists.",
+            "type": "string"
+          },
+          "cause": {
+            "description": "What went wrong, for a finding that reports a failure to evaluate rules.",
+            "type": "string"
+          },
+          "line": {
+            "description": "The line of the finding in the document, where one is known.",
+            "type": "integer",
+            "minimum": 1
+          },
+          "column": {
+            "description": "The column of the finding in the document, where one is known.",
+            "type": "integer",
+            "minimum": 1
+          },
+          "role": {
+            "description": "The role of the Schematron assertion that fired. An empty string is a role that is empty, not absent.",
+            "type": "string"
+          },
+          "phase": {
+            "description": "The named phase of the Schematron step that produced the finding. An empty string is a phase that is empty, not absent.",
+            "type": "string"
+          },
+          "business_terms": {
+            "description": "The business terms and groups (BT/BG identifiers) the text of the rule names, in the order it names them, taken from the mapping the rule pack holds; absent where the rule names none.",
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "diagnostics": {
+            "description": "The diagnostics the assertion names, in the order of its SVRL, with the text evaluated for the failing node.",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "text"],
+              "properties": {
+                "id": { "description": "The diagnostic identifier.", "type": "string" },
+                "text": { "description": "The diagnostic text.", "type": "string" }
+              }
+            }
+          },
+          "properties": {
+            "description": "The properties the assertion names, in the order of its SVRL, with the text evaluated for the failing node.",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "text"],
+              "properties": {
+                "id": { "description": "The property identifier.", "type": "string" },
+                "role": { "description": "The role of the property, where it has one.", "type": "string" },
+                "scheme": { "description": "The scheme of the property, where it has one.", "type": "string" },
+                "text": { "description": "The property text.", "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

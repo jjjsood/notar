@@ -1,0 +1,1 @@
+matches("a", "\p{IsLatin-1Supplement}")

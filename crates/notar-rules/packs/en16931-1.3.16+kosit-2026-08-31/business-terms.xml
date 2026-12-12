@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<terms>
+  <artefact location="resources/cii/16b/xsl/EN16931-CII-validation.xsl">
+    <rule id="BR-65" terms="BT-158"/>
+    <rule id="BR-52" terms="BG-24 BT-122"/>
+    <rule id="BR-51" terms="BT-97"/>
+    <rule id="BR-50" terms="BT-84 BG-16"/>
+    <rule id="BR-61" terms="BT-81 BT-84"/>
+    <rule id="BR-57" terms="BG-15 BT-80"/>
+    <rule id="BR-31" terms="BG-20 BT-92"/>
+    <rule id="BR-32" terms="BG-20 BT-95"/>
+    <rule id="BR-33" terms="BG-20 BT-97 BT-98"/>
+    <rule id="BR-CO-05" terms="BT-98 BT-97"/>
+    <rule id="BR-CO-21" terms="BG-20 BT-97 BT-98"/>
+    <rule id="BR-DEC-01" terms="BT-92"/>
+    <rule id="BR-DEC-02" terms="BT-93"/>
+    <rule id="BR-36" terms="BG-21 BT-99"/>
+    <rule id="BR-37" terms="BG-21 BT-102"/>
+    <rule id="BR-38" terms="BG-21 BT-104 BT-105"/>
+    <rule id="BR-CO-06" terms="BT-105 BT-104"/>
+    <rule id="BR-CO-22" terms="BG-21 BT-104 BT-105"/>
+    <rule id="BR-DEC-05" terms="BT-99"/>
+    <rule id="BR-DEC-06" terms="BT-100"/>
+    <rule id="BR-12" terms="BT-106"/>
+    <rule id="BR-13" terms="BT-109"/>
+    <rule id="BR-14" terms="BT-112"/>
+    <rule id="BR-15" terms="BT-115"/>
+    <rule id="BR-53" terms="BT-6 BT-111"/>
+    <rule id="BR-CO-10" terms="BT-106 BT-131"/>
+    <rule id="BR-CO-11" terms="BT-107 BT-92"/>
+    <rule id="BR-CO-12" terms="BT-108 BT-99"/>
+    <rule id="BR-CO-13" terms="BT-109 BT-131 BT-107 BT-108"/>
+    <rule id="BR-CO-16" terms="BT-115 BT-112 BT-113 BT-114"/>
+    <rule id="BR-DEC-09" terms="BT-106"/>
+    <rule id="BR-DEC-10" terms="BT-107"/>
+    <rule id="BR-DEC-11" terms="BT-108"/>
+    <rule id="BR-DEC-12" terms="BT-109"/>
+    <rule id="BR-DEC-14" terms="BT-112"/>
+    <rule id="BR-DEC-13" terms="BT-110"/>
+    <rule id="BR-DEC-15" terms="BT-111"/>
+    <rule id="BR-DEC-16" terms="BT-113"/>
+    <rule id="BR-DEC-17" terms="BT-114"/>
+    <rule id="BR-DEC-18" terms="BT-115"/>
+    <rule id="BR-01" terms="BT-24"/>
+    <rule id="BR-02" terms="BT-1"/>
+    <rule id="BR-03" terms="BT-2"/>
+    <rule id="BR-04" terms="BT-3"/>
+    <rule id="BR-05" terms="BT-5"/>
+    <rule id="BR-06" terms="BT-27"/>
+    <rule id="BR-07" terms="BT-44"/>
+    <rule id="BR-08" terms="BG-5"/>
+    <rule id="BR-09" terms="BG-5 BT-40"/>
+    <rule id="BR-10" terms="BG-8"/>
+    <rule id="BR-11" terms="BT-55"/>
+    <rule id="BR-16" terms="BG-25"/>
+    <rule id="BR-62" terms="BT-34"/>
+    <rule id="BR-63" terms="BT-49"/>
+    <rule id="BR-CO-15" terms="BT-112 BT-109 BT-110"/>
+    <rule id="BR-S-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-Z-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-E-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-AE-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-IC-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-G-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-O-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-AF-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-AG-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-B-01" terms="BT-151 BT-95 BT-102"/>
+    <rule id="BR-B-02" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102"/>
+    <rule id="BR-21" terms="BG-25 BT-126"/>
+    <rule id="BR-22" terms="BG-25 BT-129"/>
+    <rule id="BR-23" terms="BG-25 BT-130"/>
+    <rule id="BR-24" terms="BG-25 BT-131"/>
+    <rule id="BR-25" terms="BG-25 BT-153"/>
+    <rule id="BR-26" terms="BG-25 BT-146"/>
+    <rule id="BR-27" terms="BT-146"/>
+    <rule id="BR-28" terms="BT-148"/>
+    <rule id="BR-64" terms="BT-157"/>
+    <rule id="BR-CO-04" terms="BG-25 BT-151"/>
+    <rule id="BR-CO-18" terms="BG-23"/>
+    <rule id="BR-DEC-23" terms="BT-131"/>
+    <rule id="BR-41" terms="BG-27 BT-136"/>
+    <rule id="BR-42" terms="BG-27 BT-139 BT-140"/>
+    <rule id="BR-CO-07" terms="BT-140 BT-139"/>
+    <rule id="BR-CO-23" terms="BG-27 BT-139 BT-140"/>
+    <rule id="BR-DEC-24" terms="BT-136"/>
+    <rule id="BR-DEC-25" terms="BT-137"/>
+    <rule id="BR-43" terms="BG-28 BT-141"/>
+    <rule id="BR-44" terms="BG-28 BT-144 BT-145"/>
+    <rule id="BR-CO-08" terms="BT-145 BT-144"/>
+    <rule id="BR-CO-24" terms="BG-28 BT-144 BT-145"/>
+    <rule id="BR-DEC-27" terms="BT-141"/>
+    <rule id="BR-DEC-28" terms="BT-142"/>
+    <rule id="BR-30" terms="BT-134 BT-135"/>
+    <rule id="BR-CO-20" terms="BG-26 BT-134 BT-135"/>
+    <rule id="BR-29" terms="BT-73 BT-74"/>
+    <rule id="BR-CO-19" terms="BG-14 BT-73 BT-74"/>
+    <rule id="BR-54" terms="BG-32 BT-160 BT-161"/>
+    <rule id="BR-17" terms="BT-59 BG-10 BG-4"/>
+    <rule id="BR-49" terms="BG-16 BT-81"/>
+    <rule id="BR-55" terms="BG-3 BT-25"/>
+    <rule id="BR-CO-26" terms="BT-29 BT-30 BT-31"/>
+    <rule id="BR-18" terms="BT-62 BG-4 BG-11"/>
+    <rule id="BR-19" terms="BG-12 BG-4 BG-11"/>
+    <rule id="BR-20" terms="BG-12 BT-69 BG-4 BG-11"/>
+    <rule id="BR-56" terms="BG-11 BT-63"/>
+    <rule id="BR-CO-14" terms="BT-110 BT-117"/>
+    <rule id="BR-CO-09" terms="BT-31 BT-63 BT-48"/>
+    <rule id="BR-AE-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-AE-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-AE-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-AE-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63 BT-48 BT-47"/>
+    <rule id="BR-AE-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-AE-04" terms="BG-21 BT-102 BT-31 BT-32 BT-63 BT-48 BT-47"/>
+    <rule id="BR-AE-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-AE-02" terms="BG-25 BT-151 BT-31 BT-32 BT-63 BT-48 BT-47"/>
+    <rule id="BR-AE-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-AF-08" terms="BT-119 BT-118 BT-116 BG-23 BT-131 BT-99 BT-92 BT-151 BT-102 BT-95 BT-152 BT-103 BT-96"/>
+    <rule id="BR-AF-09" terms="BT-117 BG-23 BT-118 BT-116 BT-119"/>
+    <rule id="BR-AF-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-AF-02" terms="BG-25 BT-151 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AF-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-AF-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AF-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-AF-04" terms="BG-21 BT-102 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AF-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-AG-08" terms="BT-119 BT-118 BT-116 BG-23 BT-131 BT-99 BT-92 BT-151 BT-102 BT-95 BT-152 BT-103 BT-96"/>
+    <rule id="BR-AG-09" terms="BT-117 BG-23 BT-118 BT-116 BT-119"/>
+    <rule id="BR-AG-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-AG-02" terms="BG-25 BT-151 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AG-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-AG-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AG-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-AG-04" terms="BG-21 BT-102 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AG-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-E-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-E-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-E-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-E-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63"/>
+    <rule id="BR-E-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-E-04" terms="BG-21 BT-102 BT-31 BT-32 BT-63"/>
+    <rule id="BR-E-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-E-02" terms="BG-25 BT-151 BT-31 BT-32 BT-63"/>
+    <rule id="BR-E-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-G-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-G-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-G-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-G-03" terms="BG-20 BT-95 BT-31 BT-63"/>
+    <rule id="BR-G-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-G-04" terms="BG-21 BT-102 BT-31 BT-63"/>
+    <rule id="BR-G-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-G-02" terms="BG-25 BT-151 BT-31 BT-63"/>
+    <rule id="BR-G-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-IC-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-IC-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-IC-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-IC-11" terms="BG-23 BT-118 BT-72 BG-14"/>
+    <rule id="BR-IC-12" terms="BG-23 BT-118 BT-80"/>
+    <rule id="BR-IC-03" terms="BG-20 BT-95 BT-31 BT-63 BT-48"/>
+    <rule id="BR-IC-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-IC-04" terms="BG-21 BT-102 BT-31 BT-63 BT-48"/>
+    <rule id="BR-IC-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-IC-02" terms="BG-25 BT-151 BT-31 BT-63 BT-48"/>
+    <rule id="BR-IC-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-O-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-O-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-O-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-O-11" terms="BG-23 BT-118"/>
+    <rule id="BR-O-12" terms="BG-23 BT-118 BG-25 BT-151"/>
+    <rule id="BR-O-13" terms="BG-23 BT-118 BG-20 BT-95"/>
+    <rule id="BR-O-14" terms="BG-23 BT-118 BG-21 BT-102"/>
+    <rule id="BR-O-03" terms="BG-20 BT-95 BT-31 BT-63 BT-48"/>
+    <rule id="BR-O-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-O-04" terms="BG-21 BT-102 BT-31 BT-63 BT-48"/>
+    <rule id="BR-O-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-O-02" terms="BG-25 BT-151 BT-31 BT-63 BT-48"/>
+    <rule id="BR-O-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-S-08" terms="BT-119 BT-118 BT-116 BG-23 BT-131 BT-99 BT-92 BT-151 BT-102 BT-95 BT-152 BT-103 BT-96"/>
+    <rule id="BR-S-09" terms="BT-117 BG-23 BT-118 BT-116 BT-119"/>
+    <rule id="BR-S-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-S-02" terms="BG-25 BT-151 BT-31 BT-32 BT-63"/>
+    <rule id="BR-S-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-S-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63"/>
+    <rule id="BR-S-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-S-04" terms="BG-21 BT-102 BT-31 BT-32 BT-63"/>
+    <rule id="BR-S-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-Z-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-Z-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-Z-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-Z-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63"/>
+    <rule id="BR-Z-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-Z-04" terms="BT-102 BT-31 BT-32 BT-63"/>
+    <rule id="BR-Z-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-Z-02" terms="BT-151 BT-31 BT-32 BT-63"/>
+    <rule id="BR-Z-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-45" terms="BG-23 BT-116"/>
+    <rule id="BR-46" terms="BG-23 BT-117"/>
+    <rule id="BR-47" terms="BG-23 BT-118"/>
+    <rule id="BR-48" terms="BG-23 BT-119"/>
+    <rule id="BR-CO-03" terms="BT-7 BT-8"/>
+    <rule id="BR-CO-17" terms="BT-117 BT-116 BT-119"/>
+    <rule id="BR-DEC-19" terms="BT-116"/>
+    <rule id="BR-DEC-20" terms="BT-117"/>
+    <rule id="CII-SR-463" terms="BG-20 BG-21"/>
+    <rule id="CII-SR-471" terms="BG-20 BG-21 BT-95"/>
+    <rule id="CII-SR-472" terms="BG-20 BG-21 BT-96"/>
+    <rule id="CII-SR-465" terms="BT-41"/>
+    <rule id="CII-SR-466" terms="BT-56"/>
+    <rule id="CII-SR-475" terms="BT-123"/>
+    <rule id="CII-SR-476" terms="BT-125"/>
+    <rule id="CII-SR-470" terms="BT-84"/>
+    <rule id="CII-SR-467" terms="BT-81"/>
+    <rule id="CII-SR-468" terms="BT-82"/>
+    <rule id="CII-SR-469" terms="BT-83"/>
+  </artefact>
+  <artefact location="resources/ubl/2.1/xsl/EN16931-UBL-validation.xsl">
+    <rule id="BR-52" terms="BG-24 BT-122"/>
+    <rule id="BR-63" terms="BT-49"/>
+    <rule id="BR-11" terms="BT-55"/>
+    <rule id="BR-51" terms="BT-87"/>
+    <rule id="BR-57" terms="BG-15 BT-80"/>
+    <rule id="BR-31" terms="BG-20 BT-92"/>
+    <rule id="BR-32" terms="BG-20 BT-95"/>
+    <rule id="BR-33" terms="BG-20 BT-97 BT-98"/>
+    <rule id="BR-CO-05" terms="BT-98 BT-97"/>
+    <rule id="BR-CO-21" terms="BG-20 BT-97 BT-98"/>
+    <rule id="BR-DEC-01" terms="BT-92"/>
+    <rule id="BR-DEC-02" terms="BT-93"/>
+    <rule id="BR-36" terms="BG-21 BT-99"/>
+    <rule id="BR-37" terms="BG-21 BT-102"/>
+    <rule id="BR-38" terms="BG-21 BT-104 BT-105"/>
+    <rule id="BR-CO-06" terms="BT-105 BT-104"/>
+    <rule id="BR-CO-22" terms="BG-21 BT-104 BT-105"/>
+    <rule id="BR-DEC-05" terms="BT-99"/>
+    <rule id="BR-DEC-06" terms="BT-100"/>
+    <rule id="BR-12" terms="BT-106"/>
+    <rule id="BR-13" terms="BT-109"/>
+    <rule id="BR-14" terms="BT-112"/>
+    <rule id="BR-15" terms="BT-115"/>
+    <rule id="BR-CO-10" terms="BT-106 BT-131"/>
+    <rule id="BR-CO-11" terms="BT-107 BT-92"/>
+    <rule id="BR-CO-12" terms="BT-108 BT-99"/>
+    <rule id="BR-CO-13" terms="BT-109 BT-131 BT-107 BT-108"/>
+    <rule id="BR-CO-16" terms="BT-115 BT-112 BT-113 BT-114"/>
+    <rule id="BR-DEC-09" terms="BT-106"/>
+    <rule id="BR-DEC-10" terms="BT-107"/>
+    <rule id="BR-DEC-11" terms="BT-108"/>
+    <rule id="BR-DEC-12" terms="BT-109"/>
+    <rule id="BR-DEC-14" terms="BT-112"/>
+    <rule id="BR-DEC-16" terms="BT-113"/>
+    <rule id="BR-DEC-17" terms="BT-114"/>
+    <rule id="BR-DEC-18" terms="BT-115"/>
+    <rule id="BR-01" terms="BT-24"/>
+    <rule id="BR-02" terms="BT-1"/>
+    <rule id="BR-03" terms="BT-2"/>
+    <rule id="BR-04" terms="BT-3"/>
+    <rule id="BR-05" terms="BT-5"/>
+    <rule id="BR-06" terms="BT-27"/>
+    <rule id="BR-07" terms="BT-44"/>
+    <rule id="BR-10" terms="BG-8"/>
+    <rule id="BR-16" terms="BG-25"/>
+    <rule id="BR-53" terms="BT-6 BT-111"/>
+    <rule id="BR-AE-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-AE-02" terms="BG-25 BT-151 BT-31 BT-32 BT-63 BT-48 BT-47"/>
+    <rule id="BR-AE-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63 BT-48 BT-47"/>
+    <rule id="BR-AE-04" terms="BG-21 BT-102 BT-31 BT-32 BT-63 BT-48 BT-47"/>
+    <rule id="BR-CO-03" terms="BT-7 BT-8"/>
+    <rule id="BR-CO-15" terms="BT-112 BT-109 BT-110"/>
+    <rule id="BR-CO-18" terms="BG-23"/>
+    <rule id="BR-DEC-13" terms="BT-110"/>
+    <rule id="BR-DEC-15" terms="BT-111"/>
+    <rule id="BR-E-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-E-02" terms="BG-25 BT-151 BT-31 BT-32 BT-63"/>
+    <rule id="BR-E-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63"/>
+    <rule id="BR-E-04" terms="BG-21 BT-102 BT-31 BT-32 BT-63"/>
+    <rule id="BR-G-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-G-02" terms="BG-25 BT-151 BT-31 BT-63"/>
+    <rule id="BR-G-03" terms="BG-20 BT-95 BT-31 BT-63"/>
+    <rule id="BR-G-04" terms="BG-21 BT-102 BT-31 BT-63"/>
+    <rule id="BR-IC-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-IC-02" terms="BG-25 BT-151 BT-31 BT-63 BT-48"/>
+    <rule id="BR-IC-03" terms="BG-20 BT-95 BT-31 BT-63 BT-48"/>
+    <rule id="BR-IC-04" terms="BG-21 BT-102 BT-31 BT-63 BT-48"/>
+    <rule id="BR-IC-11" terms="BG-23 BT-118 BT-72 BG-14"/>
+    <rule id="BR-IC-12" terms="BG-23 BT-118 BT-80"/>
+    <rule id="BR-AF-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-AF-02" terms="BG-25 BT-151 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AF-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AF-04" terms="BG-21 BT-102 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AG-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-AG-02" terms="BG-25 BT-151 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AG-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63"/>
+    <rule id="BR-AG-04" terms="BG-21 BT-102 BT-31 BT-32 BT-63"/>
+    <rule id="BR-O-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-O-02" terms="BG-25 BT-151 BT-31 BT-63 BT-48"/>
+    <rule id="BR-O-03" terms="BG-20 BT-95 BT-31 BT-63 BT-48"/>
+    <rule id="BR-O-04" terms="BG-21 BT-102 BT-31 BT-63 BT-48"/>
+    <rule id="BR-O-11" terms="BG-23 BT-118"/>
+    <rule id="BR-O-12" terms="BG-23 BT-118 BG-25 BT-151"/>
+    <rule id="BR-O-13" terms="BG-23 BT-118 BG-20 BT-95"/>
+    <rule id="BR-O-14" terms="BG-23 BT-118 BG-21 BT-102"/>
+    <rule id="BR-S-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-S-02" terms="BG-25 BT-151 BT-31 BT-32 BT-63"/>
+    <rule id="BR-S-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63"/>
+    <rule id="BR-S-04" terms="BG-21 BT-102 BT-31 BT-32 BT-63"/>
+    <rule id="BR-Z-01" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-102 BG-23 BT-118"/>
+    <rule id="BR-Z-02" terms="BT-151 BT-31 BT-32 BT-63"/>
+    <rule id="BR-Z-03" terms="BG-20 BT-95 BT-31 BT-32 BT-63"/>
+    <rule id="BR-Z-04" terms="BT-102 BT-31 BT-32 BT-63"/>
+    <rule id="BR-B-01" terms="BT-151 BT-95 BT-102"/>
+    <rule id="BR-B-02" terms="BG-25 BG-20 BG-21 BT-151 BT-95 BT-118 BT-102"/>
+    <rule id="BR-21" terms="BG-25 BT-126"/>
+    <rule id="BR-22" terms="BG-25 BT-129"/>
+    <rule id="BR-23" terms="BG-25 BT-130"/>
+    <rule id="BR-24" terms="BG-25 BT-131"/>
+    <rule id="BR-25" terms="BG-25 BT-153"/>
+    <rule id="BR-26" terms="BG-25 BT-146"/>
+    <rule id="BR-27" terms="BT-146"/>
+    <rule id="BR-28" terms="BT-148"/>
+    <rule id="BR-CO-04" terms="BG-25 BT-151"/>
+    <rule id="BR-DEC-23" terms="BT-131"/>
+    <rule id="BR-41" terms="BG-27 BT-136"/>
+    <rule id="BR-42" terms="BG-27 BT-139 BT-140"/>
+    <rule id="BR-CO-07" terms="BT-140 BT-139"/>
+    <rule id="BR-CO-23" terms="BG-27 BT-139 BT-140"/>
+    <rule id="BR-DEC-24" terms="BT-136"/>
+    <rule id="BR-DEC-25" terms="BT-137"/>
+    <rule id="BR-43" terms="BG-28 BT-141"/>
+    <rule id="BR-CO-08" terms="BT-145 BT-144"/>
+    <rule id="BR-CO-24" terms="BG-28 BT-144 BT-145"/>
+    <rule id="BR-DEC-27" terms="BT-141"/>
+    <rule id="BR-DEC-28" terms="BT-142"/>
+    <rule id="BR-30" terms="BT-134 BT-135"/>
+    <rule id="BR-CO-20" terms="BG-26 BT-134 BT-135"/>
+    <rule id="BR-29" terms="BT-73 BT-74"/>
+    <rule id="BR-CO-19" terms="BG-14 BT-73 BT-74"/>
+    <rule id="BR-54" terms="BG-32 BT-160 BT-161"/>
+    <rule id="BR-65" terms="BT-158"/>
+    <rule id="BR-64" terms="BT-157"/>
+    <rule id="BR-17" terms="BT-59 BG-10 BG-4"/>
+    <rule id="BR-50" terms="BT-84 BG-17"/>
+    <rule id="BR-49" terms="BG-16 BT-81"/>
+    <rule id="BR-61" terms="BT-81 BT-84"/>
+    <rule id="BR-55" terms="BG-3 BT-25"/>
+    <rule id="BR-CO-26" terms="BT-29 BT-30 BT-31"/>
+    <rule id="BR-62" terms="BT-34"/>
+    <rule id="BR-09" terms="BG-5 BT-40"/>
+    <rule id="BR-18" terms="BT-62 BG-4 BG-11"/>
+    <rule id="BR-19" terms="BG-12 BG-4 BG-11"/>
+    <rule id="BR-56" terms="BG-11 BT-63"/>
+    <rule id="BR-20" terms="BG-12 BT-69 BG-4 BG-11"/>
+    <rule id="BR-CO-14" terms="BT-110 BT-117"/>
+    <rule id="BR-45" terms="BG-23 BT-116"/>
+    <rule id="BR-46" terms="BG-23 BT-117"/>
+    <rule id="BR-47" terms="BG-23 BT-118"/>
+    <rule id="BR-48" terms="BG-23 BT-119"/>
+    <rule id="BR-CO-17" terms="BT-117 BT-116 BT-119"/>
+    <rule id="BR-DEC-19" terms="BT-116"/>
+    <rule id="BR-DEC-20" terms="BT-117"/>
+    <rule id="BR-CO-09" terms="BT-31 BT-63 BT-48"/>
+    <rule id="BR-AE-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-AE-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-AE-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-AE-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-AE-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-AE-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-E-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-E-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-E-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-E-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-E-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-E-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-G-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-G-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-G-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-G-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-G-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-G-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-IC-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-IC-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-IC-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-IC-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-IC-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-IC-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-AF-08" terms="BT-119 BT-118 BT-116 BG-23 BT-131 BT-99 BT-92 BT-151 BT-102 BT-95 BT-152 BT-103 BT-96"/>
+    <rule id="BR-AF-09" terms="BT-117 BG-23 BT-118 BT-116 BT-119"/>
+    <rule id="BR-AF-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-AF-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-AF-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-AF-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-AG-08" terms="BT-119 BT-118 BT-116 BG-23 BT-131 BT-99 BT-92 BT-151 BT-102 BT-95 BT-152 BT-103 BT-96"/>
+    <rule id="BR-AG-09" terms="BT-117 BG-23 BT-118 BT-116 BT-119"/>
+    <rule id="BR-AG-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-AG-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-AG-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-AG-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-O-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-O-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-O-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-O-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-O-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-O-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-S-08" terms="BT-119 BT-118 BT-116 BG-23 BT-131 BT-99 BT-92 BT-151 BT-102 BT-95 BT-152 BT-103 BT-96"/>
+    <rule id="BR-S-09" terms="BT-117 BG-23 BT-118 BT-116 BT-119"/>
+    <rule id="BR-S-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-S-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-S-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-S-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="BR-Z-08" terms="BG-23 BT-118 BT-116 BT-131 BT-92 BT-99 BT-151 BT-95 BT-102"/>
+    <rule id="BR-Z-09" terms="BT-117 BG-23 BT-118"/>
+    <rule id="BR-Z-10" terms="BG-23 BT-118 BT-121 BT-120"/>
+    <rule id="BR-Z-06" terms="BG-20 BT-95 BT-96"/>
+    <rule id="BR-Z-07" terms="BG-21 BT-102 BT-103"/>
+    <rule id="BR-Z-05" terms="BG-25 BT-151 BT-152"/>
+    <rule id="UBL-SR-54" terms="BG-18"/>
+    <rule id="UBL-SR-55" terms="BG-19"/>
+    <rule id="UBL-SR-56" terms="BT-17"/>
+  </artefact>
+</terms>

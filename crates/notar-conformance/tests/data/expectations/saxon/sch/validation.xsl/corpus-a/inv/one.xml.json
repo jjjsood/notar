@@ -1,0 +1,12 @@
+{
+  "format_version": "1.0",
+  "reference": "saxon",
+  "document": "corpus-a/inv/one.xml",
+  "manifest_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "stylesheet": "sch/validation.xsl",
+  "findings": [
+    {"rule": "BR-01", "severity": "fatal", "location": "/*:Invoice[1]/*:ID[1]"},
+    {"rule": "BR-01", "severity": "fatal", "location": "/*:Invoice[1]/*:ID[2]"}
+  ],
+  "svrl": "<svrl:schematron-output xmlns:svrl=\"http://purl.oclc.org/dsdl/svrl\"><svrl:failed-assert flag=\"fatal\" id=\"BR-01\" location=\"/*:Invoice[1]/*:ID[1]\"></svrl:failed-assert><svrl:failed-assert flag=\"fatal\" id=\"BR-01\" location=\"/*:Invoice[1]/*:ID[2]\"></svrl:failed-assert></svrl:schematron-output>"
+}

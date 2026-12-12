@@ -1,0 +1,25 @@
+[package]
+name = "notar-report"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# The report as an HTML page for a person to read.
+html = []
+
+[dependencies]
+base64ct = { version = "1.8", features = ["alloc"] }
+notar-schematron = { path = "../notar-schematron" }
+notar-xml = { path = "../notar-xml" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+
+[dev-dependencies]
+notar-conformance = { path = "../notar-conformance" }

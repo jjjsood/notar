@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pack name="xrechnung-3.0.2+kosit-2026-08-31" version="2026-08-31" family="xrechnung">
+  <source url="https://github.com/itplr-kosit/validator-configuration-xrechnung/releases/download/v2026-08-31/xrechnung-3.0.2-validator-configuration-2026-08-31.zip" sha256="2530cd107c414511c5d0462ec10f886910395abfca820db82e83d70bf01221a8"/>
+  <validity start="2026-08-31"/>
+  <licence expression="Apache-2.0 AND EUPL-1.2 AND W3C-19980720 AND LicenseRef-OASIS-Notices AND LicenseRef-UNCEFACT AND LicenseRef-ETSI-XAdES">
+    <text spdx="Apache-2.0" file="LICENSES/Apache-2.0.txt"/>
+    <text spdx="EUPL-1.2" file="LICENSES/EUPL-1.2.txt"/>
+    <text spdx="W3C-19980720" file="LICENSES/W3C-19980720.html"/>
+    <text spdx="LicenseRef-OASIS-Notices" file="LICENSES/OASIS-Notices.txt"/>
+    <text spdx="LicenseRef-UNCEFACT" file="resources/cii/16b/xsd/CrossIndustryInvoice_100pD16B.xsd"/>
+    <text spdx="LicenseRef-ETSI-XAdES" file="NOTICE"/>
+    <notice file="LICENSES/KoSIT-NOTICE"/>
+    <notice file="NOTICE"/>
+  </licence>
+  <scenarios file="scenarios.xml" origin="published"/>
+  <terms file="business-terms.xml"/>
+  <messages file="messages.xml"/>
+  <precompiled/>
+  <file path="LICENSES/Apache-2.0.txt" sha256="73f2898ad26e1fcb9ec4649cdf8466ea0bda47644b7c12efc10a703bdfb94a9f"/>
+  <file path="LICENSES/EUPL-1.2.txt" sha256="fc22ec1dcd8bee4636a395fb332e2308cde870fb3fdc71a2e260b919877cdef5"/>
+  <file path="LICENSES/KoSIT-NOTICE" sha256="aaba5a88c905a8d421877698396755abb3b9563b7655bfb02b76d634c9e861e4"/>
+  <file path="LICENSES/OASIS-Notices.txt" sha256="a43b99bf5633a94ddd10727d585fb3458462beadbdf313013be52ef9eef53d10"/>
+  <file path="LICENSES/W3C-19980720.html" sha256="d4eedcb04dc16687b6d56b49ed06e1b55f599b8bd8e518af9773d1b7d2cf5c76"/>
+  <file path="NOTICE" sha256="d8a865be2bd0f63722564c81597da6b3930cb107f212e681c9da5a4eed7fff50"/>
+  <file path="business-terms.xml" sha256="a8f5b9cd44065a48d982761dd2ee197a181ccfb354dc2972e1c3c6c378b84e0c"/>
+  <file path="messages.xml" sha256="4285b839c9e82fb9a9ef396fe355f14d9da63054bb326783f01e4c960b6a20ee"/>
+  <file path="resources/cii/16b/xsd/CrossIndustryInvoice_100pD16B.xsd" sha256="3baf143b90f289d62c5dfb086aa51fa183490a2d0b38a40c6b31dcae0760f2ba"/>
+  <file path="resources/cii/16b/xsd/CrossIndustryInvoice_QualifiedDataType_100pD16B.xsd" sha256="6649215914728652e883662bec1d3eab008c215e86a59f3bb417db9723ee8c5c"/>
+  <file path="resources/cii/16b/xsd/CrossIndustryInvoice_ReusableAggregateBusinessInformationEntity_100pD16B.xsd" sha256="1c42244298a863bcc0b5196983ff0a5d084fcabe58aea77ef82b242e7cd0ddfd"/>
+  <file path="resources/cii/16b/xsd/CrossIndustryInvoice_UnqualifiedDataType_100pD16B.xsd" sha256="04fce6f6f28521886731294be18a4e6bb5cb3003456457d99ad5c4d3e652f497"/>
+  <file path="resources/cii/16b/xsl/EN16931-CII-validation.xsl" sha256="0911e927f13f9ae2cdc7f973643f27bf0ad3c5da02483c04a5b8a47eb4822199"/>
+  <file path="resources/default-report.xsl" sha256="b40e53d6d170a1c482aedf09cb5d88ebc2e916db096237d6b3341457cd50e2d1"/>
+  <file path="resources/ubl/2.1/xsd/common/CCTS_CCT_SchemaModule-2.1.xsd" sha256="dd546e4809df86b6445589f69f0d6c9df162840ae386574ddfc1da7638103e15"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-CommonAggregateComponents-2.1.xsd" sha256="580b5af6f68f7f556bd15945ba0e819cbf561442c81694f9b9468036ebedec4d"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-CommonBasicComponents-2.1.xsd" sha256="a3b349bf92e5cff26e303d2f05b7e00c884dcafcfd9e12755fb80289abf5e22e"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-CommonExtensionComponents-2.1.xsd" sha256="ad7a4e490978adfbcfc5ec0bb20941cf11ac960ccf0c4de8791a7c731a8dbe87"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-CommonSignatureComponents-2.1.xsd" sha256="4fa9e2370100040fe14c43e135ef77e2eb66b21cb8dbfc2ffb8d82ae991fe92e"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-ExtensionContentDataType-2.1.xsd" sha256="fcee77a11870208e6377ea6311b9f2a050bca24bdad8606ea02d71e9f9e72f8d"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-QualifiedDataTypes-2.1.xsd" sha256="7dcb156e610239c97ae70940cf4653b88e48c3595bf5f56a2204a32e2893e6cf"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-SignatureAggregateComponents-2.1.xsd" sha256="9234c2ca48dbfa9a22a786112bb075c5922a305170920eaab1e3c04fa0b7344b"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-SignatureBasicComponents-2.1.xsd" sha256="0fbe2d7afff0c1e11164b8ec83e13f18801021c3c87e390a9d76f9cf862f6a64"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-UnqualifiedDataTypes-2.1.xsd" sha256="09052d406b4293e2a5f9c2bfee6df10ad4d8d5f0b36e24a6349d7f7936d89eb6"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-XAdESv132-2.1.xsd" sha256="a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-XAdESv141-2.1.xsd" sha256="1fa4625e9cefcb7a9abb5ac1b64315547450031eece8a55bd584e4ba4b79dbc1"/>
+  <file path="resources/ubl/2.1/xsd/common/UBL-xmldsig-core-schema-2.1.xsd" sha256="101909c9f06456d61ddcc4fb982f1d40dc357b439f393b1a2eb46e42acd60809"/>
+  <file path="resources/ubl/2.1/xsd/maindoc/UBL-CreditNote-2.1.xsd" sha256="1e117b6c1ab713604b29b0d685442a81a0c78a82575445ee8c43e6050cda7454"/>
+  <file path="resources/ubl/2.1/xsd/maindoc/UBL-Invoice-2.1.xsd" sha256="3a5aacd823f0e5b8f25ae7b5191c2002d5333ba351d87de9371ed62dca2b2b0c"/>
+  <file path="resources/ubl/2.1/xsl/EN16931-UBL-validation.xsl" sha256="759f2d2e830c7fd1d5a6e8b4f61e5dbafc7a7805862c4ae1c749eeac6adde698"/>
+  <file path="resources/xrechnung-report.xsl" sha256="a2c9fa2272fb14667d70ed62f11c6ad6c7167f12f2abbe1b420915ccefd5af8c"/>
+  <file path="resources/xrechnung/3.0.2/xsl/XRechnung-CII-validation.xsl" sha256="ec54f662803a87f527ec606d1320bc404f1657a848af6a76f37f32905e4aac40"/>
+  <file path="resources/xrechnung/3.0.2/xsl/XRechnung-UBL-validation.xsl" sha256="e32d831668facbbd5136cc0119bf1dd6f92ac20738aa3b3f021586f5a305c738"/>
+  <file path="scenarios.xml" sha256="3e8161a39dfaa6aea4d990b279aab848be4f4c6169e820f354a159bda7693fb0"/>
+</pack>

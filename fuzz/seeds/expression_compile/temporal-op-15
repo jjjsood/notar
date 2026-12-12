@@ -1,0 +1,1 @@
+('23:30:00+01:00' cast as xs:time) + ('P1DT2H3M4.5S' cast as xs:dayTimeDuration)

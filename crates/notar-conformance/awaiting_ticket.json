@@ -1,0 +1,93 @@
+[
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/TESTXRECHNUNG_INVDSS_012015776085.XML/codes.replace.InvoiceLine.InvoicedQuantity._unitCode.xml",
+    "rule": "BR-CL-23",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 keeps the fatal flag of BR-CL-23 in the EN16931 stylesheet and does not apply the warning level the XRechnung 3.0.2 configuration sets; Notar and the KoSIT validator apply it.",
+    "draft": "BR-CL-23 is an error in the XRechnung profile, where the XRechnung validator configuration makes it a warning"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/TESTXRECHNUNG_INVDSS_012015776085.XML/codes.replace.InvoiceLine.InvoicedQuantity._unitCode.xml",
+    "rule": "verdict",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 keeps the fatal flag of BR-CL-23 in the EN16931 stylesheet and does not apply the warning level the XRechnung 3.0.2 configuration sets; Notar and the KoSIT validator apply it.",
+    "draft": "BR-CL-23 is an error in the XRechnung profile, where the XRechnung validator configuration makes it a warning"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/XRECHNUNG_Betriebskostenabrechnung.ubl.xml/structure.repeat.PEPPOL-EN16931-R211.xml",
+    "rule": "verdict",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/XRECHNUNG_Betriebskostenabrechnung.ubl.xml/structure.repeat.PEPPOL-EN16931-R221.xml",
+    "rule": "verdict",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/XRECHNUNG_Betriebskostenabrechnung.ubl.xml/structure.repeat.UBL-SR-09.xml",
+    "rule": "verdict",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/XRECHNUNG_Betriebskostenabrechnung.ubl.xml/structure.repeat.UBL-SR-15.xml",
+    "rule": "verdict",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/XRECHNUNG_Betriebskostenabrechnung.ubl.xml/structure.repeat.UBL-SR-57.xml",
+    "rule": "verdict",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/XRECHNUNG_Elektron.ubl.xml/structure.repeat.UBL-SR-14.xml",
+    "rule": "verdict",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/ubl/01.01a-INVOICE.ubl.xml/structure.repeat.UBL-SR-14.xml",
+    "rule": "BR-DE-TMP-32",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/ubl/01.01a-INVOICE.ubl.xml/structure.repeat.UBL-SR-14.xml",
+    "rule": "PROCESSING_ERROR",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/ubl/01.01a-INVOICE.ubl.xml/structure.repeat.UBL-SR-14.xml",
+    "rule": "scenario",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  },
+  {
+    "document": "mutants-mustang/mustang-library-samples-2.26.0/ubl/01.01a-INVOICE.ubl.xml/structure.repeat.UBL-SR-14.xml",
+    "rule": "verdict",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  },
+  {
+    "document": "mutants-mustang/mustang-validator-samples-2.26.0/01.01a-INVOICE_ubl.xml/structure.repeat.UBL-SR-14.xml",
+    "rule": "verdict",
+    "release": "mustang-2.26.0",
+    "reason": "Mustang 2.26.0 reports the document valid although the Schematron stylesheet stopped with a dynamic error (XPTY0004, a sequence of more than one item as the argument of fn:normalize-space); Notar and the KoSIT validator reject it.",
+    "draft": "A stopped Schematron stylesheet (XPTY0004) is reported as valid"
+  }
+]

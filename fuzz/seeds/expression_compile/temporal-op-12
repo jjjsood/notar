@@ -1,0 +1,1 @@
+('2026-02-28T12:00:00' cast as xs:dateTime) - ('P1M' cast as xs:yearMonthDuration)

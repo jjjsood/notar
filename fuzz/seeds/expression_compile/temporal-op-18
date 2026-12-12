@@ -1,0 +1,1 @@
+('23:30:00+01:00' cast as xs:time) - ('00:15:00-01:00' cast as xs:time)

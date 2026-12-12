@@ -1,0 +1,1 @@
+('-PT0.000000003S' cast as xs:dayTimeDuration) div ('PT200000000000S' cast as xs:dayTimeDuration)

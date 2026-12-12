@@ -1,0 +1,1 @@
+('2026-01-31' cast as xs:date) + ('P1DT2H3M4.5S' cast as xs:dayTimeDuration)

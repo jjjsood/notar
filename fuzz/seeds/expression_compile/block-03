@@ -1,0 +1,1 @@
+matches("&#xE9;", "\p{IsLatin-1Supplement}")

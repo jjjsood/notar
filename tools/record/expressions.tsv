@@ -1,0 +1,638 @@
+# Rows are id<TAB>XPath expression, one row per line; recorded by expressions.py.
+div-01	1 div 3
+div-02	2 div 3
+div-03	-2 div 3
+div-04	-1 div 3
+div-05	10 div 3
+div-06	1 div 7
+div-07	22 div 7
+div-08	1.0 div 3
+div-09	1.00000000000000000000000 div 3
+div-10	1000000 div 3
+div-11	1 div 3000000
+div-12	1 div 30000000000
+div-13	100000000000000000000 div 3
+div-14	100000000000000000000000000000 div 7
+div-15	1 div 4
+div-16	1 div 1024
+div-17	1 div 1073741824
+div-18	1 div 2147483648
+div-19	123456789012345678901234567890 div 1
+div-20	1234567890123456785 div 10
+div-21	1234567890123456795 div 10
+div-22	-1234567890123456785 div 10
+div-23	0.5 div 1000000000000000000
+div-24	1.5 div 1000000000000000000
+div-25	2.5 div 1000000000000000000
+div-26	3.5 div 1000000000000000000
+div-27	-0.5 div 1000000000000000000
+div-28	-1.5 div 1000000000000000000
+div-29	-2.5 div 1000000000000000000
+div-30	0.4 div 1000000000000000000
+div-31	0.6 div 1000000000000000000
+div-32	1 div 2000000000000000000000
+div-33	1 div 1000000000000000000000
+div-34	0.3 div 3
+div-35	1 div 0
+div-36	1.0 div 0
+div-37	1 div 0.0
+div-38	1 div 0e0
+div-39	-1 div 0e0
+div-40	0e0 div 0e0
+div-41	0 div 0
+div-42	xs:decimal(1) div xs:decimal(3)
+div-43	avg((1, 2, 2))
+div-44	sum((0.1, 0.2, 0.3))
+agg-01	min((3, 1.5, 2e0))
+agg-02	max((3, 1.5, 2e0))
+agg-03	min((2, 1.5))
+agg-04	max((1, 0.5, 2))
+agg-05	min((3, 1, 2))
+agg-06	max((1, 2e0, 0e0 div 0e0))
+agg-07	avg((1.1, 2.2, 3.3, 4.4, 5.5, 6.6, 7.7, 8.8, 9.9, 1.0, 2.1))
+agg-08	avg((1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12))
+agg-09	sum((1, 2.5, 3e0))
+agg-10	avg((1e0, 2, 2.5))
+div-45	0.1 + 0.2
+div-46	0.1e0 + 0.2e0
+div-47	1.5 * 1.5
+div-48	0.000000001 * 0.000000001
+probe-01	1 div 3
+probe-02	1 div 30
+probe-03	1 div 300
+probe-04	1 div 3000
+probe-05	1 div 30000
+probe-06	1 div 300000
+probe-07	1 div 3000000
+probe-08	1 div 30000000
+probe-09	1 div 300000000
+probe-10	1 div 3000000000
+probe-11	1 div 30000000000
+probe-12	1 div 300000000000
+probe-13	1 div 3000000000000
+probe-14	1 div 30000000000000
+probe-15	1 div 300000000000000
+probe-16	1 div 3000000000000000
+probe-17	1 div 30000000000000000
+probe-18	1 div 300000000000000000
+probe-19	1 div 3000000000000000000
+probe-20	1 div 30000000000000000000
+probe-21	1 div 300000000000000000000
+probe-22	1 div 3000000000000000000000
+probe-23	1 div 30000000000000000000000
+probe-24	7 div 3000000
+probe-25	7 div 30000000000
+probe-26	1000000000000 div 3
+probe-27	1000000000000 div 3000000000
+probe-28	123.456 div 7
+probe-29	123.456 div 7000000000000
+probe-30	0.0001 div 3
+probe-31	0.0000000000000000000001 div 3
+probe-32	1 div 3.0000000000000000000000001
+probe-33	1 div 0.0000000000000000003
+edge-01	1 div 999999999
+edge-02	1 div 1000000003
+edge-03	1 div 1500000001
+edge-04	1 div 999999937
+edge-05	1 div 4000000000
+edge-06	1 div 3000000000.5
+edge-07	1 div 30000000000.0
+edge-08	1 div 3.5E9
+edge-09	1 div 3.5E8
+edge-10	3000000000 div 7
+edge-11	3000000000 div 7000000000
+edge-12	7 div 3000000000
+edge-13	7000000000 div 3
+edge-14	1 div -3000000000
+edge-15	-1 div 3000000000
+edge-16	1 div 1e9
+edge-17	xs:decimal(1) div xs:decimal(3000000000)
+edge-18	xs:integer(1) div xs:integer(3000000000)
+edge-19	(1 div 3) div 3
+edge-20	(1 div 3) * 3
+edge-21	1 div (1 div 3)
+edge-22	10000000000 div 3 div 3
+edge-23	1 div 3000000001
+edge-24	1 div 3000000010
+edge-25	1 div 3000000100
+edge-26	1 div 3000001000
+edge-27	1 div 7000000000
+edge-28	1 div 6000000000
+edge-29	0.1 div 3000000000
+edge-30	0.1 div 3000000001
+edge-31	1.5 div 3000000000
+edge-32	2147483647 div 3
+edge-33	1 div 2147483647
+edge-34	1 div 2147483648
+edge-35	1 div 2147483649
+edge-36	1 div 2500000000
+edge-37	1 div 2500000001
+tie-01	1 div 524288
+tie-02	-1 div 524288
+tie-03	3 div 524288
+tie-04	-3 div 524288
+tie-05	5 div 524288
+tie-06	7 div 524288
+tie-07	1 div 1048576
+tie-08	1 div 262144
+tie-09	1.5 div 524288
+tie-10	1 div 3.5
+tie-11	1 div 2147483648
+tie-12	7 div 8
+tie-13	1 div 1099511627776
+tie-14	10 div 3.0
+tie-15	xs:decimal(1) div xs:decimal(524288)
+idiv-01	1 idiv 3
+idiv-02	-7 idiv 2
+idiv-03	7 idiv -2
+idiv-04	7.5 idiv 2
+idiv-05	-7.5 idiv 2
+idiv-06	1 idiv 0
+idiv-07	1 idiv 0.0
+idiv-08	1.5 idiv 0
+idiv-09	5.5 mod 2
+idiv-10	-5.5 mod 2
+idiv-11	5 mod 0
+idiv-12	5.5 mod 0
+round-01	round(2.5)
+round-02	round(-2.5)
+round-03	round(0.5)
+round-04	round(-0.5)
+round-05	round(1.5)
+round-06	round(-1.5)
+round-07	round(2.4999)
+round-08	round(-2.5001)
+round-09	round(2.5e0)
+round-10	round(-2.5e0)
+round-11	round(-0.5e0)
+round-12	round(1.125, 2)
+round-13	round(-1.125, 2)
+round-14	round(1.135, 2)
+round-15	round(-1.135, 2)
+round-16	round(1234.5678, -2)
+round-17	round(-1250, -2)
+round-18	round(1350, -2)
+round-19	round(1.5e0, 0)
+round-20	round(0.1e0 + 0.2e0, 1)
+round-21	round-half-to-even(0.5)
+round-22	round-half-to-even(1.5)
+round-23	round-half-to-even(2.5)
+round-24	round-half-to-even(3.5)
+round-25	round-half-to-even(-0.5)
+round-26	round-half-to-even(-1.5)
+round-27	round-half-to-even(-2.5)
+round-28	round-half-to-even(-3.5)
+round-29	round-half-to-even(0.125, 2)
+round-30	round-half-to-even(-0.125, 2)
+round-31	round-half-to-even(0.135, 2)
+round-32	round-half-to-even(2.675, 2)
+round-33	round-half-to-even(1250, -2)
+round-34	round-half-to-even(1350, -2)
+round-35	round-half-to-even(-1250, -2)
+round-36	round-half-to-even(2.5e0)
+round-37	round-half-to-even(0.125e0, 2)
+round-38	round(1.135e0, 2)
+round-39	round(35.425e0, 2)
+round-40	round-half-to-even(2.675e0, 2)
+floor-01	floor(2.5)
+floor-02	floor(-2.5)
+floor-03	floor(-0.5)
+floor-04	floor(0.5)
+floor-05	ceiling(2.5)
+floor-06	ceiling(-2.5)
+floor-07	ceiling(-0.5)
+floor-08	ceiling(0.5)
+floor-09	floor(-2)
+floor-10	ceiling(2.000000000000000000001)
+floor-11	floor(-2.000000000000000000001)
+floor-12	abs(-2.5)
+floor-13	abs(-0.0)
+cast-01	xs:double(xs:decimal("0.00000000000000000001"))
+cast-02	xs:double(xs:decimal("100000000000000000000"))
+cast-03	xs:double(xs:decimal("123456789012345678901234567890.123456789"))
+cast-04	xs:decimal(1e-20)
+cast-05	xs:decimal(1e20)
+cast-06	xs:decimal(1e-6)
+cast-07	xs:decimal(1e6)
+cast-08	xs:decimal(xs:double("0.1"))
+cast-09	xs:decimal(1e0 div 3)
+cast-10	xs:decimal(xs:float(0.1))
+cast-11	xs:decimal(xs:double("1e30"))
+cast-12	xs:decimal(xs:double("1e-30"))
+cast-13	xs:decimal(xs:double("INF"))
+cast-14	xs:decimal(xs:double("NaN"))
+cast-15	xs:decimal("1e5")
+cast-16	xs:decimal("INF")
+cast-17	xs:decimal("abc")
+cast-18	xs:decimal("")
+cast-19	xs:decimal("+1.50")
+cast-20	xs:decimal("1.")
+cast-21	xs:decimal(".5")
+cast-22	xs:decimal("-0")
+cast-23	xs:decimal("-0.0")
+cast-24	xs:decimal(" 1.5 ")
+cast-25	xs:decimal("1,5")
+cast-26	xs:decimal("0.10")
+cast-27	xs:decimal("007")
+cast-28	xs:decimal("12345678901234567890123456789.123456789")
+cast-29	xs:decimal("0.000000000000000000000000000001")
+cast-30	xs:decimal("100000000000000000000000000000000000000")
+cast-31	xs:string(xs:decimal(1e-20))
+cast-32	xs:string(xs:decimal(1e20))
+cast-33	xs:string(xs:decimal("0.00000000000000000001"))
+cast-34	xs:string(xs:decimal("100000000000000000000.0"))
+cast-35	xs:string(xs:decimal("1.10"))
+cast-36	xs:string(xs:decimal("-0.0"))
+cast-37	xs:string(1.0)
+cast-38	xs:string(1.10)
+cast-39	xs:string(1e-20)
+cast-40	xs:string(1e20)
+cast-41	xs:string(1e-6)
+cast-42	xs:string(1e-5)
+cast-43	xs:string(123456.789e0)
+cast-44	xs:string(1e6)
+cast-45	xs:string(1.5e6)
+cast-46	xs:string(0.1e0 + 0.2e0)
+cast-47	xs:string(xs:float(0.1))
+cast-48	xs:integer(2.9)
+cast-49	xs:integer(-2.9)
+cast-50	xs:integer(1e20)
+cast-51	xs:integer("1e2")
+cast-52	xs:integer(xs:decimal("100000000000000000000"))
+cast-53	xs:double("1e500")
+cast-54	xs:double("0.1") = 0.1
+cast-55	xs:decimal("0.1") = xs:double("0.1")
+cast-56	1.0 = 1
+cast-57	xs:decimal(1e-20) = 0
+cast-58	1e-20 + 1
+cast-59	1.00000000000000000001 + 1
+cast-60	xs:decimal(0.1e0) * 3
+cast-61	xs:double("+INF")
+temporal-01	xs:time("12:00:00.1234567899")
+temporal-02	xs:date("0000-01-01")
+temporal-03	xs:date("-0000-01-01")
+temporal-04	xs:dateTime("2024-12-31T24:00:00")
+temporal-05	xs:date("2147483648-01-01")
+temporal-06	xs:yearMonthDuration("P2147483648M")
+temporal-07	xs:dayTimeDuration("PT1.S")
+temporal-08	xs:dayTimeDuration("PT.5S")
+block-01	matches("a", "\p{IsBasicLatin}")
+block-02	matches("&#xE9;", "\p{IsBasicLatin}")
+block-03	matches("&#xE9;", "\p{IsLatin-1Supplement}")
+block-04	matches("a", "\p{IsLatin-1Supplement}")
+block-05	matches("&#x3B1;", "\p{IsGreek}")
+block-06	matches("&#x3B1;", "\p{IsGreekandCoptic}")
+block-07	matches("a", "\P{IsBasicLatin}")
+block-08	matches("a", "\p{IsNoSuchBlock}")
+block-09	matches("a", "\p{isbasiclatin}")
+block-10	matches("a", "\p{Is BasicLatin}")
+block-11	matches("a", "\p{IsCombiningDiacriticalMarks}")
+block-12	matches("&#x1F600;", "\p{IsSupplementaryPrivateUseArea-A}")
+block-13	matches("&#xE9;", "[\p{IsBasicLatin}]")
+block-14	matches("&#xE9;", "[^\p{IsBasicLatin}]")
+block-15	replace("caf&#xE9; au lait", "\P{IsBasicLatin}", "?")
+block-16	tokenize("a,b;c", "\p{IsBasicLatin}")
+category-01	matches("a", "\p{L}")
+category-02	matches("1", "\P{L}")
+category-03	matches("a", "\p{Lu}")
+category-04	matches("A", "\p{Lu}")
+category-05	matches("&#x20AC;", "\p{Sc}")
+category-06	matches("a", "\p{Foo}")
+category-07	matches("a", "\p{}")
+category-08	matches("a", "\p{IsLatin}")
+category-09	matches("&#x1F600;", "\p{So}")
+category-10	matches("&#x1F600;", "^.$")
+category-11	replace("&#x1F600;", "[&#x1F600;]", "x")
+category-12	string-length("&#x1F600;")
+subtract-01	matches("b", "[a-z-[aeiou]]")
+subtract-02	matches("a", "[a-z-[aeiou]]")
+subtract-03	matches("e", "[a-z-[aeiou-[e]]]")
+subtract-04	matches("5", "[\d-[5]]")
+subtract-05	matches("a", "[\p{L}-[a-c]]")
+subtract-06	matches("d", "[\p{L}-[a-c]]")
+subtract-07	replace("hello world", "[a-z-[aeiou]]", "_")
+subtract-08	tokenize("abcdef", "[a-z-[aeiou]]")
+subtract-09	matches("b", "[^a-z-[aeiou]]")
+subtract-10	matches("-", "[a-]")
+subtract-11	matches("-", "[-a]")
+subtract-12	matches("-", "[a\-z]")
+subtract-13	matches("-", "\-")
+subtract-14	matches("b", "[z-a]")
+subtract-15	matches("a", "[a-a]")
+subtract-16	matches("a", "[a-z-[]]")
+idc-01	matches("a", "\i")
+idc-02	matches("1", "\i")
+idc-03	matches(":", "\i")
+idc-04	matches("_", "\i")
+idc-05	matches("1", "\c")
+idc-06	matches("-", "\c")
+idc-07	matches(" ", "\c")
+idc-08	matches("a", "\I")
+idc-09	matches("-", "\C")
+idc-10	matches("1abc", "^\i\c*$")
+idc-11	matches("abc1", "^\i\c*$")
+idc-12	matches("a", "[\i-[:]]")
+idc-13	matches(":", "[\i-[:]]")
+idc-14	replace("a-b c", "\c+", "X")
+flag-01	matches("a&#10;b", "a.b")
+flag-02	matches("a&#10;b", "a.b", "s")
+flag-03	matches("a&#13;b", "a.b")
+flag-04	matches("a&#13;b", "a.b", "s")
+flag-05	matches("&#13;", ".")
+flag-06	matches("a&#10;b", "^b$")
+flag-07	matches("a&#10;b", "^b$", "m")
+flag-08	matches("a&#10;b", "a$")
+flag-09	matches("a&#10;b", "a$", "m")
+flag-10	matches("a&#10;", "a$")
+flag-11	matches("a&#10;", "a$", "m")
+flag-12	matches("a&#13;&#10;b", "a$", "m")
+flag-13	matches("a&#13;&#10;b", "^b", "m")
+flag-14	matches("ABC", "abc")
+flag-15	matches("ABC", "abc", "i")
+flag-16	matches("&#x212A;", "k", "i")
+flag-17	matches("&#xDF;", "SS", "i")
+flag-18	matches("&#x130;", "i", "i")
+flag-19	matches("abc", "a b c")
+flag-20	matches("abc", "a b c", "x")
+flag-21	matches("a b c", "a b c", "x")
+flag-22	matches("a b", "a[ ]b", "x")
+flag-23	matches("a b", "a\ b", "x")
+flag-24	matches("abc", "a#comment&#10;bc", "x")
+flag-25	matches("a.b", "a.b", "q")
+flag-26	matches("axb", "a.b", "q")
+flag-27	matches("a.b", "a.b")
+flag-28	matches("axb", "a.b")
+flag-29	matches("a$b", "a$b", "q")
+flag-30	replace("a.b.c", ".", "-", "q")
+flag-31	replace("a.b.c", ".", "-")
+flag-32	tokenize("a.b.c", ".", "q")
+flag-33	matches("ABC", "abc", "ii")
+flag-34	matches("ABC", "abc", "si")
+flag-35	matches("ABC", "abc", "")
+flag-36	matches("ABC", "abc", "z")
+flag-37	matches("ABC", "abc", "I")
+flag-38	matches("ABC", "abc", " i")
+flag-39	matches("a", "a", "j")
+flag-40	matches("a", "a", ";j")
+flag-41	matches("A", "(?i)a", ";j")
+flag-42	matches("A", "(?i)a")
+flag-43	matches("a", "(?:a)")
+flag-44	matches("a", "a", ";")
+flag-45	replace("ABC", "b", "x", "i")
+flag-46	tokenize("aXbxc", "x", "i")
+flag-47	replace("ABC", "b", "x", "z")
+flag-48	tokenize("a,b", ",", "z")
+backref-01	matches("abab", "(ab)\1")
+backref-02	matches("abba", "(a)(b)\2\1")
+backref-03	matches("aa", "(a)\2")
+backref-04	matches("a", "\1")
+backref-05	matches("aa", "(a)\1")
+backref-06	matches("aA", "(a)\1", "i")
+backref-07	matches("abab", "(?:ab)\1")
+backref-08	matches("aa", "(a)|\1")
+backref-09	matches("aa", "(a\1)")
+backref-10	replace("abc", "(b)", "[$1]")
+backref-11	replace("abc", "b", "$0")
+backref-12	replace("abc", "b", "[$0]")
+backref-13	replace("abc", "b", "\$")
+backref-14	replace("abc", "b", "$")
+backref-15	replace("abc", "b", "\")
+backref-16	replace("abc", "b", "\\")
+backref-17	replace("abc", "b", "\x")
+backref-18	replace("abc", "(b)", "$2")
+backref-19	replace("abc", "(b)", "$11")
+backref-20	replace("abc", "(b)", "${1}")
+backref-21	replace("abc", "(b)", "$1$1")
+backref-22	replace("abcd", "(b)(c)", "$2$1")
+backref-23	replace("aaa", "a", "$0$0")
+backref-24	replace("abc", "(b)", "$a")
+backref-25	replace("abc", "(?:b)", "[$1]")
+backref-26	replace("abcabc", "a.*c", "X")
+backref-27	replace("abcabc", "a.*?c", "X")
+backref-28	replace("abc", "a|ab", "X")
+backref-29	replace("abc", "ab|a", "X")
+backref-30	replace("abc", "(a)|(b)", "[$1$2]")
+backref-31	replace("abc", "b", "$")
+invalid-01	matches("a", "(")
+invalid-02	matches("a", ")")
+invalid-03	matches("a", "[")
+invalid-04	matches("a", "]")
+invalid-05	matches("a", "a{2,1}")
+invalid-06	matches("a", "a{")
+invalid-07	matches("a{", "a\{")
+invalid-08	matches("a", "*")
+invalid-09	matches("a", "a**")
+invalid-10	matches("a", "a*?")
+invalid-11	matches("a", "a+?")
+invalid-12	matches("a", "a??")
+invalid-13	matches("a", "a++")
+invalid-14	matches("a", "a*+")
+invalid-15	matches("a", "\")
+invalid-16	matches("a", "\q")
+invalid-17	matches("a", "\d")
+invalid-18	matches("&#x663;", "\d")
+invalid-19	matches("a", "\w")
+invalid-20	matches("&#xE9;", "\w")
+invalid-21	matches("_", "\w")
+invalid-22	matches("a", "\W")
+invalid-23	matches("&#xA0;", "\s")
+invalid-24	matches(" ", "\s")
+invalid-25	matches("a", "\S")
+invalid-26	matches("a", "\b")
+invalid-27	matches("a", "\B")
+invalid-28	matches("a", "\A")
+invalid-29	matches("a", "\z")
+invalid-30	matches("a", "\Z")
+invalid-31	matches("a", "\t")
+invalid-32	matches("&#9;", "\t")
+invalid-33	matches("&#10;", "\n")
+invalid-34	matches("a", "\x61")
+invalid-35	matches("u", "\u")
+invalid-36	matches("a", "(?=a)")
+invalid-37	matches("a", "(?!b)")
+invalid-38	matches("a", "(?<=a)")
+invalid-39	matches("a", "(?<n>a)")
+invalid-40	matches("a", "(?#c)a")
+invalid-41	matches("a", "a|")
+invalid-42	matches("a", "|a")
+invalid-43	matches("a", "()")
+invalid-44	matches("a", "a{0}")
+invalid-45	matches("aaa", "a{2}")
+invalid-46	matches("aaa", "a{2,}")
+invalid-47	matches("aaa", "^a{,2}$")
+invalid-48	matches("a", "a{1,2}{3}")
+invalid-49	matches("a", "^")
+invalid-50	matches("", "^$")
+invalid-51	matches("a", "$")
+invalid-52	matches("a", "[a-z&amp;&amp;[^b]]")
+invalid-53	matches("a", "\p{Ll}\P{Lu}")
+invalid-54	matches("a", "[\p{Ll}\p{Lu}]")
+invalid-55	matches("^", "[\^]")
+invalid-56	matches("a", "[^]")
+invalid-57	matches("a", "[]")
+invalid-58	matches("]", "[]]")
+invalid-59	matches("a", "\.")
+invalid-60	matches("a", "\/")
+invalid-61	matches("/", "\/")
+invalid-62	matches("a", "\-")
+invalid-63	matches("a", "\ ")
+invalid-64	matches("a", "[\q]")
+unicode-01	matches("&#x20BA;", "\p{Sc}")
+unicode-02	matches("&#x61C;", "\p{Cn}")
+unicode-03	matches("&#x180E;", "\p{Zs}")
+unicode-04	matches("a", "\p{IsArabicExtended-A}")
+unicode-05	matches("&#xF0000;", "\p{IsPrivateUse}")
+unicode-06	matches("&#x2070;", "\i")
+unicode-07	matches("a", "\p{Cs}")
+unicode-08	matches("&#x1E9E;", "&#xDF;", "i")
+unicode-09	matches("hello world", "hello\ sworld", "x")
+dialect-01	matches("a", "^*")
+dialect-02	matches("a", "[a-z-b]")
+dialect-03	matches("a", "[\d-a]")
+dialect-04	matches("a", "[--a]")
+dialect-05	matches("a", "a{ 1 }")
+dialect-06	matches("a", "[a-z-[b]c]")
+dialect-07	matches("a", "[^a-z-[aeiou]]")
+empty-01	matches("abc", "x*")
+empty-02	matches("", "")
+empty-03	matches("abc", "")
+empty-04	replace("abc", "x*", "-")
+empty-05	replace("abc", "", "-")
+empty-06	replace("abc", "^", "x")
+empty-07	replace("abc", "$", "x")
+empty-08	replace("abc", "b*", "x")
+empty-09	replace("abc", "b+", "x")
+empty-10	replace("", "a", "b")
+empty-11	replace("", "", "b")
+empty-12	replace("a&#10;b", "^", "> ", "m")
+empty-13	replace("a&#10;b", "^.", "X", "m")
+empty-14	replace("a&#10;b", ".$", "X", "m")
+empty-15	replace("abc", "(x)?", "-")
+empty-16	replace("abc", "x?|b", "-")
+empty-17	tokenize("abc", "x*")
+empty-18	tokenize("abc", "")
+empty-19	tokenize("abc", "^")
+empty-20	tokenize("abc", "b*")
+empty-21	tokenize("", "x")
+empty-22	tokenize("", "x*")
+empty-23	tokenize("abc", "b")
+empty-24	tokenize("abc", "c")
+empty-25	tokenize("abc", "a")
+empty-26	tokenize("abc", "abc")
+empty-27	tokenize("a,b,,c", ",")
+empty-28	tokenize("a,b,,c,", ",")
+empty-29	tokenize("  a b  ")
+empty-30	tokenize("&#9;a&#10;b  c&#13;")
+empty-31	tokenize("&#xA0;a&#xA0;b")
+empty-32	tokenize(" a  b ", " +")
+empty-33	tokenize("a1b22c", "\d+")
+empty-34	tokenize("a&#10;b", "&#10;")
+empty-35	tokenize("a&#10;b", "^", "m")
+empty-36	tokenize("abc")
+empty-37	tokenize((), ",")
+empty-38	tokenize("a,b", ",", "")
+empty-39	count(tokenize("a b c"))
+chain-01	xs:decimal('0.333333333333333333') div 3
+chain-02	let $x := 1 div 3 return $x div 3
+chain-03	0.333333333333333333 div 3
+sign-01	-1 div 30
+sign-02	1 div -30
+subnormal-01	4.9E-324 cast as xs:string
+temporal-op-01	('2026-01-31' cast as xs:date) + ('P1DT2H3M4.5S' cast as xs:dayTimeDuration)
+temporal-op-02	('P1DT2H3M4.5S' cast as xs:dayTimeDuration) + ('2026-01-31' cast as xs:date)
+temporal-op-03	('2026-01-31' cast as xs:date) - ('-PT36H' cast as xs:dayTimeDuration)
+temporal-op-04	('2026-01-31' cast as xs:date) + ('P1Y2M' cast as xs:yearMonthDuration)
+temporal-op-05	('P1M' cast as xs:yearMonthDuration) + ('2026-01-31' cast as xs:date)
+temporal-op-06	('2026-01-31' cast as xs:date) - ('-P13M' cast as xs:yearMonthDuration)
+temporal-op-07	('2026-01-31' cast as xs:date) - ('2025-12-31' cast as xs:date)
+temporal-op-08	('2026-03-01+02:00' cast as xs:date) - ('2026-02-28-05:00' cast as xs:date)
+temporal-op-09	('2026-01-31T23:59:59.5Z' cast as xs:dateTime) + ('P1DT2H3M4.5S' cast as xs:dayTimeDuration)
+temporal-op-10	('2026-01-31T23:59:59.5Z' cast as xs:dateTime) - ('-PT36H' cast as xs:dayTimeDuration)
+temporal-op-11	('P1Y2M' cast as xs:yearMonthDuration) + ('2026-01-31T23:59:59.5Z' cast as xs:dateTime)
+temporal-op-12	('2026-02-28T12:00:00' cast as xs:dateTime) - ('P1M' cast as xs:yearMonthDuration)
+temporal-op-13	('2026-02-28T12:00:00' cast as xs:dateTime) - ('2025-01-01T00:00:00.25' cast as xs:dateTime)
+temporal-op-14	('2026-01-31T23:59:59.5Z' cast as xs:dateTime) - ('2026-01-01T00:00:00+14:00' cast as xs:dateTime)
+temporal-op-15	('23:30:00+01:00' cast as xs:time) + ('P1DT2H3M4.5S' cast as xs:dayTimeDuration)
+temporal-op-16	('P1DT2H3M4.5S' cast as xs:dayTimeDuration) + ('12:00:00' cast as xs:time)
+temporal-op-17	('23:30:00+01:00' cast as xs:time) - ('-PT36H' cast as xs:dayTimeDuration)
+temporal-op-18	('23:30:00+01:00' cast as xs:time) - ('00:15:00-01:00' cast as xs:time)
+temporal-op-19	('12:00:00' cast as xs:time) - ('24:00:00' cast as xs:time)
+temporal-op-20	('P1DT2H3M4.5S' cast as xs:dayTimeDuration) + ('-PT36H' cast as xs:dayTimeDuration)
+temporal-op-21	('P1DT2H3M4.5S' cast as xs:dayTimeDuration) - ('-PT36H' cast as xs:dayTimeDuration)
+temporal-op-22	('P1DT2H3M4.5S' cast as xs:dayTimeDuration) * ('2.5' cast as xs:double)
+temporal-op-23	('-0.1' cast as xs:double) * ('P1DT2H3M4.5S' cast as xs:dayTimeDuration)
+temporal-op-24	('PT1S' cast as xs:dayTimeDuration) * ('0.1' cast as xs:double)
+temporal-op-25	('P1DT2H3M4.5S' cast as xs:dayTimeDuration) div ('3' cast as xs:double)
+temporal-op-26	('P1DT2H3M4.5S' cast as xs:dayTimeDuration) div ('-0.7' cast as xs:double)
+temporal-op-27	('P1DT2H3M4.5S' cast as xs:dayTimeDuration) div ('-PT36H' cast as xs:dayTimeDuration)
+temporal-op-28	('PT1S' cast as xs:dayTimeDuration) div ('PT3S' cast as xs:dayTimeDuration)
+temporal-op-29	('P1Y2M' cast as xs:yearMonthDuration) + ('-P13M' cast as xs:yearMonthDuration)
+temporal-op-30	('P1Y2M' cast as xs:yearMonthDuration) - ('-P13M' cast as xs:yearMonthDuration)
+temporal-op-31	('P1Y2M' cast as xs:yearMonthDuration) * ('2.3' cast as xs:double)
+temporal-op-32	('0.5' cast as xs:double) * ('P1M' cast as xs:yearMonthDuration)
+temporal-op-33	('-P13M' cast as xs:yearMonthDuration) * ('0.5' cast as xs:double)
+temporal-op-34	('P1Y2M' cast as xs:yearMonthDuration) div ('1.5' cast as xs:double)
+temporal-op-35	('P1M' cast as xs:yearMonthDuration) div ('0.4' cast as xs:double)
+temporal-op-36	('P1M' cast as xs:yearMonthDuration) div 0.4
+temporal-op-37	('-P1M' cast as xs:yearMonthDuration) div ('0.4' cast as xs:double)
+temporal-op-38	('P1M' cast as xs:yearMonthDuration) div ('2' cast as xs:double)
+temporal-op-39	('-P13M' cast as xs:yearMonthDuration) div ('2' cast as xs:double)
+temporal-op-40	('P1Y2M' cast as xs:yearMonthDuration) div ('-P13M' cast as xs:yearMonthDuration)
+temporal-op-41	('P1Y2M' cast as xs:yearMonthDuration) div ('0' cast as xs:double)
+temporal-op-42	('P1DT2H3M4.5S' cast as xs:dayTimeDuration) * ('NaN' cast as xs:double)
+temporal-op-43	('P1DT2H3M4.5S' cast as xs:dayTimeDuration) div ('INF' cast as xs:double)
+temporal-op-44	('2026-01-31' cast as xs:date) * ('2' cast as xs:double)
+temporal-op-45	('2026-01-31' cast as xs:date) + ('2026-01-31' cast as xs:date)
+temporal-op-46	('P1Y2M' cast as xs:yearMonthDuration) * ('P1Y2M' cast as xs:yearMonthDuration)
+temporal-limit-01	'-P2147483648M' cast as xs:yearMonthDuration
+temporal-limit-02	'-2147483648-01-01' cast as xs:date
+seqtype-01	() instance of processing-instruction("not an NCName")
+seqtype-02	() instance of processing-instruction("p:target")
+seqtype-03	() instance of processing-instruction(" target ")
+seqtype-04	processing-instruction("not an NCName")
+seqtype-05	1 instance of xs:NMTOKENS
+seqtype-06	1 instance of xs:IDREFS
+seqtype-07	() instance of xs:ENTITIES*
+seqtype-08	1 instance of xs:error
+seqtype-09	() instance of xs:error?
+seqtype-10	1 cast as xs:error
+seqtype-11	() cast as xs:error?
+seqtype-12	1 castable as xs:error
+seqtype-13	() castable as xs:error?
+seqtype-14	1 treat as xs:error
+temporal-edge-01	('PT1S' cast as xs:dayTimeDuration) * ('0.3' cast as xs:double)
+temporal-edge-02	('PT1S' cast as xs:dayTimeDuration) * ('-0.3' cast as xs:double)
+temporal-edge-03	('PT1S' cast as xs:dayTimeDuration) * ('0.0000000015' cast as xs:double)
+temporal-edge-04	('-PT1S' cast as xs:dayTimeDuration) * ('0.0000000015' cast as xs:double)
+temporal-edge-05	('PT0.000000001S' cast as xs:dayTimeDuration) div ('PT200000000000S' cast as xs:dayTimeDuration)
+temporal-edge-06	('PT0.000000003S' cast as xs:dayTimeDuration) div ('PT200000000000S' cast as xs:dayTimeDuration)
+temporal-edge-07	('-PT0.000000003S' cast as xs:dayTimeDuration) div ('PT200000000000S' cast as xs:dayTimeDuration)
+temporal-edge-08	('P1M' cast as xs:yearMonthDuration) div ('P2097152M' cast as xs:yearMonthDuration)
+temporal-edge-09	('-2147483647-01-01' cast as xs:date) - ('P1Y' cast as xs:yearMonthDuration)
+temporal-edge-10	('-2147483647-01-01T00:00:00Z' cast as xs:dateTime) - ('PT1S' cast as xs:dayTimeDuration)
+temporal-edge-11	('-P2147483647M' cast as xs:yearMonthDuration) - ('P1M' cast as xs:yearMonthDuration)
+temporal-edge-12	'PT9223372036854775807S' cast as xs:dayTimeDuration
+temporal-edge-13	'PT9223372036854775807.999999999S' cast as xs:dayTimeDuration
+temporal-edge-14	'PT9223372036854775808S' cast as xs:dayTimeDuration
+temporal-edge-15	'-PT9223372036854775807S' cast as xs:dayTimeDuration
+temporal-edge-16	'-PT9223372036854775808S' cast as xs:dayTimeDuration
+temporal-edge-17	'-PT9223372036854775809S' cast as xs:dayTimeDuration
+temporal-edge-18	('PT9223372036854775807S' cast as xs:dayTimeDuration) + ('PT1S' cast as xs:dayTimeDuration)
+temporal-edge-19	('-PT9223372036854775807S' cast as xs:dayTimeDuration) - ('PT1S' cast as xs:dayTimeDuration)
+temporal-edge-20	'P106751991167300D' cast as xs:dayTimeDuration
+temporal-edge-21	('PT0.000000001S' cast as xs:dayTimeDuration) div ('P2314814DT19H33M20S' cast as xs:dayTimeDuration)
+temporal-edge-22	('PT0.000000003S' cast as xs:dayTimeDuration) div ('P2314814DT19H33M20S' cast as xs:dayTimeDuration)
+temporal-edge-23	('-PT0.000000003S' cast as xs:dayTimeDuration) div ('P2314814DT19H33M20S' cast as xs:dayTimeDuration)
+temporal-edge-24	('PT0.000000005S' cast as xs:dayTimeDuration) div ('P2314814DT19H33M20S' cast as xs:dayTimeDuration)
+temporal-edge-25	'P178956971Y' cast as xs:yearMonthDuration
+temporal-edge-26	'P2147483647Y' cast as xs:yearMonthDuration
+temporal-edge-27	'P178956970Y8M' cast as xs:yearMonthDuration
+temporal-edge-28	'-P178956970Y8M' cast as xs:yearMonthDuration
+temporal-edge-29	'P178956971Y' cast as xs:duration
+temporal-edge-30	'P2147483647DT23H59M59.999999999S' cast as xs:dayTimeDuration
+temporal-edge-31	'P2147483647DT24H' cast as xs:dayTimeDuration
+temporal-edge-32	('P2147483647D' cast as xs:dayTimeDuration) + ('P1D' cast as xs:dayTimeDuration)
+temporal-edge-33	('-P2147483647D' cast as xs:dayTimeDuration) - ('P1D' cast as xs:dayTimeDuration)
+temporal-edge-34	('P2147483647D' cast as xs:dayTimeDuration) + ('P2147483647D' cast as xs:dayTimeDuration)
+temporal-edge-35	('PT1S' cast as xs:dayTimeDuration) * ('1e18' cast as xs:double)
+temporal-edge-36	('2147483647-01-01' cast as xs:date) - ('-2147483647-01-01' cast as xs:date)

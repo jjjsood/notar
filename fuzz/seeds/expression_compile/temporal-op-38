@@ -1,0 +1,1 @@
+('P1M' cast as xs:yearMonthDuration) div ('2' cast as xs:double)

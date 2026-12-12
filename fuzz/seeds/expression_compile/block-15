@@ -1,0 +1,1 @@
+replace("caf&#xE9; au lait", "\P{IsBasicLatin}", "?")

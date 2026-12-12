@@ -1,0 +1,1 @@
+/r/y/x/ancestor::*/descendant-or-self::node()/@*/../following::node()

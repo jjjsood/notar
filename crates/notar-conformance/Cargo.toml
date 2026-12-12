@@ -1,0 +1,28 @@
+[package]
+name = "notar-conformance"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+notar-xml = { path = "../notar-xml" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+
+[dev-dependencies]
+notar-xpath = { path = "../notar-xpath" }
+notar-xslt = { path = "../notar-xslt" }
+notar-schematron = { path = "../notar-schematron" }
+notar = { path = "../notar" }
+notar-rules = { path = "../notar-rules" }
+notar-xsd = { path = "../notar-xsd" }
+# The default features name `zlib-rs`, which puts it into the lockfile.
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
+tar = { version = "0.4.46", default-features = false }
+zip = { version = "9.9", default-features = false, features = ["deflate-flate2"] }

@@ -1,0 +1,17 @@
+[package]
+name = "notar-xpath"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+notar-xml = { path = "../notar-xml" }
+num-bigint = "0.5.1"
+
+[dev-dependencies]
+proptest = { version = "1.11", default-features = false, features = ["std"] }
+
+[lints]
+workspace = true

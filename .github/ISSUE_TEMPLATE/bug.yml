@@ -1,0 +1,44 @@
+name: Bug report
+description: Notar gives a wrong result, fails or crashes.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Invoices contain personal and business data. Attach only invoices you may share, with names, addresses, bank details and tax numbers replaced.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Release archive name or container image tag, e.g. notar-0.1.0-x86_64-unknown-linux-musl.tar.gz or ghcr.io/jjjsood/notar:0.1.0.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: Operating system and architecture.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: The exact command you ran.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: The output and the exit code.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: If another validator (KoSIT, Mustang, …) gives a different result, name it with its version and paste its result.
+    validations:
+      required: true
