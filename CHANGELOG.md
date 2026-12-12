@@ -6,6 +6,8 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-12
+
 ### Added
 
 - Pure-Rust engine: XML parser with limits (no DOCTYPE, no external entities), XPath 3.1 subset, XSLT subset, Schematron and XSD validation.
