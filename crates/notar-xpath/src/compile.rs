@@ -54,11 +54,13 @@ enum Op {
     Sequence(Vec<Op>),
     /// The root of the tree holding the context node.
     Root,
-    /// Two or more steps, each after the first evaluated once per node of what is before it.
-    Path(Vec<Op>),
-    /// A path from the root that reads nothing but the tree of the context node: a run walks it
-    /// once per tree. The shared steps also tell its cached value from any other.
-    RootPath(Arc<[Op]>),
+    /// [`Root`](Self::Root) as the first step of a path that reads nothing but the tree of the
+    /// context node: a run walks such a path once per tree. A unit variant of its own, as a field
+    /// in [`Path`](Self::Path) or a second path variant widens the stack frame of `Debug`.
+    RootOnce,
+    /// Two or more steps, each after the first evaluated once per node of what is before it. The
+    /// shared steps tell the cached value of a path walked once from any other.
+    Path(Arc<[Op]>),
     Step {
         axis: Axis,
         test: Box<Test>,
@@ -409,11 +411,13 @@ impl StaticContext {
             path.insert(0, Op::Root);
         }
         // A lone `/` is the one path of a single step.
-        Ok(match path.len() {
-            1 => path.remove(0),
-            _ if from_root && path.iter().all(reads_only_its_focus) => Op::RootPath(path.into()),
-            _ => Op::Path(path),
-        })
+        if path.len() == 1 {
+            return Ok(path.remove(0));
+        }
+        if from_root && path.iter().all(reads_only_its_focus) {
+            path[0] = Op::RootOnce;
+        }
+        Ok(Op::Path(path.into()))
     }
 
     fn lower_step(
@@ -771,9 +775,9 @@ fn reads_only_its_focus(op: &Op) -> bool {
             Op::Literal(_)
             | Op::ContextItem
             | Op::Root
+            | Op::RootOnce
             | Op::Sequence(_)
             | Op::Path(_)
-            | Op::RootPath(_)
             | Op::Step { .. }
             | Op::Filter { .. } => true,
             Op::Operator { operator, .. } => matches!(
@@ -887,11 +891,15 @@ impl Op {
         while let Some(op) = pending.pop() {
             visit(op);
             match op {
-                Self::Literal(_) | Self::Variable(_) | Self::ContextItem | Self::Root => {}
-                Self::Sequence(operands)
-                | Self::Path(operands)
-                | Self::Operator { operands, .. } => pending.extend(operands),
-                Self::RootPath(path) => pending.extend(path.iter()),
+                Self::Literal(_)
+                | Self::Variable(_)
+                | Self::ContextItem
+                | Self::Root
+                | Self::RootOnce => {}
+                Self::Sequence(operands) | Self::Operator { operands, .. } => {
+                    pending.extend(operands);
+                }
+                Self::Path(path) => pending.extend(path.iter()),
                 Self::Step { predicates, .. } => pending.extend(predicates),
                 Self::Filter {
                     primary,
@@ -922,8 +930,10 @@ impl Op {
         charge(steps, 1)?;
         match self {
             Self::Sequence(operands) => sequence(operands, scope, focus, steps, result),
+            Self::Path(path) if matches!(path[0], Op::RootOnce) => {
+                root_path(path, scope, focus, steps, result)
+            }
             Self::Path(path) => walk_path(path, scope, focus, steps, result),
-            Self::RootPath(path) => root_path(path, scope, focus, steps, result),
             Self::Step {
                 axis,
                 test,
@@ -970,7 +980,7 @@ impl Op {
             Self::ContextItem => {
                 result.push(focus.ok_or(Error::NoContextItem)?.item.clone());
             }
-            Self::Root => {
+            Self::Root | Self::RootOnce => {
                 let node = context_node(focus)?;
                 let document = node.document();
                 if document.kind(document.root()) != NodeKind::Document {
@@ -1146,11 +1156,21 @@ fn call<'d>(
         function.folded.as_ref(),
         scope.programs,
     );
-    let mut value = body.call(values, &mut cx)?;
+    let value = body.call(values, &mut cx)?;
     debug_assert!(
         function.result.matches(&value),
         "a function returned a value outside its result type"
     );
+    hand_over(value, steps, result)
+}
+
+/// Appends what a call returned, taking the steps the text of its strings stands for. A function
+/// of its own, to keep the frame of the recursive caller small.
+fn hand_over<'d>(
+    mut value: Sequence<'d>,
+    steps: &mut u64,
+    result: &mut Sequence<'d>,
+) -> Result<(), Error> {
     let built = value.iter().map(|item| match item {
         Item::Atomic(atomic) => atomic.text_len(),
         Item::Node(_) => 0,
