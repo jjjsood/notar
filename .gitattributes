@@ -1,2 +1,3 @@
-# Rule pack files are embedded and compared byte for byte.
-crates/notar-rules/packs/** -text
+# Fixtures, rule packs and signatures are compared byte for byte: no line-ending conversion on
+# any system, whatever `core.autocrlf` says.
+* -text

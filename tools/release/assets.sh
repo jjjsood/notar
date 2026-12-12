@@ -27,10 +27,11 @@ package() {
   work=$(mktemp -d)
   trap 'rm -rf "$work"' RETURN
 
-  # Licence texts and notices every archive and image carries.
+  # Documents, licence texts and notices every archive and image carries.
   local docs=$work/docs
   mkdir -p "$docs/THIRD-PARTY/rules"
-  cp LICENSE README.md "$docs/"
+  cp LICENSE README.md CONTRIBUTING.md CLA.md "$docs/"
+  cp -R docs "$docs/docs"
   cp crates/notar-xpath/LICENSE-UNICODE "$docs/THIRD-PARTY/"
   for pack in crates/notar-rules/packs/*/; do
     name=$(basename "$pack")

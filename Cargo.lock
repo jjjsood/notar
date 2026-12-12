@@ -358,7 +358,7 @@ dependencies = [
 
 [[package]]
 name = "notar"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "flate2",
  "notar-conformance",
@@ -376,7 +376,7 @@ dependencies = [
 
 [[package]]
 name = "notar-cli"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "flate2",
  "notar",
@@ -385,7 +385,7 @@ dependencies = [
 
 [[package]]
 name = "notar-conformance"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "flate2",
  "notar",
@@ -404,7 +404,7 @@ dependencies = [
 
 [[package]]
 name = "notar-report"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "base64ct",
  "notar-conformance",
@@ -417,7 +417,7 @@ dependencies = [
 
 [[package]]
 name = "notar-rules"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "base64ct",
  "flate2",
@@ -437,7 +437,7 @@ dependencies = [
 
 [[package]]
 name = "notar-schematron"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "notar-xml",
  "notar-xpath",
@@ -446,11 +446,11 @@ dependencies = [
 
 [[package]]
 name = "notar-xml"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 
 [[package]]
 name = "notar-xpath"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "notar-xml",
  "num-bigint",
@@ -459,7 +459,7 @@ dependencies = [
 
 [[package]]
 name = "notar-xsd"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "notar-xml",
  "notar-xpath",
@@ -467,7 +467,7 @@ dependencies = [
 
 [[package]]
 name = "notar-xslt"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "notar-xml",
  "notar-xpath",

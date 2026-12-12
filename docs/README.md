@@ -9,7 +9,7 @@ Guides:
 Reference:
 
 - [Command line](reference/command-line.md): arguments, input, exit codes, JSON, SVRL, KoSIT, HTML and JUnit output, limits
-- [Rule sets](reference/rule-sets.md): the built-in and loadable packs, the invoices and profiles covered, validity periods and licences
+- [Rule sets](reference/rule-sets.md): the embedded and loadable packs, the invoices and profiles covered, validity periods and licences
 - [Pack files](reference/pack-files.md): layout, manifest, signatures, and the build and signing commands
 
 To build or change Notar itself, see [CONTRIBUTING.md](../CONTRIBUTING.md).

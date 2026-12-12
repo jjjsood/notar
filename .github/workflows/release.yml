@@ -25,7 +25,7 @@ jobs:
           - { target: x86_64-unknown-linux-musl, os: ubuntu-24.04, run: true }
           - { target: aarch64-unknown-linux-musl, os: ubuntu-24.04-arm, run: true }
           - { target: aarch64-apple-darwin, os: macos-15, run: true }
-          - { target: x86_64-apple-darwin, os: macos-15, run: false }
+          - { target: x86_64-apple-darwin, os: macos-15, run: true }
           - { target: x86_64-pc-windows-msvc, os: windows-2025, run: true }
           - { target: aarch64-pc-windows-msvc, os: windows-11-arm, run: true }
     runs-on: ${{ matrix.os }}

@@ -16,11 +16,6 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 - German and English message texts for the rules, selectable per run.
 - Choice of the KoSIT or Factur-X rule family by the caller.
 - Conformance suite against recorded KoSIT, Mustang, phive and Saxon results, with mutation testing of every rule.
-
-### Fixed
-
-- Correct German and English message texts found in review.
-- Batch runs list a document that could not be checked in every report format.
-- Input limit applies to standard input and non-regular files.
-- Pack paths that are not valid UTF-8 are accepted.
-- A Peppol German texts pin that does not match the shipped pack file is refused.
+- `notar --version` (`-V`) prints the version.
+- Release archives for macOS (arm64, x86_64), Windows (x86_64, arm64) and Linux (x86_64, arm64; static musl builds), with a `SHA256SUMS` file and build provenance attestations.
+- Container image `ghcr.io/jjjsood/notar`, tagged with the version.

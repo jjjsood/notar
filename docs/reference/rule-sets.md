@@ -1,10 +1,10 @@
 # Rule sets
 
 A rule pack holds the XML schemas, the business rules and the scenarios that choose between them
-for one release of a specification. Three packs are built into Notar; the others are loaded from
+for one release of a specification. Three packs are embedded in Notar; the others are loaded from
 [pack files](pack-files.md).
 
-## Built-in packs
+## Embedded packs
 
 | rule pack | contents | applies from |
 |---|---|---|
@@ -69,7 +69,7 @@ CII documents only.
 | EXTENDED | `urn:cen.eu:en16931:2017#conformant#urn:factur-x.eu:1p0:extended`, `urn:cen.eu:en16931:2017#conformant#urn:zugferd.de:2p0:extended` |
 
 The EN 16931 and XRECHNUNG profiles carry the EN 16931 and XRechnung identifiers of the first table.
-The built-in validator checks them with the KoSIT schemas and rules.
+The embedded packs check them with the KoSIT schemas and rules.
 
 ### Peppol BIS Billing 3.0
 

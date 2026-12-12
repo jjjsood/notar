@@ -1,6 +1,6 @@
 # Pack files
 
-A pack file holds the files of one rule pack in one byte string. The built-in packs and the files
+A pack file holds the files of one rule pack in one byte string. The embedded packs and the files
 `--pack` reads have the same content.
 
 ## Layout

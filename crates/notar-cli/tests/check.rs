@@ -1796,3 +1796,45 @@ fn file_over_the_input_limit_is_refused_while_reading() {
         assert_eq!(run.stderr.trim_end(), format!("notar: {limit}"));
     }
 }
+
+#[test]
+fn version_names_the_program_and_its_version() {
+    for option in ["--version", "-V"] {
+        let run = notar(&[option]);
+        assert_eq!(run.code, Some(0), "{}", run.stderr);
+        assert_eq!(
+            run.stdout,
+            concat!("notar ", env!("CARGO_PKG_VERSION"), "\n")
+        );
+    }
+}
+
+#[test]
+fn macos_resource_forks_are_no_documents() {
+    let tree = fresh_directory("resource-forks");
+    let valid = input_bytes("valid-xrechnung-ubl.xml");
+    std::fs::write(tree.join("a.xml"), &valid).expect("writable");
+    std::fs::write(tree.join("._a.xml"), b"\x00\x05\x16\x07").expect("writable");
+    let directory = tree.to_str().expect("a UTF-8 path");
+    let run = notar(&["check", directory]);
+    assert_eq!(run.code, Some(0), "{}", run.stderr);
+    assert_documents(&run, &[&format!("{directory}/a.xml")]);
+    assert!(
+        run.stderr.contains("a macOS resource fork"),
+        "{}",
+        run.stderr
+    );
+
+    let path = saved(
+        "resource-forks.zip",
+        &archive_of(&[
+            ("a.xml", &valid),
+            ("__MACOSX/a.xml", b"\x00\x05\x16\x07"),
+            ("sub/._b.xml", b"\x00\x05\x16\x07"),
+        ]),
+    );
+    let run = notar(&["check", &path]);
+    assert_eq!(run.code, Some(0), "{}", run.stderr);
+    assert_documents(&run, &[&format!("{path}!/a.xml")]);
+    assert_eq!(run.stderr.lines().count(), 2, "{}", run.stderr);
+}

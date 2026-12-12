@@ -1,6 +1,6 @@
 # Use rule packs
 
-Notar checks an invoice with the [built-in packs](../reference/rule-sets.md#built-in-packs). Rule
+Notar checks an invoice with the [embedded packs](../reference/rule-sets.md#embedded-packs). Rule
 packs from files add Peppol BIS Billing 3.0 and the earlier releases of XRechnung and
 Factur-X / ZUGFeRD.
 
@@ -24,7 +24,7 @@ sources give the same bytes, and `build.py --check FILE...` compares pack files 
 Name the file with `--pack`; repeat the option to load several:
 
 ```bash
-target/release/notar check --pack "$NOTAR_CORPUS/packs/peppol-bis3-3.1.0.pack" invoice.xml
+notar check --pack "$NOTAR_CORPUS/packs/peppol-bis3-3.1.0.pack" invoice.xml
 ```
 
 The report names the pack that judged the invoice:
@@ -53,10 +53,14 @@ loaded together. The version whose period covers the invoice's issue date judges
 `cbc:IssueDate` in UBL, the issue date in format 102 in CII. Without a readable issue date the
 newest version judges it. The system clock plays no part.
 
+A document dated before the first version of a family is judged by that first version, without a
+warning. It is not reported as `PACK-EXPIRED`: only a document dated after the end of the version
+that judges it is.
+
 Give another day with `--as-of`:
 
 ```bash
-target/release/notar check --as-of 2027-03-01 \
+notar check --as-of 2027-03-01 \
   --pack "$NOTAR_CORPUS/packs/peppol-bis3-3.0.22.pack" \
   --pack "$NOTAR_CORPUS/packs/peppol-bis3-3.1.0.pack" invoice.xml
 ```

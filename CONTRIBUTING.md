@@ -27,9 +27,10 @@ Contributions require the [Contributor License Agreement](CLA.md).
 | `crates/notar` | the library with `Validator`, the choice of pack version by date and the `rules-*` features; its benchmark is under `benches` |
 | `crates/notar-cli` | the `notar` command |
 | `crates/notar-conformance` | compares results with recorded reference results; runs the engine over the W3C suites and the test corpora |
-| `fuzz` | the `parse_round_trip`, `expression_compile`, `expression_evaluate` `regex_match` and `schema_validate` fuzz targets and their seed inputs, a Cargo workspace of its own |
+| `fuzz` | the `parse_round_trip`, `expression_compile`, `expression_evaluate`, `regex_match` and `schema_validate` fuzz targets and their seed inputs, a Cargo workspace of its own |
 | `tools/packs` | `build.py`, which builds `crates/notar-rules/packs` from the pinned KoSIT configuration, schema publications and FeRD archive, and writes the loadable pack files; `sign.py`, which signs pack files with cosign |
 | `tools/corpus` | `manifest.json`, which pins every artefact, corpus and test suite, and `fetch.py` |
+| `tools/release` | `assets.sh`, which packs the release archives and the container image tree from the built commands, with the licence texts and the documentation |
 | `tools/unicode` | `generate.py`, which prints `crates/notar-xpath/src/regex/tables.rs` from the pinned Unicode data files |
 | `tools/record` | records what Saxon-HE, the KoSIT validator, Mustang and phive report |
 | `tools/mutate` | `mutate.py` derives one-edit invalid variants of the corpus invoices the references call valid, in the layout the recorders' `--documents` option reads; `unreachable.py` writes the list of rules no schema-valid invoice can fire |

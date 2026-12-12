@@ -13,6 +13,13 @@ use notar::{
     Validator, Verdict,
 };
 
+/// Writes a line to standard error. A closed standard error is no reason to fail the run.
+macro_rules! say {
+    ($($text:tt)*) => {{
+        let _ = writeln!(std::io::stderr(), $($text)*);
+    }};
+}
+
 const HELP: &str = "\
 Checks EN 16931 e-invoices against the embedded EN 16931, XRechnung and
 Factur-X/ZUGFeRD rules and prints the reports.
@@ -20,6 +27,7 @@ Factur-X/ZUGFeRD rules and prints the reports.
 Usage: notar check [--format json|svrl|kosit|html|junit] [--pack <file>]... [--as-of <date>] [--lang en|de]
              [--rules kosit|facturx] [--scenario <name>] [--max-members <n>]
              [--max-member-bytes <n>] <file>...
+       notar --version
 
 A <file> is an XML file, `-` for standard input, or a directory, whose .xml files
 at any depth are all checked. A ZIP archive, which is told by its content, has its
@@ -100,6 +108,7 @@ struct Limits {
 /// What the arguments ask for.
 enum Command {
     Help,
+    Version,
     Check {
         inputs: Vec<Input>,
         format: Format,
@@ -112,11 +121,28 @@ enum Command {
     },
 }
 
+/// The stack of the thread that does the work. The main thread of a Windows process has 1 MiB,
+/// less than the rule engines may use on hostile rule files; this much is only reserved, and
+/// every system gives the same room.
+const STACK_BYTES: usize = 64 << 20;
+
 fn main() -> ExitCode {
+    let spawned = std::thread::Builder::new()
+        .stack_size(STACK_BYTES)
+        .spawn(work);
+    match spawned {
+        Ok(thread) => thread
+            .join()
+            .unwrap_or_else(|panic| std::panic::resume_unwind(panic)),
+        Err(_) => work(),
+    }
+}
+
+fn work() -> ExitCode {
     match arguments(std::env::args_os().skip(1)).and_then(run) {
         Ok(code) => code,
         Err(cause) => {
-            eprintln!("notar: {cause}");
+            say!("notar: {cause}");
             ExitCode::from(2)
         }
     }
@@ -129,6 +155,7 @@ fn arguments(mut args: impl Iterator<Item = OsString>) -> Result<Command, String
     let command = args.next().ok_or("no command given, expected `check`")?;
     match command.to_str() {
         Some("-h" | "--help") => return Ok(Command::Help),
+        Some("-V" | "--version") => return Ok(Command::Version),
         Some("check") => {}
         _ if is_option(&command) => return Err(format!("unknown option {command:?}")),
         _ => return Err(format!("unknown command {command:?}")),
@@ -281,6 +308,9 @@ fn limit_value(name: &str, value: Option<OsString>, bound: u64) -> Result<u64, S
 fn run(command: Command) -> Result<ExitCode, String> {
     match command {
         Command::Help => print(HELP).map(|()| ExitCode::SUCCESS),
+        Command::Version => {
+            print(concat!("notar ", env!("CARGO_PKG_VERSION"), "\n")).map(|()| ExitCode::SUCCESS)
+        }
         Command::Check {
             inputs,
             format,
@@ -457,8 +487,8 @@ fn archive_documents(name: &str, bytes: Vec<u8>, limits: Limits, found: &mut Vec
                 continue;
             }
         };
-        let member_name = match member.name() {
-            Ok(member_name) => format!("{name}!/{member_name}"),
+        let (inner, member_name) = match member.name() {
+            Ok(inner) => (inner.to_string(), format!("{name}!/{inner}")),
             Err(error) => {
                 let reason = format!("cannot read the name of member {index}: {error}");
                 found.push(Document::failed(name, &reason));
@@ -471,13 +501,16 @@ fn archive_documents(name: &str, bytes: Vec<u8>, limits: Limits, found: &mut Vec
         let xml = Path::new(&member_name)
             .extension()
             .is_some_and(|extension| extension.eq_ignore_ascii_case("xml"));
-        if member.is_symlink() || !xml {
-            let why = if xml {
-                "a symbolic link"
-            } else {
+        let fork = inner.starts_with("__MACOSX/") || is_resource_fork(Path::new(&inner));
+        if member.is_symlink() || !xml || fork {
+            let why = if !xml {
                 "not an .xml file"
+            } else if fork {
+                "a macOS resource fork"
+            } else {
+                "a symbolic link"
             };
-            eprintln!("notar: skipped {member_name:?}: {why}");
+            say!("notar: skipped {member_name:?}: {why}");
             continue;
         }
         xml_members += 1;
@@ -535,6 +568,13 @@ fn member_bytes(member: impl Read, total: &mut u64, limits: Limits) -> Result<Ve
     Ok(data)
 }
 
+/// Whether `path` names an AppleDouble file `._name`, which macOS writes beside a file on volumes
+/// that cannot hold its extended attributes. It is no document.
+fn is_resource_fork(path: &Path) -> bool {
+    path.file_name()
+        .is_some_and(|name| name.as_encoded_bytes().starts_with(b"._"))
+}
+
 /// Appends the `.xml` files below `root` to `found`, in sorted path order, each named by its path
 /// under `root`. Symbolic links are not followed. Anything else that is skipped is named on
 /// stderr. Whether the directory makes a batch: not when it holds no `.xml` file, which is one
@@ -569,10 +609,12 @@ fn directory_documents(root: &Path, found: &mut Vec<Document>) -> bool {
                     let xml = path
                         .extension()
                         .is_some_and(|extension| extension.eq_ignore_ascii_case("xml"));
-                    let entry = if xml {
-                        Entry::Xml
-                    } else {
+                    let entry = if !xml {
                         Entry::Skipped("not an .xml file")
+                    } else if is_resource_fork(&path) {
+                        Entry::Skipped("a macOS resource fork")
+                    } else {
+                        Entry::Xml
                     };
                     entries.push((path, entry));
                 }
@@ -593,7 +635,7 @@ fn directory_documents(root: &Path, found: &mut Vec<Document>) -> bool {
                 name,
                 source: Source::File(path),
             }),
-            Entry::Skipped(why) => eprintln!("notar: skipped {path:?}: {why}"),
+            Entry::Skipped(why) => say!("notar: skipped {path:?}: {why}"),
             Entry::Unreadable(reason) => found.push(Document {
                 name,
                 source: Source::Unreadable(reason),
@@ -715,7 +757,7 @@ fn check_one(
     print(&text)?;
     // SVRL cannot hold the findings of a schema error.
     if matches!(format, Format::Svrl) && report.stage == Stage::Schema {
-        eprintln!(
+        say!(
             "notar: XML Schema validation failed and no Schematron step ran; \
              use --format json for the findings"
         );
@@ -757,7 +799,7 @@ fn check_batch(
                     reports.push(report);
                 }
                 Err(message) => {
-                    eprintln!("notar: {message}");
+                    say!("notar: {message}");
                     code = 2;
                     reports.push(failed_report(&message));
                 }

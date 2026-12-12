@@ -258,6 +258,11 @@ const _: () = {
     send_sync::<Validator>();
 };
 
+/// The stack of a thread of [`Validator::validate_all`], the same on every system: 16 MiB, more
+/// than the 2 MiB a spawned thread has by default, which hostile rule files can come close to.
+#[cfg(all(feature = "parallel", not(target_family = "wasm")))]
+const WORKER_STACK_BYTES: usize = 16 << 20;
+
 impl Validator {
     /// A validator over `packs`. Of the versions of each family, the one whose validity period
     /// covers the date of a document judges it; the first family with a scenario for it wins.
@@ -364,10 +369,13 @@ impl Validator {
                 let workers: Vec<_> = documents
                     .chunks(part)
                     .map(|part| {
-                        scope.spawn(|| {
-                            let each = |bytes: &&[u8]| self.validate(bytes, options);
-                            part.iter().map(each).collect::<Vec<_>>()
-                        })
+                        std::thread::Builder::new()
+                            .stack_size(WORKER_STACK_BYTES)
+                            .spawn_scoped(scope, || {
+                                let each = |bytes: &&[u8]| self.validate(bytes, options);
+                                part.iter().map(each).collect::<Vec<_>>()
+                            })
+                            .expect("a worker thread")
                     })
                     .collect();
                 let joined = workers.into_iter().map(|worker| worker.join());
