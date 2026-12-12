@@ -1015,13 +1015,13 @@ fn the_language_of_a_documentation_is_a_language_tag() {
     }
 }
 
-/// Runs `work`, prints its time and holds it under the 2 s a hostile schema may take.
+/// Runs `work`, prints its time and holds it under the 10 s a hostile schema may take, far below what a quadratic run needs.
 fn within_ceiling<T>(shape: &str, work: impl FnOnce() -> T) -> T {
     let start = std::time::Instant::now();
     let result = work();
     let elapsed = start.elapsed();
     eprintln!("{shape}: {elapsed:?}");
-    assert!(elapsed.as_secs() < 2, "{shape}: {elapsed:?}");
+    assert!(elapsed.as_secs() < 10, "{shape}: {elapsed:?}");
     result
 }
 

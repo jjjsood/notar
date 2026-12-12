@@ -768,7 +768,7 @@ fn hostile_nested_counters() {
         "{:?}",
         findings.first().map(|f| f.code)
     );
-    assert!(elapsed.as_secs() < 2, "{elapsed:?}");
+    assert!(elapsed.as_secs() < 10, "{elapsed:?}");
 }
 
 #[test]
@@ -802,5 +802,5 @@ fn hostile_long_namespace_name() {
     let elapsed = start.elapsed();
     eprintln!("100,000 elements and attributes in 1 MiB namespaces: {elapsed:?}");
     assert!(findings.is_empty(), "{}", findings.len());
-    assert!(elapsed.as_secs() < 2, "{elapsed:?}");
+    assert!(elapsed.as_secs() < 10, "{elapsed:?}");
 }

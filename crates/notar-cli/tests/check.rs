@@ -59,8 +59,9 @@ fn fresh_directory(name: &str) -> std::path::PathBuf {
     path
 }
 
-/// The `document` member of every JSON Lines line of `run`, in order.
-fn documents_of(run: &Run) -> Vec<&str> {
+/// The `document` member of every JSON Lines line of `run`, in order, without the JSON escapes of
+/// a backslash and a quote.
+fn documents_of(run: &Run) -> Vec<String> {
     run.stdout
         .lines()
         .map(|line| {
@@ -68,9 +69,28 @@ fn documents_of(run: &Run) -> Vec<&str> {
             let (name, _) = name
                 .and_then(|rest| rest.split_once("\",\"report\":"))
                 .unwrap_or_else(|| panic!("a JSON Lines line: {line}"));
-            name
+            name.replace("\\\\", "\\").replace("\\\"", "\"")
         })
         .collect()
+}
+
+/// `text` with `/` for every `\`: a path reads the same on every system.
+fn slashed(text: &str) -> String {
+    text.replace('\\', "/")
+}
+
+/// Asserts that the JSON Lines of `run` name exactly `expected`, in order, whatever the separator
+/// of paths on the system.
+fn assert_documents(run: &Run, expected: &[&str]) {
+    let found: Vec<String> = documents_of(run).iter().map(|name| slashed(name)).collect();
+    let expected: Vec<String> = expected.iter().map(|name| slashed(name)).collect();
+    assert_eq!(found, expected, "{}", run.stdout);
+}
+
+/// `text` as `Debug` writes it inside quotes, which is how messages show a path.
+fn shown(text: &str) -> String {
+    let quoted = format!("{text:?}");
+    quoted[1..quoted.len() - 1].to_owned()
 }
 
 /// `notar` with `arguments`, in the directory of the inputs.
@@ -475,7 +495,7 @@ fn run_failure_exits_two() {
     let cases: [(&[&str], &[&str]); 8] = [
         (
             &["check", "does-not-exist.xml"],
-            &["does-not-exist.xml", "No such file"],
+            &["does-not-exist.xml", "(os error 2)"],
         ),
         (&["check"], &["<file>"]),
         (&[], &["command"]),
@@ -493,7 +513,7 @@ fn run_failure_exits_two() {
     // A directory with no .xml file is a failed input, not an unreadable file.
     let empty = fresh_directory("empty-input");
     let name = empty.to_str().expect("a UTF-8 path");
-    assert_failed(&notar(&["check", name]), &[name, "no .xml file"]);
+    assert_failed(&notar(&["check", name]), &[&shown(name), "no .xml file"]);
 
     // A parse limit fails the run; it is no verdict on the invoice.
     let nested = concat!(env!("CARGO_TARGET_TMPDIR"), "/nested.xml");
@@ -514,7 +534,7 @@ fn run_failure_exits_two_on_arguments_and_streams_of_the_system() {
         );
     }
     let path = OsStr::from_bytes(b"\xff.xml");
-    assert_failed(&notar(&[OsStr::new("check"), path]), &["No such file"]);
+    assert_failed(&notar(&[OsStr::new("check"), path]), &["(os error 2)"]);
 
     let full = std::fs::File::options()
         .write(true)
@@ -698,7 +718,7 @@ fn pack_and_as_of_failures_exit_two() {
     let cases: [(&[&str], &[&str]); 8] = [
         (
             &["check", "--pack", "missing.pack", &input],
-            &["--pack", "missing.pack", "No such file"],
+            &["--pack", "missing.pack", "(os error 2)"],
         ),
         (
             &["check", "--pack", not_a_pack, &input],
@@ -1019,7 +1039,7 @@ fn stdin_after_the_double_dash_the_arguments_are_inputs() {
     // After `--` an option name is a file name, `-` still standard input.
     assert_failed(
         &notar(&["check", "--", "--format"]),
-        &["--format", "No such file"],
+        &["--format", "(os error 2)"],
     );
     let bytes = input_bytes("valid-xrechnung-ubl.xml");
     let found = notar_stdin(&["check", "--", "-"], &bytes);
@@ -1099,7 +1119,7 @@ fn pack_equals_accepts_a_path_that_is_not_utf8() {
 
     let missing = OsStr::from_bytes(b"--pack=/nope/\xff.pack");
     let missing = notar(&[OsStr::new("check"), missing, input]);
-    assert_failed(&missing, &["No such file"]);
+    assert_failed(&missing, &["(os error 2)"]);
     assert!(!missing.stderr.contains("unknown option"));
 }
 
@@ -1113,12 +1133,12 @@ fn batch_reports_follow_the_input_order() {
     let run = notar(&["check", names[0], names[1], names[2]]);
     assert_eq!(run.code, Some(1), "{}", run.stderr);
     assert_eq!(run.stderr, "");
-    assert_eq!(documents_of(&run), names);
+    assert_documents(&run, &names);
 
     let valid = ["valid-xrechnung-ubl.xml"; 2];
     let run = notar(&["check", valid[0], valid[1]]);
     assert_eq!(run.code, Some(0), "{}", run.stderr);
-    assert_eq!(documents_of(&run), valid);
+    assert_documents(&run, &valid);
 }
 
 #[test]
@@ -1126,7 +1146,7 @@ fn batch_stdin_is_named_by_a_dash() {
     let bytes = input_bytes("failing-rule-ubl.xml");
     let run = notar_stdin(&["check", "valid-xrechnung-ubl.xml", "-"], &bytes);
     assert_eq!(run.code, Some(1), "{}", run.stderr);
-    assert_eq!(documents_of(&run), ["valid-xrechnung-ubl.xml", "-"]);
+    assert_documents(&run, &["valid-xrechnung-ubl.xml", "-"]);
 }
 
 #[test]
@@ -1141,14 +1161,14 @@ fn batch_failures_name_the_document_and_keep_the_others() {
         "failing-rule-ubl.xml",
     ]);
     assert_eq!(run.code, Some(2), "{}", run.stderr);
-    assert_eq!(
-        documents_of(&run),
-        [
+    assert_documents(
+        &run,
+        &[
             "valid-xrechnung-ubl.xml",
             "does-not-exist.xml",
             nested,
-            "failing-rule-ubl.xml"
-        ]
+            "failing-rule-ubl.xml",
+        ],
     );
     // The reports of the other documents are those of the library.
     let kept = ["valid-xrechnung-ubl.xml", "failing-rule-ubl.xml"];
@@ -1161,7 +1181,7 @@ fn batch_failures_name_the_document_and_keep_the_others() {
     let lines: Vec<&str> = run.stderr.lines().collect();
     assert_eq!(lines.len(), 2, "{}", run.stderr);
     for (line, named) in lines.iter().zip([
-        ["does-not-exist.xml", "No such file"],
+        ["does-not-exist.xml", "(os error 2)"],
         ["batch-nested.xml", "limit"],
     ]) {
         assert!(line.starts_with("notar: "), "{line}");
@@ -1173,10 +1193,7 @@ fn batch_failures_name_the_document_and_keep_the_others() {
     // Every document failed: one line each.
     let run = notar(&["check", "does-not-exist.xml", "also-missing.xml"]);
     assert_eq!(run.code, Some(2));
-    assert_eq!(
-        documents_of(&run),
-        ["does-not-exist.xml", "also-missing.xml"]
-    );
+    assert_documents(&run, &["does-not-exist.xml", "also-missing.xml"]);
     assert_eq!(run.stderr.lines().count(), 2, "{}", run.stderr);
 }
 
@@ -1221,7 +1238,7 @@ fn failed_entry_in_every_format(
     };
 
     let json = run_as("json");
-    assert_eq!(documents_of(&json), documents, "{}", json.stdout);
+    assert_documents(&json, documents);
     let line = json
         .stdout
         .lines()
@@ -1269,7 +1286,7 @@ fn batch_failed_document_appears_in_every_format() {
         "does-not-exist.xml",
         "failing-rule-ubl.xml",
     ];
-    failed_entry_in_every_format(&documents, &documents, "does-not-exist.xml", "No such file");
+    failed_entry_in_every_format(&documents, &documents, "does-not-exist.xml", "(os error 2)");
 }
 
 #[test]
@@ -1373,7 +1390,13 @@ fn batch_format_svrl_and_kosit_take_one_document() {
 
 #[test]
 fn batch_html_page_lists_every_document() {
-    let copy = concat!(env!("CARGO_TARGET_TMPDIR"), "/a&b<c>.xml");
+    // Windows allows no `<` or `>` in a name.
+    let raw = if cfg!(windows) {
+        "a&b.xml"
+    } else {
+        "a&b<c>.xml"
+    };
+    let copy = &format!("{}/{raw}", env!("CARGO_TARGET_TMPDIR"));
     std::fs::write(copy, input_bytes("failing-rule-ubl.xml")).expect("a writable test directory");
     let run = notar(&["check", "--format", "html", "valid-xrechnung-ubl.xml", copy]);
     assert_eq!(run.code, Some(1), "{}", run.stderr);
@@ -1385,7 +1408,7 @@ fn batch_html_page_lists_every_document() {
         .replace('>', "&gt;");
     let page = &run.stdout;
     assert!(page.contains(&format!("<h2>{escaped}</h2>")), "{page}");
-    assert!(!page.contains("a&b<c>"), "{page}");
+    assert!(!page.contains(raw), "{page}");
     let at = |needle: &str| page.find(needle).expect(needle);
     assert!(
         at("<h2>valid-xrechnung-ubl.xml</h2>") < at(&escaped),
@@ -1431,7 +1454,7 @@ fn dir_input_walks_the_xml_files_in_sorted_order() {
     let run = notar(&["check", directory]);
     assert_eq!(run.code, Some(0), "{}", run.stderr);
     let (a, z) = (format!("{directory}/a.xml"), format!("{directory}/b/Z.XML"));
-    assert_eq!(documents_of(&run), [a.as_str(), z.as_str()]);
+    assert_documents(&run, &[a.as_str(), z.as_str()]);
     assert!(run.stderr.contains("notes.txt"), "{}", run.stderr);
     #[cfg(unix)]
     {
@@ -1447,10 +1470,7 @@ fn dir_input_walks_the_xml_files_in_sorted_order() {
     let with_slash = format!("{directory}/");
     let run = notar(&["check", "failing-rule-ubl.xml", &with_slash]);
     assert_eq!(run.code, Some(1), "{}", run.stderr);
-    assert_eq!(
-        documents_of(&run),
-        ["failing-rule-ubl.xml", a.as_str(), z.as_str()]
-    );
+    assert_documents(&run, &["failing-rule-ubl.xml", a.as_str(), z.as_str()]);
 }
 
 #[test]
@@ -1460,8 +1480,8 @@ fn dir_input_without_an_xml_file_fails_that_input() {
     let directory = tree.to_str().expect("a UTF-8 path");
     let run = notar(&["check", directory, "valid-xrechnung-ubl.xml"]);
     assert_eq!(run.code, Some(2), "{}", run.stderr);
-    assert_eq!(documents_of(&run), [directory, "valid-xrechnung-ubl.xml"]);
-    assert!(run.stderr.contains(directory), "{}", run.stderr);
+    assert_documents(&run, &[directory, "valid-xrechnung-ubl.xml"]);
+    assert!(run.stderr.contains(&shown(directory)), "{}", run.stderr);
     assert!(run.stderr.contains("no .xml file"), "{}", run.stderr);
 }
 
@@ -1552,7 +1572,7 @@ fn zip_members_are_documents_named_by_the_archive() {
     let run = notar(&["check", &path]);
     assert_eq!(run.code, Some(1), "{}", run.stderr);
     let (valid, failing) = (format!("{path}!/z/valid.xml"), format!("{path}!/A.XML"));
-    assert_eq!(documents_of(&run), [valid.as_str(), failing.as_str()]);
+    assert_documents(&run, &[valid.as_str(), failing.as_str()]);
     for skipped in ["readme.txt", "inner.zip", "link.xml"] {
         let line = run.stderr.lines().find(|line| line.contains(skipped));
         let line = line.unwrap_or_else(|| panic!("{skipped}: {}", run.stderr));
@@ -1565,7 +1585,7 @@ fn zip_members_are_documents_named_by_the_archive() {
 fn zip_on_stdin_is_named_by_a_dash() {
     let run = notar_stdin(&["check", "-"], &mixed_archive());
     assert_eq!(run.code, Some(1), "{}", run.stderr);
-    assert_eq!(documents_of(&run), ["-!/z/valid.xml", "-!/A.XML"]);
+    assert_documents(&run, &["-!/z/valid.xml", "-!/A.XML"]);
 }
 
 #[test]
@@ -1576,7 +1596,7 @@ fn zip_is_a_batch_even_with_one_member() {
     );
     let run = notar(&["check", &path]);
     assert_eq!(run.code, Some(0), "{}", run.stderr);
-    assert_eq!(documents_of(&run), [format!("{path}!/only.xml")]);
+    assert_documents(&run, &[&format!("{path}!/only.xml")]);
     for format in ["svrl", "kosit"] {
         let run = notar(&["check", "--format", format, &path]);
         assert_failed(&run, &[format, "json, html or junit"]);
@@ -1588,16 +1608,13 @@ fn zip_without_an_xml_member_fails_that_input() {
     let path = saved("no-xml.zip", &archive_of(&[("readme.txt", b"text")]));
     let run = notar(&["check", &path, "valid-xrechnung-ubl.xml"]);
     assert_eq!(run.code, Some(2), "{}", run.stderr);
-    assert_eq!(
-        documents_of(&run),
-        [path.as_str(), "valid-xrechnung-ubl.xml"]
-    );
+    assert_documents(&run, &[path.as_str(), "valid-xrechnung-ubl.xml"]);
     let line = run
         .stderr
         .lines()
         .find(|line| line.contains("no .xml member"));
     let line = line.unwrap_or_else(|| panic!("{}", run.stderr));
-    assert!(line.contains(&path), "{line}");
+    assert!(line.contains(&shown(&path)), "{line}");
 }
 
 /// A run over the archive `bytes` saved as `name`, beside a valid invoice, which must still be
@@ -1612,7 +1629,7 @@ fn failing_archive(name: &str, bytes: &[u8], options: &[&str], named: &[&str]) -
     assert_eq!(documents[0], "valid-xrechnung-ubl.xml", "{}", run.stderr);
     assert_eq!(documents.len(), 2, "{}", run.stderr);
     assert!(documents[1].starts_with(&path), "{}", run.stdout);
-    let line = run.stderr.lines().find(|line| line.contains(&path));
+    let line = run.stderr.lines().find(|line| line.contains(&shown(&path)));
     let line = line.unwrap_or_else(|| panic!("{path}: {}", run.stderr));
     assert!(line.starts_with("notar: "), "{line}");
     for name in named {
@@ -1664,7 +1681,7 @@ fn zip_limit_member_bytes_counted_while_reading() {
     let path = saved("large-member-allowed.zip", &bytes);
     let run = notar(&["check", "--max-member-bytes", "2000000", &path]);
     assert_eq!(run.code, Some(1), "{}", run.stderr);
-    assert_eq!(documents_of(&run), [format!("{path}!/big.xml")]);
+    assert_documents(&run, &[&format!("{path}!/big.xml")]);
 }
 
 #[test]
