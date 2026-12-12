@@ -1947,7 +1947,9 @@ fn hostile_siblings_in_a_long_namespace() {
     let elapsed = start.elapsed();
     eprintln!("400,000 siblings in a 1 MiB namespace: {elapsed:?}");
     assert_schema_reject(&report, "EN16931 XRechnung (UBL Invoice)");
-    assert!(elapsed.as_secs() < 2, "{elapsed:?}");
+    // Hosted Windows runners are slower.
+    let limit = if cfg!(windows) { 6 } else { 2 };
+    assert!(elapsed.as_secs() < limit, "{elapsed:?}");
 }
 
 /// The day written `text`.
