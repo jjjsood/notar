@@ -1,13 +1,13 @@
 //! Lowering a syntax tree into a compiled expression, and evaluating it.
 
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, HashMap};
 use std::fmt;
 use std::sync::Arc;
 
 use notar_xml::NodeKind;
 
 use crate::atomic::SPACE;
-use crate::context::{ExpandedName, expanded};
+use crate::context::{BYTES_PER_STEP, ExpandedName, expanded};
 use crate::function::{CallContext, Function, builtin};
 use crate::lexical::is_ncname;
 use crate::operators::{arithmetic, general_compare, negate, number, value_compare};
@@ -56,6 +56,9 @@ enum Op {
     Root,
     /// Two or more steps, each after the first evaluated once per node of what is before it.
     Path(Vec<Op>),
+    /// A path from the root that reads nothing but the tree of the context node: a run walks it
+    /// once per tree. The shared steps also tell its cached value from any other.
+    RootPath(Arc<[Op]>),
     Step {
         axis: Axis,
         test: Box<Test>,
@@ -408,6 +411,7 @@ impl StaticContext {
         // A lone `/` is the one path of a single step.
         Ok(match path.len() {
             1 => path.remove(0),
+            _ if from_root && path.iter().all(reads_only_its_focus) => Op::RootPath(path.into()),
             _ => Op::Path(path),
         })
     }
@@ -757,6 +761,35 @@ fn literal(written: &str, target: AtomicType, span: Span) -> Result<Op, StaticEr
         })
 }
 
+/// Whether the value of `op` is decided by the context node and the tree around it: it holds no
+/// variable, so nothing bound outside, no call, and no operator that could need the implicit
+/// timezone. A number as a predicate counts along the step it is on, which the tree decides.
+fn reads_only_its_focus(op: &Op) -> bool {
+    let mut only = true;
+    op.walk(|op| {
+        only &= match op {
+            Op::Literal(_)
+            | Op::ContextItem
+            | Op::Root
+            | Op::Sequence(_)
+            | Op::Path(_)
+            | Op::RootPath(_)
+            | Op::Step { .. }
+            | Op::Filter { .. } => true,
+            Op::Operator { operator, .. } => matches!(
+                operator,
+                Operator::Or
+                    | Operator::And
+                    | Operator::Compare(_)
+                    | Operator::Union
+                    | Operator::IntersectExcept(_)
+            ),
+            Op::Variable(_) | Op::Bind { .. } | Op::If(_) | Op::Call(_) => false,
+        };
+    });
+    only
+}
+
 /// An operator whose operands are being lowered.
 struct Lowering<'a> {
     operator: Operator,
@@ -858,6 +891,7 @@ impl Op {
                 Self::Sequence(operands)
                 | Self::Path(operands)
                 | Self::Operator { operands, .. } => pending.extend(operands),
+                Self::RootPath(path) => pending.extend(path.iter()),
                 Self::Step { predicates, .. } => pending.extend(predicates),
                 Self::Filter {
                     primary,
@@ -889,6 +923,7 @@ impl Op {
         match self {
             Self::Sequence(operands) => sequence(operands, scope, focus, steps, result),
             Self::Path(path) => walk_path(path, scope, focus, steps, result),
+            Self::RootPath(path) => root_path(path, scope, focus, steps, result),
             Self::Step {
                 axis,
                 test,
@@ -1116,6 +1151,11 @@ fn call<'d>(
         function.result.matches(&value),
         "a function returned a value outside its result type"
     );
+    let built = value.iter().map(|item| match item {
+        Item::Atomic(atomic) => atomic.text_len(),
+        Item::Node(_) => 0,
+    });
+    charge(steps, built.sum::<usize>() / BYTES_PER_STEP)?;
     result.append(&mut value);
     Ok(())
 }
@@ -1241,6 +1281,51 @@ fn walk_path<'d>(
         };
     }
     result.append(&mut current);
+    Ok(())
+}
+
+/// How much a run keeps of root paths already walked, in items, each value counting one more than
+/// its length. A value that does not fit is walked again, which bounds the memory a rule set with
+/// many paths over many trees can hold.
+const KEPT_ITEMS: usize = 1 << 20;
+
+/// A root path's steps and its value in one tree.
+type Walked<'d> = (Arc<[Op]>, Sequence<'d>);
+
+/// The values of root paths walked in a run, by path and tree.
+#[derive(Default)]
+pub(crate) struct RootPaths<'d> {
+    /// Keyed by the addresses of the path's steps and of the document. Both outlive the entry:
+    /// it holds the steps, and the document is borrowed for `'d`.
+    values: HashMap<(usize, usize), Walked<'d>>,
+    items: usize,
+}
+
+/// A path from the root: walked for the first context node of a tree, then copied, at a step per
+/// item.
+fn root_path<'d>(
+    path: &Arc<[Op]>,
+    scope: &Scope<'_, 'd>,
+    focus: Option<&Focus<'_, 'd>>,
+    steps: &mut u64,
+    result: &mut Sequence<'d>,
+) -> Result<(), Error> {
+    let tree = std::ptr::from_ref(context_node(focus)?.document()).addr();
+    let key = (Arc::as_ptr(path).cast::<Op>().addr(), tree);
+    if let Some((_, value)) = scope.context.root_paths.borrow().values.get(&key) {
+        charge(steps, value.len())?;
+        result.extend_from_slice(value);
+        return Ok(());
+    }
+    // Not borrowed here: a predicate may hold a root path of its own.
+    let mut value = Vec::new();
+    walk_path(path, scope, focus, steps, &mut value)?;
+    let mut kept = scope.context.root_paths.borrow_mut();
+    if value.len() < KEPT_ITEMS - kept.items {
+        kept.items += value.len() + 1;
+        kept.values.insert(key, (Arc::clone(path), value.clone()));
+    }
+    result.append(&mut value);
     Ok(())
 }
 
@@ -1584,6 +1669,20 @@ mod tests {
             .expect(text);
         let entries = cache.borrow().len();
         (entries, context.step_budget - steps)
+    }
+
+    #[test]
+    fn a_root_path_value_that_does_not_fit_is_not_kept() {
+        let tree = notar_xml::parse(b"<r><a/><a/></r>", &notar_xml::Options::default())
+            .expect("well-formed");
+        for (taken, kept) in [(KEPT_ITEMS - 3, 1), (KEPT_ITEMS - 2, 0)] {
+            let mut context = DynamicContext::default();
+            context.context_item = Some(Item::Node(context.add_document(&tree)));
+            context.root_paths.borrow_mut().items = taken;
+            let value = compiled("/r/a").evaluate(&context).expect("nodes");
+            assert_eq!(value.len(), 2);
+            assert_eq!(context.root_paths.borrow().values.len(), kept);
+        }
     }
 
     #[test]

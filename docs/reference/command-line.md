@@ -168,8 +168,9 @@ carries the German `message`; its other labels stay English.
 The command uses these values. In the library they are the defaults of `Options`.
 
 A document needs at most 100,000,000 evaluation steps for all its rules together, and the rules
-may nest calls 100 deep. A very large invoice, with several thousand invoice lines, can exceed the
-step budget. The run then fails with exit code 2 and the message `notar: the validation exceeds
+may nest calls 100 deep. The text the rules build counts too, one step for every 16 bytes, so the
+budget also bounds the memory of a run. A very large invoice, with several thousand invoice
+lines, can exceed the step budget. The run then fails with exit code 2 and the message `notar: the validation exceeds
 the step budget of 100000000` (in a batch, the message starts with the quoted document name).
 
 ## Windows

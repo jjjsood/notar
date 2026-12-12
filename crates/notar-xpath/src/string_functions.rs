@@ -3,6 +3,7 @@
 
 use std::cmp::Ordering;
 
+use crate::context::BYTES_PER_STEP;
 use crate::function::truth;
 use crate::lexical::collapse;
 use crate::{Atomic, CallContext, Decimal, Error, Item, Sequence};
@@ -83,10 +84,12 @@ pub(crate) fn string_of<'d>(args: Vec<Sequence<'d>>, cx: &mut CallContext<'_, 'd
     }
 }
 
-pub(crate) fn concat<'d>(args: Vec<Sequence<'d>>, _: &mut CallContext<'_, 'd>) -> Call<'d> {
+pub(crate) fn concat<'d>(args: Vec<Sequence<'d>>, cx: &mut CallContext<'_, 'd>) -> Call<'d> {
     let mut joined = String::new();
     for item in args.iter().flatten() {
-        joined.push_str(&item.atomize().to_string());
+        let part = item.atomize().to_string();
+        cx.charge(part.len() / BYTES_PER_STEP)?;
+        joined.push_str(&part);
     }
     string(joined)
 }
@@ -163,12 +166,17 @@ pub(crate) fn lower_case<'d>(args: Vec<Sequence<'d>>, _: &mut CallContext<'_, 'd
     string(text(&args[0]).to_lowercase())
 }
 
-pub(crate) fn string_join<'d>(args: Vec<Sequence<'d>>, _: &mut CallContext<'_, 'd>) -> Call<'d> {
-    let parts: Vec<String> = args[0]
-        .iter()
-        .map(|item| item.atomize().to_string())
-        .collect();
-    string(parts.join(args.get(1).map_or("", |separator| text(separator))))
+pub(crate) fn string_join<'d>(args: Vec<Sequence<'d>>, cx: &mut CallContext<'_, 'd>) -> Call<'d> {
+    let separator = args.get(1).map_or("", |separator| text(separator));
+    let mut joined = String::new();
+    for (index, item) in args[0].iter().enumerate() {
+        let part = item.atomize().to_string();
+        let separator = if index == 0 { "" } else { separator };
+        cx.charge((separator.len() + part.len()) / BYTES_PER_STEP)?;
+        joined.push_str(separator);
+        joined.push_str(&part);
+    }
+    string(joined)
 }
 
 /// `round`: half toward positive infinity. `floor` plus a test, as `(x + 0.5).floor()` rounds

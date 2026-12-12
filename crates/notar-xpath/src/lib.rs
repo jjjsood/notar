@@ -26,7 +26,9 @@ mod xdm;
 pub use ast::*;
 pub use atomic::{Atomic, AtomicType, QName};
 pub use compile::Expression;
-pub use context::{DEFAULT_STEP_BUDGET, DynamicContext, RegisterError, StaticContext};
+pub use context::{
+    BYTES_PER_STEP, DEFAULT_STEP_BUDGET, DynamicContext, RegisterError, StaticContext,
+};
 pub use decimal::{Decimal, DecimalError, MAX_DIGITS, NumericKind};
 pub use error::{Construct, Error, StaticError, StaticErrorKind, UnknownFunction};
 pub use function::{Arity, CallContext, Function, Host};

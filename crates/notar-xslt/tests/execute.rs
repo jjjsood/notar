@@ -992,6 +992,22 @@ fn document_resolver_may_answer_with_the_input() {
 }
 
 #[test]
+fn a_root_path_reads_the_tree_of_the_context_node() {
+    let stylesheet = compiled(&main(
+        r#"<o><xsl:for-each select="/, document('other.xml'), /">
+          <i own="{string-join(//c, '')}"/></xsl:for-each></o>"#,
+    ));
+    let options = resolving(|_, _| Some(Arc::new(parsed("<r><c>B</c><c>C</c></r>"))));
+    let result = stylesheet
+        .run(&parsed("<r><c>A</c></r>"), &options)
+        .expect("runs");
+    assert_eq!(
+        canonical(&result),
+        r#"<o><i own="A"></i><i own="BC"></i><i own="A"></i></o>"#
+    );
+}
+
+#[test]
 fn reads_clock_looks_into_function_bodies() {
     let sheet = |value: &str| {
         compiled(&format!(
@@ -1116,4 +1132,25 @@ fn functions_under_a_foreign_root() {
         "{errors:?}"
     );
     context.compile("p:f()").expect("the registration stays");
+}
+
+/// A stylesheet that doubles a text over and over ends on the step budget, before the text takes
+/// the memory of the process.
+#[test]
+fn execute_limits_bound_the_text_a_run_builds() {
+    let mut body = String::from(r#"<xsl:variable name="v0" select="'0123456789abcdef'"/>"#);
+    for i in 1..40 {
+        let v = format!("$v{}", i - 1);
+        body.push_str(&format!(
+            r#"<xsl:variable name="v{i}"><xsl:value-of select="{v}"/><xsl:value-of select="{v}"/></xsl:variable>"#
+        ));
+    }
+    body.push_str(r#"<n><xsl:value-of select="string-length($v39)"/></n>"#);
+    let mut options = RunOptions::default();
+    options.step_budget = 100_000;
+    let error = compiled(&main(&body)).run(&parsed("<r/>"), &options).err();
+    assert!(
+        matches!(error, Some(RunError::StepBudget { .. })),
+        "{error:?}"
+    );
 }

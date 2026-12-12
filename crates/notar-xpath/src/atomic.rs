@@ -125,6 +125,24 @@ impl PartialEq for QName {
 
 impl Eq for QName {}
 
+impl Atomic {
+    /// The bytes of the text a string value holds, 0 for every other value.
+    pub(crate) fn text_len(&self) -> usize {
+        match self {
+            Self::String(text)
+            | Self::NormalizedString(text)
+            | Self::Token(text)
+            | Self::Language(text)
+            | Self::Name(text)
+            | Self::NcName(text)
+            | Self::Id(text)
+            | Self::AnyUri(text)
+            | Self::UntypedAtomic(text) => text.len(),
+            _ => 0,
+        }
+    }
+}
+
 /// The canonical string form, as a cast to `xs:string` gives it.
 impl fmt::Display for Atomic {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {

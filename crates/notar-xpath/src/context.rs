@@ -8,7 +8,7 @@ use std::sync::Arc;
 
 use notar_xml::Document;
 
-use crate::compile::{FN, XS};
+use crate::compile::{FN, RootPaths, XS};
 use crate::function::{BUILTINS, Function, Host, builtin};
 use crate::sequence_type::constructors;
 use crate::{Arity, DateTime, Duration, Error, Item, MAX_DEPTH, Node, Sequence, StaticError};
@@ -61,6 +61,9 @@ pub(crate) struct HostFunction {
 /// The steps an evaluation may take unless the caller sets another budget. Not calibrated
 /// against real rule sets.
 pub const DEFAULT_STEP_BUDGET: u64 = 100_000_000;
+
+/// The bytes of built text that take one step, so that a step budget bounds memory too.
+pub const BYTES_PER_STEP: usize = 16;
 
 /// A namespace name, `None` for no namespace, and a local name.
 pub(crate) type ExpandedName = (Option<String>, String);
@@ -267,8 +270,8 @@ pub struct DynamicContext<'d> {
     /// The context item, the value of `.`.
     pub context_item: Option<Item<'d>>,
     /// The steps one evaluation may take. Every expression evaluated is one, as is every node
-    /// passed on an axis, item read from a variable or made by `to`, pair of a general
-    /// comparison and tuple of `for`, `let`, `some` or `every`.
+    /// passed on an axis, item read from a variable, made by `to` or copied from a root path
+    /// walked before, pair of a general comparison and tuple of `for`, `let`, `some` or `every`.
     pub step_budget: u64,
     /// The current date and time.
     pub current_date_time: Option<DateTime>,
@@ -278,6 +281,8 @@ pub struct DynamicContext<'d> {
     pub host: Option<&'d dyn Host<'d>>,
     /// Shared with the contexts made by [`scoped`](Self::scoped).
     documents: Rc<RefCell<Vec<&'d Document>>>,
+    /// Shared as the documents are.
+    pub(crate) root_paths: Rc<RefCell<RootPaths<'d>>>,
     variables: BTreeMap<ExpandedName, Sequence<'d>>,
 }
 
@@ -304,6 +309,7 @@ impl Default for DynamicContext<'_> {
             implicit_timezone: None,
             host: None,
             documents: Rc::default(),
+            root_paths: Rc::default(),
             variables: BTreeMap::new(),
         }
     }
@@ -321,8 +327,9 @@ impl<'d> DynamicContext<'d> {
         Node::root(document, index)
     }
 
-    /// A context without context item and variable values that shares the documents of this one,
-    /// with the same budget, date, timezone and host.
+    /// A context without context item and variable values that shares the documents of this one
+    /// and the values of the root paths walked in them, with the same budget, date, timezone and
+    /// host.
     pub fn scoped(&self) -> Self {
         Self {
             context_item: None,
@@ -331,6 +338,7 @@ impl<'d> DynamicContext<'d> {
             implicit_timezone: self.implicit_timezone,
             host: self.host,
             documents: Rc::clone(&self.documents),
+            root_paths: Rc::clone(&self.root_paths),
             variables: BTreeMap::new(),
         }
     }

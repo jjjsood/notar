@@ -9,8 +9,8 @@ use std::sync::Arc;
 
 use notar_xml::{Document, NodeId, NodeKind, TreeBuilder, is_name_char, is_name_start};
 use notar_xpath::{
-    Atomic, CallContext, DEFAULT_STEP_BUDGET, DateTime, Duration, DynamicContext, Expression, Host,
-    Item, Node, Sequence, SequenceMatcher, effective_boolean_value,
+    Atomic, BYTES_PER_STEP, CallContext, DEFAULT_STEP_BUDGET, DateTime, Duration, DynamicContext,
+    Expression, Host, Item, Node, Sequence, SequenceMatcher, effective_boolean_value,
 };
 
 use crate::compile::XSL;
@@ -463,7 +463,7 @@ impl<'s, 'd> State<'s, 'd> {
     ) -> Result<Sequence<'d>, RunError> {
         let mut nodes = Vec::with_capacity(hrefs.len());
         for item in hrefs {
-            let href = joined(vec![item.clone()], "");
+            let href = item.atomize().to_string();
             let known = self.resolved.borrow().get(&href).copied();
             let node = match known {
                 Some(node) => node,
@@ -488,7 +488,8 @@ impl<'s, 'd> State<'s, 'd> {
 
     /// The system property `name` writes with a prefix of the stylesheet element.
     fn system_property(&self, name: &Sequence<'d>) -> Result<Sequence<'d>, RunError> {
-        let name = joined(name.clone(), "");
+        let name: Vec<String> = name.iter().map(|item| item.atomize().to_string()).collect();
+        let name = name.concat();
         let name = name.trim_matches([' ', '\t', '\r', '\n']);
         let invalid = || {
             let message = format!("`{name}` is not a QName with a declared prefix");
@@ -554,7 +555,16 @@ impl<'s, 'd> Run<'s, 'd> {
     }
 
     fn charge(&mut self) -> Result<(), RunError> {
-        let left = self.steps.checked_sub(1);
+        self.charge_steps(1)
+    }
+
+    /// Takes the steps `bytes` of built text stand for.
+    fn charge_bytes(&mut self, bytes: usize) -> Result<(), RunError> {
+        self.charge_steps((bytes / BYTES_PER_STEP) as u64)
+    }
+
+    fn charge_steps(&mut self, count: u64) -> Result<(), RunError> {
+        let left = self.steps.checked_sub(count);
         self.steps = left.ok_or(RunError::StepBudget {
             maximum: self.state.budget,
         })?;
@@ -1069,6 +1079,7 @@ impl<'s, 'd> Run<'s, 'd> {
 
     /// Adds a text node.
     fn text(&mut self, text: &str, output: &mut Output<'d>) -> Result<(), RunError> {
+        self.charge_bytes(text.len())?;
         match output {
             Output::Tree {
                 builder, atomic, ..
@@ -1163,7 +1174,8 @@ impl<'s, 'd> Run<'s, 'd> {
             match part {
                 Part::Text(text) => value.push_str(text),
                 Part::Expression(expression) => {
-                    value.push_str(&joined(self.eval(expression)?, " "));
+                    let items = self.eval(expression)?;
+                    value.push_str(&self.joined(items, " ")?);
                 }
             }
         }
@@ -1181,7 +1193,34 @@ impl<'s, 'd> Run<'s, 'd> {
             Content::Select(select) => (self.eval(select)?, " "),
             Content::Body(body) => (self.items(body)?, ""),
         };
-        Ok(joined(items, separator.unwrap_or(default)))
+        self.joined(items, separator.unwrap_or(default))
+    }
+
+    /// `items` as one string: zero-length text nodes dropped, adjacent text nodes merged, the rest
+    /// atomized and joined by `separator`.
+    fn joined(&mut self, items: Sequence, separator: &str) -> Result<String, RunError> {
+        let mut result = String::new();
+        let mut first = true;
+        let mut after_text = false;
+        for item in items {
+            let text = matches!(
+                item,
+                Item::Node(node) if node.document().kind(node.id()) == NodeKind::Text
+            );
+            let value = item.atomize().to_string();
+            if text && value.is_empty() {
+                continue;
+            }
+            if !(first || text && after_text) {
+                self.charge_bytes(separator.len())?;
+                result.push_str(separator);
+            }
+            self.charge_bytes(value.len())?;
+            result.push_str(&value);
+            first = false;
+            after_text = text;
+        }
+        Ok(result)
     }
 
     fn value_of(
@@ -1200,7 +1239,8 @@ impl<'s, 'd> Run<'s, 'd> {
         body: &'s [Instruction],
         output: &mut Output<'d>,
     ) -> Result<(), RunError> {
-        let mut data = joined(self.items(body)?, "");
+        let items = self.items(body)?;
+        let mut data = self.joined(items, "")?;
         // A space keeps `--` and a final `-` out of the comment.
         while data.contains("--") {
             data = data.replace("--", "- -");
@@ -1294,7 +1334,9 @@ impl<'s, 'd> Run<'s, 'd> {
                             if *atomic {
                                 builder.text(" ")?;
                             }
-                            builder.text(&value.to_string())?;
+                            let value = value.to_string();
+                            self.charge_bytes(value.len())?;
+                            builder.text(&value)?;
                             *atomic = true;
                         }
                         Item::Node(node) => {
@@ -1335,6 +1377,7 @@ impl<'s, 'd> Run<'s, 'd> {
             self.charge()?;
             let name = || document.name(at).unwrap_or_default();
             let value = || document.value(at).unwrap_or_default();
+            self.charge_bytes(value().len())?;
             match document.kind(at) {
                 NodeKind::Element => {
                     // The namespaces in scope at the top; below it, what each element declares.
@@ -1349,6 +1392,7 @@ impl<'s, 'd> Run<'s, 'd> {
                     builder.start_element(name(), document.namespace_uri(at), &declarations)?;
                     for attribute in document.attributes(at) {
                         self.charge()?;
+                        self.charge_bytes(document.value(attribute).map_or(0, str::len))?;
                         builder.attribute(
                             document.name(attribute).unwrap_or_default(),
                             document.namespace_uri(attribute),
@@ -1424,31 +1468,6 @@ impl<'s, 'd> Run<'s, 'd> {
             && local(node) == local(candidate)
             && namespace(node) == namespace(candidate))
     }
-}
-
-/// `items` as one string: zero-length text nodes dropped, adjacent text nodes merged, the rest
-/// atomized and joined by `separator`.
-fn joined(items: Sequence, separator: &str) -> String {
-    let mut result = String::new();
-    let mut first = true;
-    let mut after_text = false;
-    for item in items {
-        let text = matches!(
-            item,
-            Item::Node(node) if node.document().kind(node.id()) == NodeKind::Text
-        );
-        let value = item.atomize().to_string();
-        if text && value.is_empty() {
-            continue;
-        }
-        if !(first || text && after_text) {
-            result.push_str(separator);
-        }
-        result.push_str(&value);
-        first = false;
-        after_text = text;
-    }
-    result
 }
 
 fn children(node: Node) -> Sequence {

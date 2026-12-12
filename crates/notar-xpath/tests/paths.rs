@@ -796,3 +796,116 @@ mod path_errors {
         assert_eq!(evaluate("$a", &context), Err(Error::StepBudget));
     }
 }
+
+/// A path from the root that reads nothing from outside is walked once per tree and run.
+mod root_paths {
+    use notar_xpath::MAX_DEPTH;
+
+    use super::*;
+
+    fn with_item<'d>(context: &mut DynamicContext<'d>, document: &'d Document) {
+        context.context_item = Some(Item::Node(context.add_document(document)));
+    }
+
+    fn values(context: &DynamicContext, text: &str) -> Vec<String> {
+        labels(&evaluate(text, context).expect(text))
+    }
+
+    #[test]
+    fn each_tree_has_a_value_of_its_own() {
+        let (one, two) = (document("<r><a/></r>"), document("<r><b/><b/></r>"));
+        let expression = static_context().compile("/r/*").expect("a path");
+        let mut context = DynamicContext::default();
+        for (tree, names) in [(&one, &["a"][..]), (&two, &["b", "b"]), (&one, &["a"])] {
+            with_item(&mut context, tree);
+            for of in [&context, &context.scoped()] {
+                let focus = context.context_item.as_ref().map(|item| (item, 1, 1));
+                let mut steps = 100;
+                let value = expression.evaluate_with(of, focus, &mut steps);
+                assert_eq!(labels(&value.expect("nodes")), names);
+            }
+        }
+    }
+
+    #[test]
+    fn an_expression_compiled_later_has_a_value_of_its_own() {
+        let fixture = document("<r><a/><b/></r>");
+        let mut context = DynamicContext::default();
+        with_item(&mut context, &fixture);
+        for name in ["a", "b", "a", "b"] {
+            assert_eq!(values(&context, &format!("/r/{name}")), [name]);
+        }
+    }
+
+    #[test]
+    fn a_variable_in_a_predicate_is_read_each_time() {
+        let fixture = document(r#"<r><a k="1">x</a><a k="2">y</a></r>"#);
+        let mut context = DynamicContext::default();
+        with_item(&mut context, &fixture);
+        for (text, expected) in [
+            ("for $a in ('1', '2') return string(/r/a[@k = $a])", "x y"),
+            ("for $a in (2, 1) return string(//a[$a])", "y x"),
+            (
+                "for $a in ('1', '2') return string(//a[@k = string($a)])",
+                "x y",
+            ),
+            (
+                "for $a in ('1', '2') return string(/r[a/@k = '2']/a[@k = $a])",
+                "x y",
+            ),
+        ] {
+            assert_eq!(values(&context, text).join(" "), expected, "{text}");
+        }
+    }
+
+    #[test]
+    fn a_number_as_predicate_counts_along_its_step() {
+        let fixture = document("<r><p><a>1</a><a>2</a></p><p><a>3</a></p></r>");
+        let mut context = DynamicContext::default();
+        with_item(&mut context, &fixture);
+        for (text, expected) in [
+            ("//a[1]", "1 3"),
+            ("(//a)[1]", "1"),
+            ("//a[position() = last()]", "2 3"),
+            ("/r/p[2]/a", "3"),
+        ] {
+            let thrice = format!("for $i in 1 to 3 return {text}");
+            let values: Vec<_> = evaluate(&thrice, &context)
+                .expect(text)
+                .iter()
+                .map(|item| item.atomize().to_string())
+                .collect();
+            assert_eq!(values.join(" "), [expected; 3].join(" "), "{text}");
+        }
+    }
+
+    #[test]
+    fn a_repeated_path_is_walked_once_and_pays_for_its_items() {
+        let fixture = document(&format!("<r>{}</r>", "<x/>".repeat(200)));
+        let mut context = DynamicContext::default();
+        with_item(&mut context, &fixture);
+        context.step_budget = 3_000;
+        for text in [
+            "for $x in /r/x return /r/none",
+            "for $x in /r/x return //none[@k = 'z']",
+        ] {
+            assert_eq!(evaluate(text, &context), Ok(Vec::new()), "{text}");
+        }
+        assert_eq!(
+            evaluate("for $i in 1 to 20 return /r/x", &context),
+            Err(Error::StepBudget)
+        );
+    }
+
+    #[test]
+    fn root_paths_nested_to_the_limit_fit_the_small_stack() {
+        on_small_stack(|| {
+            let depth = MAX_DEPTH as usize;
+            let text = format!("{}1{}", "/a[".repeat(depth), "]".repeat(depth));
+            let fixture = document("<a/>");
+            let mut context = DynamicContext::default();
+            with_item(&mut context, &fixture);
+            assert_eq!(values(&context, &text), ["a"]);
+        });
+    }
+}

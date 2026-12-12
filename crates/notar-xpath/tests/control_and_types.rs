@@ -823,3 +823,22 @@ mod derived_type_hierarchy {
         assert_eq!(convert("xs:ID", &untyped), Ok(id.clone()));
     }
 }
+
+/// A budget bounds the memory of an evaluation too: the bytes of the strings it builds count.
+#[test]
+fn the_bytes_of_built_strings_take_steps() {
+    let long = "a".repeat(1600);
+    for text in [
+        format!("concat('{long}', '{long}', '{long}', '{long}', '{long}', '{long}')"),
+        format!("string-join(for $i in 1 to 6 return '{long}', '')"),
+        format!("for $i in 1 to 6 return upper-case('{long}')"),
+        format!("replace('aaaaaa', 'a', '{long}')"),
+    ] {
+        let expression = StaticContext::default().compile(&text).expect(&text);
+        let mut context = DynamicContext::default();
+        context.step_budget = 400;
+        assert_eq!(expression.evaluate(&context), Err(Error::StepBudget));
+        context.step_budget = notar_xpath::DEFAULT_STEP_BUDGET;
+        expression.evaluate(&context).expect(&text);
+    }
+}
