@@ -6,6 +6,10 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Documents that declare windows-1252 or ISO-8859-15 are validated; before, both were refused as unsupported encodings.
+
 ## [0.1.0] - 2026-12-12
 
 ### Added

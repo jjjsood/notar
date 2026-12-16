@@ -166,6 +166,56 @@ fn aliases_are_accepted() {
     ] {
         assert_eq!(text(&latin1(&document(name, "é"))), e_acute, "{name}");
     }
+    for name in [
+        "Windows-1252",
+        "CP1252",
+        "cp5348",
+        "iso-8859-15",
+        "ISO_8859-15",
+        "LATIN-9",
+        "latin9",
+        "csISO885915",
+        "L9",
+        "ibm923",
+        "cp923",
+        "iso8859-15",
+        "ISO8859_15",
+    ] {
+        assert_eq!(text(&latin1(&document(name, "é"))), e_acute, "{name}");
+    }
+}
+
+/// The mappings were read from the JDK parser, which KoSIT uses.
+#[test]
+fn high_bytes_decode_as_the_reference_parser_does() {
+    let high: Vec<u8> = (0x80..=0xFF).collect();
+    let decoded = |name: &str| {
+        let start = declared(name) + "<a>";
+        text(&[start.as_bytes(), &high, b"</a>"].concat()).expect(name)
+    };
+    let latin: String = (0xA0..=0xFF_u8).map(char::from).collect();
+    let windows = "\u{20AC}\u{FFFD}\u{201A}\u{192}\u{201E}\u{2026}\u{2020}\u{2021}\
+                   \u{2C6}\u{2030}\u{160}\u{2039}\u{152}\u{FFFD}\u{17D}\u{FFFD}\
+                   \u{FFFD}\u{2018}\u{2019}\u{201C}\u{201D}\u{2022}\u{2013}\u{2014}\
+                   \u{2DC}\u{2122}\u{161}\u{203A}\u{153}\u{FFFD}\u{17E}\u{178}";
+    assert_eq!(decoded("windows-1252"), format!("{windows}{latin}"));
+
+    let controls: String = (0x80..=0x9F_u8).map(char::from).collect();
+    let latin9: String = latin
+        .chars()
+        .map(|c| match c {
+            '\u{A4}' => '\u{20AC}',
+            '\u{A6}' => '\u{160}',
+            '\u{A8}' => '\u{161}',
+            '\u{B4}' => '\u{17D}',
+            '\u{B8}' => '\u{17E}',
+            '\u{BC}' => '\u{152}',
+            '\u{BD}' => '\u{153}',
+            '\u{BE}' => '\u{178}',
+            other => other,
+        })
+        .collect();
+    assert_eq!(decoded("ISO-8859-15"), format!("{controls}{latin9}"));
 }
 
 #[track_caller]
@@ -188,8 +238,9 @@ fn refused(input: &[u8], position: Option<(u32, u32)>, part: &str) {
 #[test]
 fn unsupported_encoding_is_refused_by_name() {
     for name in [
-        "windows-1252",
-        "ISO-8859-15",
+        "cswindows1252",
+        "ISO885915",
+        "windows-1250",
         "Shift_JIS",
         "EUC-JP",
         "FOO",
@@ -279,12 +330,25 @@ fn bom_and_declaration_must_agree() {
     let document = |name: &str| declared(name) + "<a/>";
     let after_bom = |name: &str| [BOM_UTF8, document(name).as_bytes()].concat();
 
-    for name in ["ISO-8859-1", "US-ASCII", "UTF-16"] {
+    for name in [
+        "ISO-8859-1",
+        "ISO-8859-15",
+        "windows-1252",
+        "US-ASCII",
+        "UTF-16",
+    ] {
         refused(&after_bom(name), None, name);
     }
     for big_endian in [true, false] {
         let other_order = if big_endian { "UTF-16LE" } else { "UTF-16BE" };
-        for name in ["UTF-8", "ISO-8859-1", "US-ASCII", other_order] {
+        for name in [
+            "UTF-8",
+            "ISO-8859-1",
+            "ISO-8859-15",
+            "windows-1252",
+            "US-ASCII",
+            other_order,
+        ] {
             for bom in [true, false] {
                 refused(&utf16(&document(name), big_endian, bom), None, name);
             }
@@ -348,8 +412,17 @@ fn size_limit_applies_before_decoding() {
     let latin = latin1(&text);
     // Three UTF-8 bytes for every two UTF-16 bytes.
     let euros = format!("<a>{}</a>", "€".repeat(20));
+    // Three UTF-8 bytes for the one byte of a euro sign.
+    let euro = |name: &str, byte: u8| {
+        let start = declared(name) + "<a>";
+        let bytes = [start.as_bytes(), &[byte; 20], b"</a>"].concat();
+        let decoded = bytes.len() + 40;
+        (bytes, decoded)
+    };
     for (bytes, decoded) in [
         (latin, text.len()),
+        euro("windows-1252", 0x80),
+        euro("ISO-8859-15", 0xA4),
         (utf16(&euros, true, true), euros.len()),
     ] {
         assert!(bytes.len() < decoded);

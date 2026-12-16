@@ -11,6 +11,8 @@ pub(crate) enum Encoding {
     Utf16Le,
     UsAscii,
     Latin1,
+    Latin9,
+    Windows1252,
 }
 
 /// What the first bytes show: a UTF-16 byte order, or `Utf8` for any ASCII-compatible input.
@@ -80,7 +82,45 @@ const NAMES: &[(&str, Encoding)] = &[
     ("IBM819", Encoding::Latin1),
     ("CP819", Encoding::Latin1),
     ("csISOLatin1", Encoding::Latin1),
+    // The two below list the names the reference parser accepts, not the registry's.
+    ("ISO-8859-15", Encoding::Latin9),
+    ("ISO_8859-15", Encoding::Latin9),
+    ("ISO8859-15", Encoding::Latin9),
+    ("ISO8859_15", Encoding::Latin9),
+    ("Latin-9", Encoding::Latin9),
+    ("latin9", Encoding::Latin9),
+    ("l9", Encoding::Latin9),
+    ("IBM923", Encoding::Latin9),
+    ("cp923", Encoding::Latin9),
+    ("csISO885915", Encoding::Latin9),
+    ("windows-1252", Encoding::Windows1252),
+    ("cp1252", Encoding::Windows1252),
+    ("cp5348", Encoding::Windows1252),
 ];
+
+/// The bytes 0x80 to 0x9F of windows-1252. The five it leaves undefined are U+FFFD, as the
+/// reference parser reads them.
+const WINDOWS_1252: [char; 32] = [
+    '€', '\u{FFFD}', '‚', 'ƒ', '„', '…', '†', '‡', 'ˆ', '‰', 'Š', '‹', 'Œ', '\u{FFFD}', 'Ž',
+    '\u{FFFD}', '\u{FFFD}', '‘', '’', '“', '”', '•', '–', '—', '˜', '™', 'š', '›', 'œ', '\u{FFFD}',
+    'ž', 'Ÿ',
+];
+
+/// The character of one byte in ISO-8859-1 or an encoding that differs from it in a few places.
+fn single_byte(encoding: Encoding, byte: u8) -> char {
+    match (encoding, byte) {
+        (Encoding::Windows1252, 0x80..=0x9F) => WINDOWS_1252[usize::from(byte - 0x80)],
+        (Encoding::Latin9, 0xA4) => '€',
+        (Encoding::Latin9, 0xA6) => 'Š',
+        (Encoding::Latin9, 0xA8) => 'š',
+        (Encoding::Latin9, 0xB4) => 'Ž',
+        (Encoding::Latin9, 0xB8) => 'ž',
+        (Encoding::Latin9, 0xBC) => 'Œ',
+        (Encoding::Latin9, 0xBD) => 'œ',
+        (Encoding::Latin9, 0xBE) => 'Ÿ',
+        _ => char::from(byte),
+    }
+}
 
 /// The encoding to decode with, given what was sniffed and the name the XML declaration gives.
 /// A name must agree with the first bytes; UTF-16 without a byte-order mark needs one.
@@ -104,7 +144,9 @@ pub(crate) fn resolve(sniffed: Sniffed, declared: Option<&str>) -> Result<Encodi
     }
     let agrees = match named {
         Encoding::Utf8 => !utf16,
-        Encoding::UsAscii | Encoding::Latin1 => !utf16 && !sniffed.bom,
+        Encoding::UsAscii | Encoding::Latin1 | Encoding::Latin9 | Encoding::Windows1252 => {
+            !utf16 && !sniffed.bom
+        }
         Encoding::Utf16Be | Encoding::Utf16Le => named == sniffed.encoding,
     };
     if !agrees {
@@ -153,10 +195,10 @@ pub(crate) fn decode(
             }
             Ok(Cow::Borrowed(text))
         }
-        Encoding::Latin1 => {
-            let high = bytes.iter().filter(|byte| !byte.is_ascii()).count();
-            let mut text = buffer(bytes.len() + high)?;
-            text.extend(bytes.iter().map(|&byte| char::from(byte)));
+        Encoding::Latin1 | Encoding::Latin9 | Encoding::Windows1252 => {
+            let chars = || bytes.iter().map(|&byte| single_byte(encoding, byte));
+            let mut text = buffer(chars().map(char::len_utf8).sum())?;
+            text.extend(chars());
             Ok(Cow::Owned(text))
         }
         Encoding::Utf16Be | Encoding::Utf16Le => {

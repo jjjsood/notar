@@ -237,10 +237,10 @@ fn wellformed_violations_of_characters_and_references_are_located() {
 fn wellformed_violations_in_the_xml_declaration_are_located() {
     refused(&[
         (
-            b"<?xml version='1.0' encoding='windows-1252'?><a/>",
+            b"<?xml version='1.0' encoding='windows-1250'?><a/>",
             1,
             44,
-            "windows-1252",
+            "windows-1250",
         ),
         (b"<?xml version='2.0'?><a/>", 1, 20, "2.0"),
         (b"<?xml version='1.'?><a/>", 1, 19, "version"),

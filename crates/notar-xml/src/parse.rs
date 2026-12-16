@@ -5,7 +5,8 @@ use std::collections::BTreeSet;
 
 const XMLNS_NAMESPACE: &str = "http://www.w3.org/2000/xmlns/";
 
-/// Parses an XML 1.0 document in UTF-8, UTF-16 (either byte order), US-ASCII or ISO-8859-1.
+/// Parses an XML 1.0 document in UTF-8, UTF-16 (either byte order), US-ASCII, ISO-8859-1,
+/// ISO-8859-15 or windows-1252.
 ///
 /// The byte-order mark and XML declaration select the encoding. Names resolve by Namespaces in
 /// XML 1.0; namespace names are not checked as URIs. A document type declaration yields

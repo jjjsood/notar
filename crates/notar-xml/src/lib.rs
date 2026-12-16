@@ -63,8 +63,8 @@ pub struct Position {
 #[non_exhaustive]
 pub enum Error {
     /// The input is not well-formed. `position` is that of the next unread character at the point
-    /// of detection. An encoding other than UTF-8, UTF-16, US-ASCII or ISO-8859-1, declared or
-    /// detected, is reported here by name.
+    /// of detection. An encoding other than UTF-8, UTF-16, US-ASCII, ISO-8859-1, ISO-8859-15 or
+    /// windows-1252, declared or detected, is reported here by name.
     WellFormedness { position: Position, message: String },
     /// [`parse`] met a document type declaration before the root element and read nothing past
     /// its `<!DOCTYPE`. A well-formedness failure of the input with a variant of its own;
