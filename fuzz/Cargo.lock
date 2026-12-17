@@ -87,11 +87,11 @@ dependencies = [
 
 [[package]]
 name = "notar-xml"
-version = "0.1.1-rc.1"
+version = "0.1.1"
 
 [[package]]
 name = "notar-xpath"
-version = "0.1.1-rc.1"
+version = "0.1.1"
 dependencies = [
  "notar-xml",
  "num-bigint",
@@ -99,7 +99,7 @@ dependencies = [
 
 [[package]]
 name = "notar-xsd"
-version = "0.1.1-rc.1"
+version = "0.1.1"
 dependencies = [
  "notar-xml",
  "notar-xpath",
